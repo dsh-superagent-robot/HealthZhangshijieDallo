@@ -1,0 +1,223 @@
+{
+  "sourceCommit": "1176fbdae2edbce1aa96e19f1eeb6c6eac269b00",
+  "generatedAt": "2026-12-11T19:40:00+08:00",
+  "device": "iPhone 16 simulator, iOS 18.0",
+  "checks": [
+    {
+      "id": "build-debug",
+      "kind": "build",
+      "requirement": "§23 构建与运行；固定 planM 工程与 iPhone 设备族",
+      "status": "passed",
+      "evidence": ["Verification/logs/build-debug.log", "Verification/device-support-debug.txt"],
+      "notes": "xcodebuild Debug 模拟器构建成功；Info.plist UIDeviceFamily=[1]。"
+    },
+    {
+      "id": "build-release",
+      "kind": "build",
+      "requirement": "§23 所有构建配置可构建；Release 配置不降低设备支持范围",
+      "status": "passed",
+      "evidence": ["Verification/logs/build-release.log", "Verification/device-support-release.txt"],
+      "notes": "xcodebuild Release 模拟器构建成功；Release Info.plist UIDeviceFamily=[1]。"
+    },
+    {
+      "id": "unit-tests",
+      "kind": "output",
+      "requirement": "§5 分档、§8 成就、§9 评分、§13 饮食、§14 加密与本地存储",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-unit.log"],
+      "notes": "13 个单元测试全部通过；覆盖 13 张分档表、410 题/1624 选项、84 天/252 餐、164 配料关系、AES-CBC 往返、文件存储版本冲突与纯函数预览不落盘。"
+    },
+    {
+      "id": "ui-tests",
+      "kind": "output",
+      "requirement": "§23 交付自检；真实入口、导航、关键流程",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/manifest.json"],
+      "notes": "10 个 UI 测试全部通过，共 167.8 秒；33 张流程截图由 XCTest 真实点击流程导出。"
+    },
+    {
+      "id": "onboarding-route",
+      "kind": "route",
+      "requirement": "§3.1–§3.5 首次启动与引导（固定要求引导合计最多 3 页）",
+      "entry": "欢迎页「继续」→ 资料页「稍后」→ 通知页「跳过」",
+      "expectedTarget": "主界面",
+      "observedTarget": "主界面（openSettings 可见）",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/01-onboarding-welcome.jpg", "Verification/screenshots/02-onboarding-profile.jpg", "Verification/screenshots/03-onboarding-notifications.jpg", "Verification/screenshots/04-dashboard-first-use.jpg"]
+    },
+    {
+      "id": "measurement-chain-route",
+      "kind": "route",
+      "requirement": "§4.1–§4.6 测量类型 → 采集 → 分析 → 汇总 → 全指标 → 附加数据",
+      "entry": "主界面最近测量卡 → 快速测量卡 → 轻触开始测量",
+      "expectedTarget": "结果汇总 → 详细信息 → 添加数据 → 主界面",
+      "observedTarget": "结果汇总、详细信息、添加数据均可到达，完成后返回主界面；测量类型页系统导航栏 1 套、会话页 0 套、TabBar 在推入后隐藏",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/05-dashboard-populated.jpg", "Verification/screenshots/06-measure-types.jpg", "Verification/screenshots/07-measure-capture-ready.jpg", "Verification/screenshots/08-result-summary.jpg", "Verification/screenshots/09-result-details.jpg", "Verification/screenshots/10-add-data.jpg"],
+      "notes": "模拟器无相机，采集使用仅 DEBUG 的 -HZSimulateCamera 合成信号；真机相机路径见未验证项。"
+    },
+    {
+      "id": "tests-tab-route",
+      "kind": "route",
+      "requirement": "§9.1–§9.3 测试 Tab、分组、介绍、免责声明、答题",
+      "entry": "测试 Tab → 压力与焦虑 → 职业倦怠 → 开始测试 → 我已知晓",
+      "expectedTarget": "第 1 / 21 题",
+      "observedTarget": "第 1 / 21 题答题页",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/11-tests-tab.jpg", "Verification/screenshots/12-test-group.jpg", "Verification/screenshots/13-test-intro.jpg", "Verification/screenshots/14-test-disclaimer.jpg", "Verification/screenshots/15-test-question.jpg"]
+    },
+    {
+      "id": "questionnaire-result-route",
+      "kind": "route",
+      "requirement": "§9.3.4 两种评分算法与结果分档",
+      "entry": "焦虑问卷 11 题全部作答并提交",
+      "expectedTarget": "测试结果页",
+      "observedTarget": "测试结果页，低档结果、得分说明、完成按钮",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/29-test-result.jpg"]
+    },
+    {
+      "id": "settings-widget-route",
+      "kind": "route",
+      "requirement": "§15 设置、§16 小组件添加说明",
+      "entry": "设置 → 小组件 → 说明页 → 关闭",
+      "expectedTarget": "5 步小组件说明并返回设置",
+      "observedTarget": "小组件说明页显示第 1/5 步，关闭后返回设置",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/16-settings.jpg", "Verification/screenshots/17-widget-guide.jpg"]
+    },
+    {
+      "id": "habits-route",
+      "kind": "route",
+      "requirement": "§11 习惯追踪列表与新建习惯",
+      "entry": "设置 → 习惯追踪 → 新建习惯",
+      "expectedTarget": "习惯列表 / 新建习惯页",
+      "observedTarget": "习惯列表与新建习惯表单（预设、名称、颜色、开始日期、重复、提醒）",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/18-habits.jpg", "Verification/screenshots/19-habit-editor.jpg"]
+    },
+    {
+      "id": "self-love-route",
+      "kind": "route",
+      "requirement": "§12 自爱计划空态、问卷、分析、就绪页、14 天日历",
+      "entry": "设置 → 自爱计划 → 新建 14 天计划 → 4 题问卷 → 分析 → 开始吧",
+      "expectedTarget": "14 天自爱计划日历，70 条挑战",
+      "observedTarget": "日历页显示 14 天、0/70、当天 5 条挑战",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/20-self-love-empty.jpg", "Verification/screenshots/21-self-love-intro.jpg", "Verification/screenshots/22-self-love-ready.jpg", "Verification/screenshots/23-self-love-calendar.jpg"]
+    },
+    {
+      "id": "diet-route",
+      "kind": "route",
+      "requirement": "§13 饮食计划：选择挑战、购物日、开始、购物清单",
+      "entry": "测试 Tab → 营养 → 地中海 7 天挑战 → 开始挑战 → 开始 → 购物日",
+      "expectedTarget": "挑战详情、每日餐单、购物清单",
+      "observedTarget": "挑战详情与购物清单页；清单按分类聚合，显示采购数量",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/24-diet-selection.jpg", "Verification/screenshots/25-diet-challenge.jpg", "Verification/screenshots/26-diet-active.jpg", "Verification/screenshots/27-shopping-list.jpg"]
+    },
+    {
+      "id": "article-route",
+      "kind": "route",
+      "requirement": "§10.2 健康文章阅读页",
+      "entry": "测试 Tab → 健康文章列表 → 鱼类文章",
+      "expectedTarget": "全屏文章阅读页",
+      "observedTarget": "文章阅读页，标题、正文、来源按钮与 4 段进度条",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/28-article-reader.jpg"]
+    },
+    {
+      "id": "paywall-retention-route",
+      "kind": "route",
+      "requirement": "§14.3/§14.8 会员订阅页与至少三级级联挽留",
+      "entry": "主界面高级版横幅 → 关闭优惠 → 再看看 → 再看看",
+      "expectedTarget": "原生付费墙 → 三级挽留",
+      "observedTarget": "付费墙与三级挽留文案、优惠按钮均显示",
+      "status": "passed",
+      "evidence": ["Verification/logs/test-ui.log", "Verification/screenshots/30-paywall.jpg", "Verification/screenshots/31-retention-level1.jpg", "Verification/screenshots/32-retention-level2.jpg", "Verification/screenshots/33-retention-level3.jpg"],
+      "notes": "付费墙为缺少服务端内容时的本地原生兜底，未验证真实服务端下发。"
+    },
+    {
+      "id": "device-family",
+      "kind": "output",
+      "requirement": "AGENTS.md 设备支持：所有 iOS target TARGETED_DEVICE_FAMILY=1",
+      "status": "passed",
+      "evidence": ["Verification/device-support-debug.txt", "Verification/device-support-release.txt"],
+      "notes": "Debug 与 Release 构建产物 Info.plist 均为 UIDeviceFamily=[1]。"
+    },
+    {
+      "id": "app-extensions",
+      "kind": "output",
+      "requirement": "AGENTS.md App Extension 白名单与固定 Bundle ID",
+      "status": "passed",
+      "evidence": ["Verification/app-extension-validation.json"],
+      "notes": "实际构建产物没有嵌入任何 .appex；未创建 widget/watch/录屏/键盘扩展。"
+    },
+    {
+      "id": "tabbar-bottom-coverage",
+      "kind": "visual",
+      "requirement": "AGENTS.md 底部 TabBar 背景必须覆盖底部安全区",
+      "status": "passed",
+      "evidence": ["Verification/tabbar-pixel-check.txt", "Verification/screenshots/35-dashboard-light.jpg", "Verification/screenshots/34-dashboard-dark.jpg"],
+      "aspects": {
+        "layout": "passed",
+        "contentVisibility": "passed"
+      },
+      "notes": "程序化像素采样：屏幕最底部中心/左右均为 TabBar 白底 (255,255,255)，页面中部为页面底色 (247,248,252)；图标与文字位于安全区上方。未进行人工视觉复核。"
+    },
+    {
+      "id": "localization-chinese",
+      "kind": "visual",
+      "requirement": "AGENTS.md 应用内用户可见文案使用简体中文",
+      "status": "passed",
+      "evidence": ["Verification/screenshots/01-onboarding-welcome.jpg", "Verification/screenshots/16-settings.jpg", "Verification/screenshots/08-result-summary.jpg", "Verification/screenshots/29-test-result.jpg", "Verification/logs/test-ui.log"],
+      "notes": "应用内界面文案均为简体中文；系统返回按钮「Back」由模拟器系统语言（英文）提供，属于系统不可配置文案。OCR 仅用于文案辅助核对，不替代视觉检查。"
+    },
+    {
+      "id": "visual-pages",
+      "kind": "visual",
+      "requirement": "§18 主题、字号、图标、圆角、密度与内容可达性；§23 视觉自检",
+      "status": "unverified",
+      "evidence": ["Verification/screenshots/01-onboarding-welcome.jpg", "Verification/screenshots/05-dashboard-populated.jpg", "Verification/screenshots/08-result-summary.jpg", "Verification/screenshots/16-settings.jpg", "Verification/screenshots/23-self-love-calendar.jpg", "Verification/screenshots/27-shopping-list.jpg", "Verification/screenshots/30-paywall.jpg", "Verification/screenshots/34-dashboard-dark.jpg", "Verification/screenshots/35-dashboard-light.jpg"],
+      "aspects": {
+        "layout": "unverified",
+        "typography": "unverified",
+        "icons": "unverified",
+        "contentVisibility": "unverified"
+      },
+      "reason": "本次执行模型无法读取图片，不能完成人工视觉核对。已提交 35 张真实流程截图与程序化像素/OCR 辅助证据，需由人工按截图复核布局、字号、图标、遮挡与内容可达性；不宣称视觉验收通过。"
+    },
+    {
+      "id": "real-camera-ppg",
+      "kind": "external",
+      "requirement": "§4.2 相机 PPG、亮度闭环、快速/精确两条路径",
+      "status": "unverified",
+      "evidence": ["Sources/Presentation/Measure/PPGCaptureHZService.swift", "Verification/screenshots/07-measure-capture-ready.jpg"],
+      "reason": "模拟器没有相机，无法验证真实指尖信号、手电筒、曝光下调与设备帧率；已用 -HZSimulateCamera 验证采集完成后的会话、分析、落库与结果链路。"
+    },
+    {
+      "id": "healthkit-real",
+      "kind": "external",
+      "requirement": "§7 HealthKit 授权、拉取与写回",
+      "status": "unverified",
+      "evidence": ["Sources/Presentation/HealthKit/HealthKitHZManager.swift", "Verification/screenshots/16-settings.jpg"],
+      "reason": "需真机与健康数据授权联调；模拟器仅验证授权入口、状态展示与代码路径，未验证真实样本读写与 36 小时窗口。"
+    },
+    {
+      "id": "storekit-real",
+      "kind": "external",
+      "requirement": "§14.6 商品请求、购买、恢复、到期与收据落盘",
+      "status": "unverified",
+      "evidence": ["Sources/Presentation/Subscription/SubscriptionHZManager.swift", "Verification/screenshots/30-paywall.jpg"],
+      "reason": "模拟器没有可用的 App Store 沙盒账户；已实现 StoreKit 2 购买/恢复/交易验证/到期定时器与加密落盘，需在 App Store Connect 配置商品后用沙盒账户完成真实联调。"
+    },
+    {
+      "id": "server-paywall-content",
+      "kind": "external",
+      "requirement": "§14.3 付费墙内容服务端下发",
+      "status": "unverified",
+      "evidence": ["Sources/Presentation/Subscription/PaywallHZView.swift", "Verification/screenshots/30-paywall.jpg"],
+      "reason": "缺少服务端付费墙 URL、身份配置与字段定义；已按授权实现本地原生兜底，真实下发未联调。"
+    }
+  ]
+}
