@@ -1,0 +1,54 @@
+{
+  "app": {
+    "ad_position_id_list": [],
+    "app_customer_email": "",
+    "app_id": "6844429726",
+    "app_name": "脉迹",
+    "app_name_en": "PulseTrail",
+    "design_md_name": "",
+    "developer": "zhangshijie",
+    "family_id": "sj",
+    "ip": "8.219.130.159",
+    "is_test": 1,
+    "is_topon_oversea": 1,
+    "is_upload_to_appstore": 0,
+    "latest_version": "1.0.0 (待同步)",
+    "privacy_url": "https://annuobiz.com/maiji/privacy.html",
+    "requirement_name": "",
+    "requirements_path": "",
+    "sku": "com.hearts.healthy.spark",
+    "subscription": 1,
+    "subscription_share_group": "group.com.shijie.sj",
+    "topon_app_id": "",
+    "topon_app_key": "",
+    "topon_enable": 0,
+    "youmeng_key": "69ae7b729a7f37648888806a"
+  },
+  "icon": {
+    "category": "健康,心率监测",
+    "icon_name": "HealthZhangshijieDallo",
+    "icon_url": "http://121.41.113.67:8099/api/static/file/uploaded_icon/d45c3dc9662ce9b9b498f279abb5fccc_1796984135.jpg"
+  },
+  "subscriptions": [
+    {
+      "subscription_id": 2978,
+      "subscription_name": "Weekly Horizon",
+      "product_id": "com.hearts.healthy.spark.week.sj",
+      "price": "7.99",
+      "duration": "THREE_DAYS",
+      "is_onboarding": 0,
+      "is_default": 0,
+      "type": ""
+    },
+    {
+      "subscription_id": 2979,
+      "subscription_name": "Yearly Horizon",
+      "product_id": "com.hearts.healthy.spark.year.sj",
+      "price": "39.99",
+      "duration": "",
+      "is_onboarding": 0,
+      "is_default": 0,
+      "type": ""
+    }
+  ]
+}
