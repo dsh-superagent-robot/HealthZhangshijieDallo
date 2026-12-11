@@ -1,0 +1,275 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project HealthZhangshijieDallo.xcodeproj -scheme HealthZhangshijieDallo -destination "platform=iOS Simulator,name=iPhone 16,OS=18.0" -derivedDataPath ./DerivedData test "-only-testing:HealthZhangshijieDalloUITests"
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'HealthZhangshijieDalloUITests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDalloTests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules
+
+2026-12-11 19:06:15.411 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:06:15.816454+0800 HealthZhangshijieDalloUITests-Runner[127:1111311] [Default] Running tests...
+Test Suite 'All tests' started at 2026-12-11 19:06:16.186.
+Test Suite 'HealthZhangshijieDalloUITests.xctest' started at 2026-12-11 19:06:16.186.
+Test Suite 'NavigationUITests' started at 2026-12-11 19:06:16.186.
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testDietAndArticleFlows]' started.
+    t =     0.00s Start Test at 2026-12-11 19:06:16.186
+    t =     0.02s Set Up
+    t =     0.02s Open com.hearts.healthy.spark
+    t =     0.02s     Launch com.hearts.healthy.spark
+2026-12-11 19:06:16.260 xcodebuild[118:1111108] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:06:16.260 xcodebuild[118:1111108] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:06:16.270 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     0.28s         Setting up automation session
+    t =     0.60s         Wait for com.hearts.healthy.spark to idle
+    t =     1.73s Waiting 15.0s for "tabTests" Button to exist
+    t =     2.80s     Checking `Expect predicate `existsNoRetry == 1` for object "tabTests" Button`
+    t =     2.80s         Checking existence of `"tabTests" Button`
+    t =     2.92s Tap "tabTests" Button
+    t =     2.92s     Wait for com.hearts.healthy.spark to idle
+    t =     2.92s     Find the "tabTests" Button
+    t =     2.94s     Check for interrupting elements affecting "tabTests" Button
+    t =     2.95s     Synthesize event
+    t =     3.25s     Wait for com.hearts.healthy.spark to idle
+    t =     3.26s Waiting 10.0s for "nutritionCard" Button to exist
+    t =     4.33s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =     4.33s         Checking existence of `"nutritionCard" Button`
+    t =     4.39s         Capturing element debug description
+    t =     5.34s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =     5.34s         Checking existence of `"nutritionCard" Button`
+    t =     5.38s         Capturing element debug description
+    t =     6.35s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =     6.35s         Checking existence of `"nutritionCard" Button`
+    t =     6.40s         Capturing element debug description
+    t =     7.27s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =     7.27s         Checking existence of `"nutritionCard" Button`
+    t =     7.31s         Capturing element debug description
+    t =     8.28s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =     8.28s         Checking existence of `"nutritionCard" Button`
+    t =     8.33s         Capturing element debug description
+    t =     9.29s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =     9.29s         Checking existence of `"nutritionCard" Button`
+    t =     9.34s         Capturing element debug description
+    t =    10.31s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =    10.31s         Checking existence of `"nutritionCard" Button`
+    t =    10.36s         Capturing element debug description
+    t =    11.32s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =    11.32s         Checking existence of `"nutritionCard" Button`
+    t =    11.36s         Capturing element debug description
+    t =    12.33s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =    12.33s         Checking existence of `"nutritionCard" Button`
+    t =    12.38s         Capturing element debug description
+    t =    13.27s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =    13.27s         Checking existence of `"nutritionCard" Button`
+    t =    13.32s         Capturing element debug description
+    t =    13.32s     Checking existence of `"nutritionCard" Button`
+    t =    13.35s Collecting debug information to assist test failure triage
+    t =    13.35s     Requesting snapshot of accessibility hierarchy for app with pid 154
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/UITests/NavigationUITests.swift:125: error: -[HealthZhangshijieDalloUITests.NavigationUITests testDietAndArticleFlows] : XCTAssertTrue failed
+    t =    13.40s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testDietAndArticleFlows]' failed (13.622 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testMeasurementResultFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:06:29.810
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:154
+2026-12-11 19:06:29.860 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:06:29.860 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:06:30.932 xcodebuild[118:1111108] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:06:30.932 xcodebuild[118:1111108] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:06:30.939 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.33s         Setting up automation session
+    t =     1.54s         Wait for com.hearts.healthy.spark to idle
+    t =     2.61s Waiting 15.0s for "dashboardScreen" Any to exist
+    t =     3.69s     Checking `Expect predicate `existsNoRetry == 1` for object "dashboardScreen" Any`
+    t =     3.69s         Checking existence of `"dashboardScreen" Any`
+    t =     3.83s Added attachment named '05-dashboard-populated'
+    t =     3.83s Tap "heroMeasurementCard" Button
+    t =     3.83s     Wait for com.hearts.healthy.spark to idle
+    t =     3.83s     Find the "heroMeasurementCard" Button
+    t =     3.85s     Check for interrupting elements affecting "heroMeasurementCard" Button
+    t =     3.86s     Synthesize event
+    t =     4.16s     Wait for com.hearts.healthy.spark to idle
+    t =     4.16s Waiting 10.0s for "measureTypeScreen" Any to exist
+    t =     5.24s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =     5.24s         Checking existence of `"measureTypeScreen" Any`
+    t =     5.29s         Capturing element debug description
+    t =     6.25s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =     6.25s         Checking existence of `"measureTypeScreen" Any`
+    t =     6.31s         Capturing element debug description
+    t =     7.17s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =     7.17s         Checking existence of `"measureTypeScreen" Any`
+    t =     7.22s         Capturing element debug description
+    t =     8.19s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =     8.19s         Checking existence of `"measureTypeScreen" Any`
+    t =     8.24s         Capturing element debug description
+    t =     9.21s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =     9.21s         Checking existence of `"measureTypeScreen" Any`
+    t =     9.27s         Capturing element debug description
+    t =    10.24s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =    10.24s         Checking existence of `"measureTypeScreen" Any`
+    t =    10.28s         Capturing element debug description
+    t =    11.25s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =    11.25s         Checking existence of `"measureTypeScreen" Any`
+    t =    11.31s         Capturing element debug description
+    t =    12.26s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =    12.26s         Checking existence of `"measureTypeScreen" Any`
+    t =    12.31s         Capturing element debug description
+    t =    13.17s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =    13.17s         Checking existence of `"measureTypeScreen" Any`
+    t =    13.22s         Capturing element debug description
+    t =    14.17s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =    14.17s         Checking existence of `"measureTypeScreen" Any`
+    t =    14.22s         Capturing element debug description
+    t =    14.22s     Checking existence of `"measureTypeScreen" Any`
+    t =    14.25s Collecting debug information to assist test failure triage
+    t =    14.25s     Requesting snapshot of accessibility hierarchy for app with pid 1028
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/UITests/NavigationUITests.swift:40: error: -[HealthZhangshijieDalloUITests.NavigationUITests testMeasurementResultFlow] : XCTAssertTrue failed
+    t =    14.29s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testMeasurementResultFlow]' failed (14.508 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testOnboardingSkipPath]' started.
+    t =     0.00s Start Test at 2026-12-11 19:06:44.319
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:1028
+2026-12-11 19:06:44.367 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:06:44.368 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:06:45.448 xcodebuild[118:1111108] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:06:45.448 xcodebuild[118:1111108] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:06:45.454 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.34s         Setting up automation session
+    t =     1.60s         Wait for com.hearts.healthy.spark to idle
+    t =     2.67s Waiting 15.0s for "更懂你的心跳" StaticText to exist
+    t =     3.73s     Checking `Expect predicate `existsNoRetry == 1` for object "更懂你的心跳" StaticText`
+    t =     3.73s         Checking existence of `"更懂你的心跳" StaticText`
+    t =     3.86s Added attachment named '01-onboarding-welcome'
+    t =     3.86s Tap "onboardingContinue" Button
+    t =     3.86s     Wait for com.hearts.healthy.spark to idle
+    t =     3.87s     Find the "onboardingContinue" Button
+    t =     3.87s     Check for interrupting elements affecting "onboardingContinue" Button
+    t =     3.88s     Synthesize event
+    t =     4.17s     Wait for com.hearts.healthy.spark to idle
+    t =     4.17s Waiting 8.0s for "onboardingLater" Button to exist
+    t =     5.24s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingLater" Button`
+    t =     5.24s         Checking existence of `"onboardingLater" Button`
+    t =     6.20s Added attachment named '02-onboarding-profile'
+    t =     6.20s Tap "onboardingLater" Button
+    t =     6.20s     Wait for com.hearts.healthy.spark to idle
+    t =     6.20s     Find the "onboardingLater" Button
+    t =     6.65s     Check for interrupting elements affecting "onboardingLater" Button
+    t =     7.11s     Synthesize event
+    t =     7.39s     Wait for com.hearts.healthy.spark to idle
+    t =     7.40s Waiting 8.0s for "onboardingSkipNotifications" Button to exist
+    t =     8.46s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingSkipNotifications" Button`
+    t =     8.46s         Checking existence of `"onboardingSkipNotifications" Button`
+    t =     8.58s Added attachment named '03-onboarding-notifications'
+    t =     8.59s Tap "onboardingSkipNotifications" Button
+    t =     8.59s     Wait for com.hearts.healthy.spark to idle
+    t =     8.59s     Find the "onboardingSkipNotifications" Button
+    t =     8.59s     Check for interrupting elements affecting "onboardingSkipNotifications" Button
+    t =     8.60s     Synthesize event
+    t =     8.89s     Wait for com.hearts.healthy.spark to idle
+    t =     9.03s Waiting 12.0s for "openSettings" Button to exist
+    t =    10.09s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =    10.10s         Checking existence of `"openSettings" Button`
+    t =    10.20s Added attachment named '04-dashboard-first-use'
+    t =    10.20s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testOnboardingSkipPath]' passed (10.427 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testTestsTabAndSettingsFlows]' started.
+    t =     0.00s Start Test at 2026-12-11 19:06:54.746
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:1704
+2026-12-11 19:06:54.795 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:06:54.795 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:06:55.865 xcodebuild[118:1111108] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:06:55.865 xcodebuild[118:1111108] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:06:55.872 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.33s         Setting up automation session
+    t =     1.54s         Wait for com.hearts.healthy.spark to idle
+    t =     2.61s Waiting 15.0s for "dashboardScreen" Any to exist
+    t =     3.67s     Checking `Expect predicate `existsNoRetry == 1` for object "dashboardScreen" Any`
+    t =     3.67s         Checking existence of `"dashboardScreen" Any`
+    t =     3.78s Tap "tabTests" Button
+    t =     3.78s     Wait for com.hearts.healthy.spark to idle
+    t =     3.78s     Find the "tabTests" Button
+    t =     3.80s     Check for interrupting elements affecting "tabTests" Button
+    t =     3.82s     Synthesize event
+    t =     4.11s     Wait for com.hearts.healthy.spark to idle
+    t =     4.12s Waiting 10.0s for "testsScreen" Any to exist
+    t =     5.17s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =     5.17s         Checking existence of `"testsScreen" Any`
+    t =     5.23s         Capturing element debug description
+    t =     6.18s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =     6.18s         Checking existence of `"testsScreen" Any`
+    t =     6.24s         Capturing element debug description
+    t =     7.20s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =     7.20s         Checking existence of `"testsScreen" Any`
+    t =     7.25s         Capturing element debug description
+    t =     8.21s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =     8.21s         Checking existence of `"testsScreen" Any`
+    t =     8.26s         Capturing element debug description
+    t =     9.22s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =     9.22s         Checking existence of `"testsScreen" Any`
+    t =     9.27s         Capturing element debug description
+    t =    10.12s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =    10.13s         Checking existence of `"testsScreen" Any`
+    t =    10.18s         Capturing element debug description
+    t =    11.13s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =    11.13s         Checking existence of `"testsScreen" Any`
+    t =    11.19s         Capturing element debug description
+    t =    12.14s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =    12.14s         Checking existence of `"testsScreen" Any`
+    t =    12.20s         Capturing element debug description
+    t =    13.16s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =    13.16s         Checking existence of `"testsScreen" Any`
+    t =    13.21s         Capturing element debug description
+    t =    14.12s     Checking `Expect predicate `existsNoRetry == 1` for object "testsScreen" Any`
+    t =    14.13s         Checking existence of `"testsScreen" Any`
+    t =    14.18s         Capturing element debug description
+    t =    14.18s     Checking existence of `"testsScreen" Any`
+    t =    14.21s Collecting debug information to assist test failure triage
+    t =    14.21s     Requesting snapshot of accessibility hierarchy for app with pid 1795
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/UITests/NavigationUITests.swift:65: error: -[HealthZhangshijieDalloUITests.NavigationUITests testTestsTabAndSettingsFlows] : XCTAssertTrue failed
+    t =    14.25s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testTestsTabAndSettingsFlows]' failed (14.493 seconds).
+Test Suite 'NavigationUITests' failed at 2026-12-11 19:07:09.239.
+	 Executed 4 tests, with 3 failures (0 unexpected) in 53.049 (53.053) seconds
+Test Suite 'HealthZhangshijieDalloUITests.xctest' failed at 2026-12-11 19:07:09.240.
+	 Executed 4 tests, with 3 failures (0 unexpected) in 53.049 (53.054) seconds
+Test Suite 'All tests' failed at 2026-12-11 19:07:09.241.
+	 Executed 4 tests, with 3 failures (0 unexpected) in 53.049 (53.055) seconds
+2026-12-11 19:07:09.273 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:07:09.273 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:07:09.284 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:07:09.284 xcodebuild[118:1111108] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).

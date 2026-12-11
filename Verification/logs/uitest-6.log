@@ -1,0 +1,318 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project HealthZhangshijieDallo.xcodeproj -scheme HealthZhangshijieDallo -destination "platform=iOS Simulator,name=iPhone 16,OS=18.0" -derivedDataPath ./DerivedData test "-only-testing:HealthZhangshijieDalloUITests/NavigationUITests/testMeasurementResultFlow"
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'HealthZhangshijieDalloUITests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDalloTests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+
+SwiftDriver HealthZhangshijieDalloUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HealthZhangshijieDalloUITests -Onone @/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/Developer/Library/Frameworks -parse-as-library -emit-localized-strings -emit-localized-strings-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo -experimental-emit-module-separately -disable-cmo
+
+CodeSign /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/HealthZhangshijieDallo.debug.dylib (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/HealthZhangshijieDallo.debug.dylib
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/HealthZhangshijieDallo.debug.dylib: replacing existing signature
+
+CodeSign /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/__preview.dylib (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/__preview.dylib
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/__preview.dylib: replacing existing signature
+
+CodeSign /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app.xcent --timestamp\=none --generate-entitlement-der /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app: replacing existing signature
+
+Validate /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-validationUtility /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app -shallow-bundle -infoplist-subpath Info.plist
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ HealthZhangshijieDalloUITests (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+
+SwiftCompile normal arm64 (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    
+
+SwiftCompile normal arm64 Compiling\ NavigationUITests.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/UITests/NavigationUITests.swift (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/UITests/NavigationUITests.swift (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile NavigationUITests.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for HealthZhangshijieDalloUITests (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+
+SwiftDriver\ Compilation\ Requirements HealthZhangshijieDalloUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HealthZhangshijieDalloUITests -Onone @/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/Developer/Library/Frameworks -parse-as-library -emit-localized-strings -emit-localized-strings-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.swiftsourceinfo (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.swiftsourceinfo /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+Copy /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.abi.json (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.abi.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal arm64 Compiling NavigationUITests.swift (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+
+SwiftDriver\ Compilation HealthZhangshijieDalloUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HealthZhangshijieDalloUITests -Onone @/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/Developer/Library/Frameworks -parse-as-library -emit-localized-strings -emit-localized-strings-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest/HealthZhangshijieDalloUITests normal (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/Developer/Library/Frameworks -filelist /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest/HealthZhangshijieDalloUITests
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj: HealthZhangshijieDalloUITests: ld: warning: building for iOS-simulator-16.0, but linking with dylib '@rpath/XCTest.framework/XCTest' which was built for newer version 17.0
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj: HealthZhangshijieDalloUITests: ld: warning: building for iOS-simulator-16.0, but linking with dylib '@rpath/libXCTestSwiftSupport.dylib' which was built for newer version 17.0
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj: HealthZhangshijieDalloUITests: ld: warning: building for iOS-simulator-16.0, but linking with dylib '@rpath/XCUIAutomation.framework/XCUIAutomation' which was built for newer version 17.0
+
+CopySwiftLibs /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest/HealthZhangshijieDalloUITests --scan-folder /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest/Frameworks --scan-folder /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest/PlugIns --scan-folder /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest/SystemExtensions --scan-folder /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+
+ExtractAppIntentsMetadata (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name HealthZhangshijieDalloUITests --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk --xcode-version 27A9275 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.hearts.healthy.spark.uitests --output /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest --target-triple arm64-apple-ios16.0-simulator --binary-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest/HealthZhangshijieDalloUITests --dependency-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests_dependency_info.dat --stringsdata-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.SwiftFileList --metadata-file-list /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests.DependencyMetadataFileList --static-metadata-file-list /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/HealthZhangshijieDalloUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDalloUITests.build/Objects-normal/arm64/HealthZhangshijieDalloUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-11 19:08:16.814 appintentsmetadataprocessor[5196:1121679] Starting appintentsmetadataprocessor export
+2026-12-11 19:08:16.815 appintentsmetadataprocessor[5196:1121679] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CodeSign /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app/PlugIns/HealthZhangshijieDalloUITests.xctest
+
+CodeSign /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app (in target 'HealthZhangshijieDalloUITests' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDalloUITests-Runner.app: replacing existing signature
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules
+
+2026-12-11 19:08:16.863 xcodebuild[5178:1121515] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:08:17.298635+0800 HealthZhangshijieDalloUITests-Runner[5199:1121789] [Default] Running tests...
+Test Suite 'Selected tests' started at 2026-12-11 19:08:17.638.
+Test Suite 'HealthZhangshijieDalloUITests.xctest' started at 2026-12-11 19:08:17.638.
+Test Suite 'NavigationUITests' started at 2026-12-11 19:08:17.638.
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testMeasurementResultFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:08:17.639
+    t =     0.02s Set Up
+    t =     0.02s Open com.hearts.healthy.spark
+    t =     0.02s     Launch com.hearts.healthy.spark
+2026-12-11 19:08:17.692 xcodebuild[5178:1121515] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:08:17.692 xcodebuild[5178:1121515] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:08:17.698 xcodebuild[5178:1121515] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     0.26s         Setting up automation session
+    t =     0.59s         Wait for com.hearts.healthy.spark to idle
+    t =     1.65s Waiting 15.0s for "dashboardScreen" Any to exist
+    t =     2.68s     Checking `Expect predicate `existsNoRetry == 1` for object "dashboardScreen" Any`
+    t =     2.68s         Checking existence of `"dashboardScreen" Any`
+    t =     2.83s Checking existence of `"知道了" Button`
+    t =     2.85s Tap "知道了" Button
+    t =     2.85s     Wait for com.hearts.healthy.spark to idle
+    t =     2.86s     Find the "知道了" Button
+    t =     2.87s     Check for interrupting elements affecting "知道了" Button
+    t =     2.90s     Synthesize event
+    t =     3.21s     Wait for com.hearts.healthy.spark to idle
+    t =     3.66s Checking existence of `"知道了" Button`
+    t =     3.69s Tap "知道了" Button
+    t =     3.69s     Wait for com.hearts.healthy.spark to idle
+    t =     3.69s     Find the "知道了" Button
+    t =     3.71s     Check for interrupting elements affecting "知道了" Button
+    t =     3.73s     Synthesize event
+    t =     4.01s     Wait for com.hearts.healthy.spark to idle
+    t =     4.47s Checking existence of `"知道了" Button`
+    t =     4.49s Tap "知道了" Button
+    t =     4.49s     Wait for com.hearts.healthy.spark to idle
+    t =     4.49s     Find the "知道了" Button
+    t =     4.51s     Check for interrupting elements affecting "知道了" Button
+    t =     4.53s     Synthesize event
+    t =     4.81s     Wait for com.hearts.healthy.spark to idle
+    t =     5.27s Checking existence of `"知道了" Button`
+    t =     5.29s Tap "知道了" Button
+    t =     5.29s     Wait for com.hearts.healthy.spark to idle
+    t =     5.29s     Find the "知道了" Button
+    t =     5.31s     Check for interrupting elements affecting "知道了" Button
+    t =     5.33s     Synthesize event
+    t =     5.62s     Wait for com.hearts.healthy.spark to idle
+    t =     6.08s Checking existence of `"知道了" Button`
+    t =     6.10s Tap "知道了" Button
+    t =     6.10s     Wait for com.hearts.healthy.spark to idle
+    t =     6.10s     Find the "知道了" Button
+    t =     6.13s     Check for interrupting elements affecting "知道了" Button
+    t =     6.14s     Synthesize event
+    t =     6.43s     Wait for com.hearts.healthy.spark to idle
+    t =     6.89s Checking existence of `"知道了" Button`
+    t =     6.96s Added attachment named '05-dashboard-populated'
+    t =     6.96s Tap "heroMeasurementCard" Button
+    t =     6.96s     Wait for com.hearts.healthy.spark to idle
+    t =     6.97s     Find the "heroMeasurementCard" Button
+    t =     7.08s     Check for interrupting elements affecting "heroMeasurementCard" Button
+    t =     7.10s     Synthesize event
+    t =     7.38s     Wait for com.hearts.healthy.spark to idle
+    t =     7.80s Waiting 10.0s for "measureTypeScreen" Any to exist
+    t =     8.82s     Checking `Expect predicate `existsNoRetry == 1` for object "measureTypeScreen" Any`
+    t =     8.83s         Checking existence of `"measureTypeScreen" Any`
+    t =     8.92s Added attachment named '06-measure-types'
+    t =     8.92s Tap "fastMeasureCard" Button
+    t =     8.92s     Wait for com.hearts.healthy.spark to idle
+    t =     8.92s     Find the "fastMeasureCard" Button
+    t =     8.93s     Check for interrupting elements affecting "fastMeasureCard" Button
+    t =     8.94s     Synthesize event
+    t =     9.22s     Wait for com.hearts.healthy.spark to idle
+    t =     9.60s Waiting 10.0s for "轻触开始测量" Button to exist
+    t =    10.63s     Checking `Expect predicate `existsNoRetry == 1` for object "轻触开始测量" Button`
+    t =    10.63s         Checking existence of `"轻触开始测量" Button`
+    t =    10.73s Added attachment named '07-measure-capture-ready'
+    t =    10.73s Tap "轻触开始测量" Button
+    t =    10.73s     Wait for com.hearts.healthy.spark to idle
+    t =    10.73s     Find the "轻触开始测量" Button
+    t =    10.74s     Check for interrupting elements affecting "measureSessionScreen" Button
+    t =    10.75s     Synthesize event
+    t =    11.03s     Wait for com.hearts.healthy.spark to idle
+    t =    11.26s Waiting 25.0s for "resultSummaryScreen" Any to exist
+    t =    12.29s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    12.29s         Checking existence of `"resultSummaryScreen" Any`
+    t =    12.31s         Capturing element debug description
+    t =    13.33s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    13.33s         Checking existence of `"resultSummaryScreen" Any`
+    t =    13.35s         Capturing element debug description
+    t =    14.28s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    14.28s         Checking existence of `"resultSummaryScreen" Any`
+    t =    14.30s         Capturing element debug description
+    t =    15.34s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    15.34s         Checking existence of `"resultSummaryScreen" Any`
+    t =    15.36s         Capturing element debug description
+    t =    16.28s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    16.28s         Checking existence of `"resultSummaryScreen" Any`
+    t =    16.29s         Capturing element debug description
+    t =    17.32s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    17.32s         Checking existence of `"resultSummaryScreen" Any`
+    t =    17.33s         Capturing element debug description
+    t =    18.26s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    18.26s         Checking existence of `"resultSummaryScreen" Any`
+    t =    18.27s         Capturing element debug description
+    t =    19.31s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    19.31s         Checking existence of `"resultSummaryScreen" Any`
+    t =    19.35s         Capturing element debug description
+    t =    20.28s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    20.28s         Checking existence of `"resultSummaryScreen" Any`
+    t =    20.31s         Capturing element debug description
+    t =    21.34s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    21.34s         Checking existence of `"resultSummaryScreen" Any`
+    t =    21.38s         Capturing element debug description
+    t =    22.30s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    22.30s         Checking existence of `"resultSummaryScreen" Any`
+    t =    22.33s         Capturing element debug description
+    t =    23.36s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    23.36s         Checking existence of `"resultSummaryScreen" Any`
+    t =    23.38s         Capturing element debug description
+    t =    24.31s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    24.31s         Checking existence of `"resultSummaryScreen" Any`
+    t =    24.34s         Capturing element debug description
+    t =    25.27s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    25.28s         Checking existence of `"resultSummaryScreen" Any`
+    t =    25.31s         Capturing element debug description
+    t =    26.34s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    26.34s         Checking existence of `"resultSummaryScreen" Any`
+    t =    26.38s         Capturing element debug description
+    t =    27.31s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    27.31s         Checking existence of `"resultSummaryScreen" Any`
+    t =    27.34s         Capturing element debug description
+    t =    28.27s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    28.28s         Checking existence of `"resultSummaryScreen" Any`
+    t =    28.31s         Capturing element debug description
+    t =    29.34s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    29.34s         Checking existence of `"resultSummaryScreen" Any`
+    t =    29.37s         Capturing element debug description
+    t =    30.30s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    30.30s         Checking existence of `"resultSummaryScreen" Any`
+    t =    30.33s         Capturing element debug description
+    t =    31.36s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    31.36s         Checking existence of `"resultSummaryScreen" Any`
+    t =    31.39s         Capturing element debug description
+    t =    32.32s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    32.32s         Checking existence of `"resultSummaryScreen" Any`
+    t =    32.35s         Capturing element debug description
+    t =    33.28s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    33.28s         Checking existence of `"resultSummaryScreen" Any`
+    t =    33.31s         Capturing element debug description
+    t =    34.32s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    34.32s         Checking existence of `"resultSummaryScreen" Any`
+    t =    34.34s         Capturing element debug description
+    t =    35.26s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    35.26s         Checking existence of `"resultSummaryScreen" Any`
+    t =    35.28s         Capturing element debug description
+    t =    36.27s     Checking `Expect predicate `existsNoRetry == 1` for object "resultSummaryScreen" Any`
+    t =    36.27s         Checking existence of `"resultSummaryScreen" Any`
+    t =    36.30s         Capturing element debug description
+    t =    36.30s     Checking existence of `"resultSummaryScreen" Any`
+    t =    36.31s Collecting debug information to assist test failure triage
+    t =    36.31s     Requesting snapshot of accessibility hierarchy for app with pid 5206
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/UITests/NavigationUITests.swift:56: error: -[HealthZhangshijieDalloUITests.NavigationUITests testMeasurementResultFlow] : XCTAssertTrue failed
+    t =    36.35s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testMeasurementResultFlow]' failed (36.576 seconds).
+Test Suite 'NavigationUITests' failed at 2026-12-11 19:08:54.216.
+	 Executed 1 test, with 1 failure (0 unexpected) in 36.576 (36.577) seconds
+Test Suite 'HealthZhangshijieDalloUITests.xctest' failed at 2026-12-11 19:08:54.216.
+	 Executed 1 test, with 1 failure (0 unexpected) in 36.576 (36.578) seconds
+Test Suite 'Selected tests' failed at 2026-12-11 19:08:54.217.
+	 Executed 1 test, with 1 failure (0 unexpected) in 36.576 (36.579) seconds
+2026-12-11 19:08:54.242 xcodebuild[5178:1121515] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:08:54.243 xcodebuild[5178:1121515] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:08:54.250 xcodebuild[5178:1121515] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:08:54.250 xcodebuild[5178:1121515] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:09:06.582 xcodebuild[5178:1121515] [MT] IDETestOperationsObserverDebug: 49.743 elapsed -- Testing started completed.
+2026-12-11 19:09:06.582 xcodebuild[5178:1121515] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-11 19:09:06.582 xcodebuild[5178:1121515] [MT] IDETestOperationsObserverDebug: 49.743 sec, +49.743 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Logs/Test/Test-HealthZhangshijieDallo-2026.12.11_19-08-15-+0800.xcresult
+
+Failing tests:
+	NavigationUITests.testMeasurementResultFlow()
+
+** TEST FAILED **
+
+Testing started

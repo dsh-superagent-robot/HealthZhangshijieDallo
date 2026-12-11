@@ -1,0 +1,996 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project HealthZhangshijieDallo.xcodeproj -scheme HealthZhangshijieDallo -destination "platform=iOS Simulator,name=iPhone 16,OS=18.0" -derivedDataPath ./DerivedData test "-only-testing:HealthZhangshijieDalloUITests"
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'HealthZhangshijieDalloUITests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDalloTests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+2026-12-11 19:34:36.030 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:34:36.366126+0800 HealthZhangshijieDalloUITests-Runner[21395:1209887] [Default] Running tests...
+Test Suite 'All tests' started at 2026-12-11 19:34:36.719.
+Test Suite 'HealthZhangshijieDalloUITests.xctest' started at 2026-12-11 19:34:36.720.
+Test Suite 'NavigationUITests' started at 2026-12-11 19:34:36.720.
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testArticleFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:34:36.720
+    t =     0.02s Set Up
+    t =     0.02s Open com.hearts.healthy.spark
+    t =     0.02s     Launch com.hearts.healthy.spark
+2026-12-11 19:34:36.804 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:34:36.804 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:34:36.810 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     0.29s         Setting up automation session
+    t =     0.69s         Wait for com.hearts.healthy.spark to idle
+    t =     1.75s Waiting 20.0s for "openSettings" Button to exist
+    t =     2.76s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     2.76s         Checking existence of `"openSettings" Button`
+    t =     2.88s Tap "tabTests" Button
+    t =     2.88s     Wait for com.hearts.healthy.spark to idle
+    t =     2.88s     Find the "tabTests" Button
+    t =     2.90s     Check for interrupting elements affecting "tabTests" Button
+    t =     2.91s     Synthesize event
+    t =     3.21s     Wait for com.hearts.healthy.spark to idle
+    t =     3.21s Waiting 10.0s for "心理与健康测试" StaticText to exist
+    t =     4.23s     Checking `Expect predicate `existsNoRetry == 1` for object "心理与健康测试" StaticText`
+    t =     4.23s         Checking existence of `"心理与健康测试" StaticText`
+    t =     4.27s Find the "article_fish" Button
+    t =     4.30s Swipe up Target Application 'com.hearts.healthy.spark'
+    t =     4.30s     Wait for com.hearts.healthy.spark to idle
+    t =     4.30s     Find the Target Application 'com.hearts.healthy.spark'
+    t =     4.31s     Check for interrupting elements affecting "脉迹" Application
+    t =     4.32s     Synthesize event
+    t =     4.73s     Wait for com.hearts.healthy.spark to idle
+    t =     5.76s Find the "article_fish" Button
+    t =     5.80s Find the "article_fish" Button
+    t =     5.82s Find the "article_fish" Button
+    t =     5.94s Find the "article_fish" Button
+    t =     5.97s Find the "article_fish" Button
+    t =     5.99s Find the "article_fish" Button
+    t =     6.00s Tap "article_fish" Button
+    t =     6.00s     Wait for com.hearts.healthy.spark to idle
+    t =     6.00s     Find the "article_fish" Button
+    t =     6.01s     Check for interrupting elements affecting "article_fish" Button
+    t =     6.02s     Synthesize event
+    t =     6.31s     Wait for com.hearts.healthy.spark to idle
+    t =     6.66s Waiting 10.0s for "健康文章" StaticText to exist
+    t =     7.69s     Checking `Expect predicate `existsNoRetry == 1` for object "健康文章" StaticText`
+    t =     7.69s         Checking existence of `"健康文章" StaticText`
+    t =     7.78s Added attachment named '28-article-reader'
+    t =     7.78s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testArticleFlow]' passed (8.009 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testDietFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:34:44.730
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:21400
+2026-12-11 19:34:44.782 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:34:44.782 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:34:45.822 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:34:45.822 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:34:45.830 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.30s         Setting up automation session
+    t =     1.52s         Wait for com.hearts.healthy.spark to idle
+    t =     2.58s Waiting 20.0s for "openSettings" Button to exist
+    t =     3.61s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     3.61s         Checking existence of `"openSettings" Button`
+    t =     3.71s Tap "tabTests" Button
+    t =     3.71s     Wait for com.hearts.healthy.spark to idle
+    t =     3.72s     Find the "tabTests" Button
+    t =     3.74s     Check for interrupting elements affecting "tabTests" Button
+    t =     3.75s     Synthesize event
+    t =     4.04s     Wait for com.hearts.healthy.spark to idle
+    t =     4.04s Waiting 10.0s for "心理与健康测试" StaticText to exist
+    t =     5.07s     Checking `Expect predicate `existsNoRetry == 1` for object "心理与健康测试" StaticText`
+    t =     5.07s         Checking existence of `"心理与健康测试" StaticText`
+    t =     5.11s Find the "nutritionCard" Button
+    t =     5.14s Find the "nutritionCard" Button
+    t =     5.16s Find the "nutritionCard" Button
+    t =     5.18s Find the "nutritionCard" Button
+    t =     5.19s Find the "nutritionCard" Button
+    t =     5.21s Waiting 10.0s for "nutritionCard" Button to exist
+    t =     6.24s     Checking `Expect predicate `existsNoRetry == 1` for object "nutritionCard" Button`
+    t =     6.24s         Checking existence of `"nutritionCard" Button`
+    t =     6.27s Tap "nutritionCard" Button
+    t =     6.27s     Wait for com.hearts.healthy.spark to idle
+    t =     6.28s     Find the "nutritionCard" Button
+    t =     6.30s     Check for interrupting elements affecting "nutritionCard" Button
+    t =     6.43s     Synthesize event
+    t =     6.72s     Wait for com.hearts.healthy.spark to idle
+    t =     7.12s Waiting 10.0s for "选择饮食挑战" StaticText to exist
+    t =     8.14s     Checking `Expect predicate `existsNoRetry == 1` for object "选择饮食挑战" StaticText`
+    t =     8.14s         Checking existence of `"选择饮食挑战" StaticText`
+    t =     8.22s Added attachment named '24-diet-selection'
+    t =     8.22s Tap "dietChallenge_mediterranean7" Button
+    t =     8.22s     Wait for com.hearts.healthy.spark to idle
+    t =     8.22s     Find the "dietChallenge_mediterranean7" Button
+    t =     8.24s     Check for interrupting elements affecting "dietChallenge_mediterranean7" Button
+    t =     8.25s     Synthesize event
+    t =     8.54s     Wait for com.hearts.healthy.spark to idle
+    t =     8.89s Waiting 10.0s for "购物日" StaticText to exist
+    t =     9.91s     Checking `Expect predicate `existsNoRetry == 1` for object "购物日" StaticText`
+    t =     9.91s         Checking existence of `"购物日" StaticText`
+    t =     9.98s Added attachment named '25-diet-challenge'
+    t =     9.98s Tap "开始挑战" Button
+    t =     9.98s     Wait for com.hearts.healthy.spark to idle
+    t =     9.98s     Find the "开始挑战" Button
+    t =     9.99s     Check for interrupting elements affecting "dietChallengeScreen" Button
+    t =    10.00s     Synthesize event
+    t =    10.29s     Wait for com.hearts.healthy.spark to idle
+    t =    10.52s Waiting 10.0s for "开始" Button to exist
+    t =    11.55s     Checking `Expect predicate `existsNoRetry == 1` for object "开始" Button`
+    t =    11.55s         Checking existence of `"开始" Button`
+    t =    11.58s Tap "开始" Button
+    t =    11.59s     Wait for com.hearts.healthy.spark to idle
+    t =    11.59s     Find the "开始" Button
+    t =    11.61s     Check for interrupting elements affecting "开始" Button
+    t =    11.62s     Synthesize event
+    t =    12.02s     Wait for com.hearts.healthy.spark to idle
+    t =    12.24s Waiting 10.0s for "shoppingDayCard" Button to exist
+    t =    13.28s     Checking `Expect predicate `existsNoRetry == 1` for object "shoppingDayCard" Button`
+    t =    13.28s         Checking existence of `"shoppingDayCard" Button`
+    t =    13.38s Added attachment named '26-diet-active'
+    t =    13.38s Tap "shoppingDayCard" Button
+    t =    13.38s     Wait for com.hearts.healthy.spark to idle
+    t =    13.38s     Find the "shoppingDayCard" Button
+    t =    13.39s     Check for interrupting elements affecting "shoppingDayCard" Button
+    t =    13.40s     Synthesize event
+    t =    13.69s     Wait for com.hearts.healthy.spark to idle
+    t =    14.07s Waiting 10.0s for "第 1 天购物清单" StaticText to exist
+    t =    15.10s     Checking `Expect predicate `existsNoRetry == 1` for object "第 1 天购物清单" StaticText`
+    t =    15.10s         Checking existence of `"第 1 天购物清单" StaticText`
+    t =    15.19s Added attachment named '27-shopping-list'
+    t =    15.19s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testDietFlow]' passed (15.408 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testHabitsFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:35:00.139
+    t =     0.02s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:21415
+2026-12-11 19:35:00.188 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:00.189 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:01.221 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:35:01.221 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:35:01.228 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.29s         Setting up automation session
+    t =     1.56s         Wait for com.hearts.healthy.spark to idle
+    t =     2.62s Waiting 20.0s for "openSettings" Button to exist
+    t =     3.65s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     3.65s         Checking existence of `"openSettings" Button`
+    t =     3.75s Tap "openSettings" Button
+    t =     3.75s     Wait for com.hearts.healthy.spark to idle
+    t =     3.75s     Find the "openSettings" Button
+    t =     3.77s     Check for interrupting elements affecting "openSettings" Button
+    t =     3.78s     Synthesize event
+    t =     4.07s     Wait for com.hearts.healthy.spark to idle
+    t =     4.47s Waiting 12.0s for "设置" NavigationBar to exist
+    t =     5.50s     Checking `Expect predicate `existsNoRetry == 1` for object "设置" NavigationBar`
+    t =     5.50s         Checking existence of `"设置" NavigationBar`
+    t =     5.57s Find the "习惯追踪" StaticText
+    t =     5.68s Find the "习惯追踪" StaticText
+    t =     5.76s Find the "习惯追踪" StaticText
+    t =     5.84s Find the "习惯追踪" StaticText
+    t =     5.92s Find the "习惯追踪" StaticText
+    t =     5.99s Tap "习惯追踪" StaticText
+    t =     5.99s     Wait for com.hearts.healthy.spark to idle
+    t =     5.99s     Find the "习惯追踪" StaticText
+    t =     6.07s     Check for interrupting elements affecting "习惯追踪" StaticText
+    t =     6.09s     Synthesize event
+    t =     6.37s     Wait for com.hearts.healthy.spark to idle
+    t =     6.73s Waiting 12.0s for "习惯追踪" NavigationBar to exist
+    t =     7.74s     Checking `Expect predicate `existsNoRetry == 1` for object "习惯追踪" NavigationBar`
+    t =     7.74s         Checking existence of `"习惯追踪" NavigationBar`
+    t =     7.83s Added attachment named '18-habits'
+    t =     7.83s Tap "addHabitInline" Button
+    t =     7.83s     Wait for com.hearts.healthy.spark to idle
+    t =     7.83s     Find the "addHabitInline" Button
+    t =     7.84s     Check for interrupting elements affecting "addHabitInline" Button
+    t =     7.85s     Synthesize event
+    t =     8.14s     Wait for com.hearts.healthy.spark to idle
+    t =     8.53s Waiting 10.0s for "新建习惯" NavigationBar to exist
+    t =     9.55s     Checking `Expect predicate `existsNoRetry == 1` for object "新建习惯" NavigationBar`
+    t =     9.55s         Checking existence of `"新建习惯" NavigationBar`
+    t =     9.66s Added attachment named '19-habit-editor'
+    t =     9.66s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testHabitsFlow]' passed (9.881 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testMeasurementResultFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:35:10.021
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:21471
+2026-12-11 19:35:10.070 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:10.070 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:11.106 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:35:11.106 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:35:11.113 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.29s         Setting up automation session
+    t =     1.53s         Wait for com.hearts.healthy.spark to idle
+    t =     2.59s Waiting 20.0s for "openSettings" Button to exist
+    t =     3.60s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     3.60s         Checking existence of `"openSettings" Button`
+    t =     3.70s Get number of matches for: Descendants matching type NavigationBar
+    t =     3.75s Added attachment named '05-dashboard-populated'
+    t =     3.75s Tap "heroMeasurementCard" Button
+    t =     3.75s     Wait for com.hearts.healthy.spark to idle
+    t =     3.75s     Find the "heroMeasurementCard" Button
+    t =     3.77s     Check for interrupting elements affecting "heroMeasurementCard" Button
+    t =     3.78s     Synthesize event
+    t =     4.07s     Wait for com.hearts.healthy.spark to idle
+    t =     4.45s Waiting 10.0s for "测量你的心跳" StaticText to exist
+    t =     5.46s     Checking `Expect predicate `existsNoRetry == 1` for object "测量你的心跳" StaticText`
+    t =     5.46s         Checking existence of `"测量你的心跳" StaticText`
+    t =     5.50s Get number of matches for: Descendants matching type NavigationBar
+    t =     5.52s Find the "tabDashboard" Button
+    t =     6.53s     Find the "tabDashboard" Button (retry 1)
+    t =     7.56s     Find the "tabDashboard" Button (retry 2)
+    t =     7.64s Added attachment named '06-measure-types'
+    t =     7.64s Tap "fastMeasureCard" Button
+    t =     7.64s     Wait for com.hearts.healthy.spark to idle
+    t =     7.65s     Find the "fastMeasureCard" Button
+    t =     7.66s     Check for interrupting elements affecting "fastMeasureCard" Button
+    t =     7.67s     Synthesize event
+    t =     7.95s     Wait for com.hearts.healthy.spark to idle
+    t =     8.31s Waiting 10.0s for "轻触开始测量" Button to exist
+    t =     9.32s     Checking `Expect predicate `existsNoRetry == 1` for object "轻触开始测量" Button`
+    t =     9.32s         Checking existence of `"轻触开始测量" Button`
+    t =     9.34s Get number of matches for: Descendants matching type NavigationBar
+    t =     9.41s Added attachment named '07-measure-capture-ready'
+    t =     9.41s Tap "轻触开始测量" Button
+    t =     9.41s     Wait for com.hearts.healthy.spark to idle
+    t =     9.42s     Find the "轻触开始测量" Button
+    t =     9.42s     Check for interrupting elements affecting "measureSessionScreen" Button
+    t =     9.43s     Synthesize event
+    t =     9.72s     Wait for com.hearts.healthy.spark to idle
+    t =     9.72s Waiting 25.0s for "心率与变异性" StaticText to exist
+    t =    10.74s     Checking `Expect predicate `existsNoRetry == 1` for object "心率与变异性" StaticText`
+    t =    10.74s         Checking existence of `"心率与变异性" StaticText`
+    t =    10.76s         Capturing element debug description
+    t =    11.77s     Checking `Expect predicate `existsNoRetry == 1` for object "心率与变异性" StaticText`
+    t =    11.77s         Checking existence of `"心率与变异性" StaticText`
+    t =    11.80s         Capturing element debug description
+    t =    12.72s     Checking `Expect predicate `existsNoRetry == 1` for object "心率与变异性" StaticText`
+    t =    12.72s         Checking existence of `"心率与变异性" StaticText`
+    t =    12.74s         Capturing element debug description
+    t =    13.76s     Checking `Expect predicate `existsNoRetry == 1` for object "心率与变异性" StaticText`
+    t =    13.76s         Checking existence of `"心率与变异性" StaticText`
+    t =    13.77s         Capturing element debug description
+    t =    14.80s     Checking `Expect predicate `existsNoRetry == 1` for object "心率与变异性" StaticText`
+    t =    14.80s         Checking existence of `"心率与变异性" StaticText`
+    t =    14.80s         Capturing element debug description
+    t =    15.81s     Checking `Expect predicate `existsNoRetry == 1` for object "心率与变异性" StaticText`
+    t =    15.81s         Checking existence of `"心率与变异性" StaticText`
+    t =    15.83s         Capturing element debug description
+    t =    16.75s     Checking `Expect predicate `existsNoRetry == 1` for object "心率与变异性" StaticText`
+    t =    16.75s         Checking existence of `"心率与变异性" StaticText`
+    t =    16.76s         Capturing element debug description
+    t =    17.78s     Checking `Expect predicate `existsNoRetry == 1` for object "心率与变异性" StaticText`
+    t =    17.78s         Checking existence of `"心率与变异性" StaticText`
+    t =    17.83s Added attachment named '08-result-summary'
+    t =    17.83s Tap "继续" Button
+    t =    17.83s     Wait for com.hearts.healthy.spark to idle
+    t =    17.83s     Find the "继续" Button
+    t =    17.84s     Check for interrupting elements affecting "measureSessionScreen" Button
+    t =    17.85s     Synthesize event
+    t =    18.13s     Wait for com.hearts.healthy.spark to idle
+    t =    18.14s Waiting 10.0s for "详细信息" StaticText to exist
+    t =    19.16s     Checking `Expect predicate `existsNoRetry == 1` for object "详细信息" StaticText`
+    t =    19.16s         Checking existence of `"详细信息" StaticText`
+    t =    19.25s Added attachment named '09-result-details'
+    t =    19.25s Tap "继续" Button
+    t =    19.25s     Wait for com.hearts.healthy.spark to idle
+    t =    19.25s     Find the "继续" Button
+    t =    19.26s     Check for interrupting elements affecting "measureSessionScreen" Button
+    t =    19.27s     Synthesize event
+    t =    19.55s     Wait for com.hearts.healthy.spark to idle
+    t =    19.56s Waiting 10.0s for "为这次测量添加一点背景" StaticText to exist
+    t =    20.57s     Checking `Expect predicate `existsNoRetry == 1` for object "为这次测量添加一点背景" StaticText`
+    t =    20.57s         Checking existence of `"为这次测量添加一点背景" StaticText`
+    t =    20.66s Added attachment named '10-add-data'
+    t =    20.67s Tap "继续" Button
+    t =    20.67s     Wait for com.hearts.healthy.spark to idle
+    t =    20.67s     Find the "继续" Button
+    t =    20.67s     Check for interrupting elements affecting "measureSessionScreen" Button
+    t =    20.68s     Synthesize event
+    t =    20.97s     Wait for com.hearts.healthy.spark to idle
+    t =    21.31s Waiting 12.0s for "openSettings" Button to exist
+    t =    22.34s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =    22.34s         Checking existence of `"openSettings" Button`
+    t =    22.38s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testMeasurementResultFlow]' passed (22.617 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testOnboardingSkipPath]' started.
+    t =     0.00s Start Test at 2026-12-11 19:35:32.639
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:21501
+2026-12-11 19:35:32.687 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:32.687 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:33.731 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:35:33.731 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:35:33.740 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.30s         Setting up automation session
+    t =     1.59s         Wait for com.hearts.healthy.spark to idle
+    t =     2.65s Waiting 15.0s for "更懂你的心跳" StaticText to exist
+    t =     3.66s     Checking `Expect predicate `existsNoRetry == 1` for object "更懂你的心跳" StaticText`
+    t =     3.66s         Checking existence of `"更懂你的心跳" StaticText`
+    t =     3.79s Added attachment named '01-onboarding-welcome'
+    t =     3.80s Tap "onboardingContinue" Button
+    t =     3.80s     Wait for com.hearts.healthy.spark to idle
+    t =     3.80s     Find the "onboardingContinue" Button
+    t =     3.80s     Check for interrupting elements affecting "onboardingContinue" Button
+    t =     3.81s     Synthesize event
+    t =     4.10s     Wait for com.hearts.healthy.spark to idle
+    t =     4.10s Waiting 8.0s for "onboardingLater" Button to exist
+    t =     5.11s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingLater" Button`
+    t =     5.11s         Checking existence of `"onboardingLater" Button`
+    t =     6.08s Added attachment named '02-onboarding-profile'
+    t =     6.08s Tap "onboardingLater" Button
+    t =     6.08s     Wait for com.hearts.healthy.spark to idle
+    t =     6.08s     Find the "onboardingLater" Button
+    t =     6.55s     Check for interrupting elements affecting "onboardingLater" Button
+    t =     7.01s     Synthesize event
+    t =     7.30s     Wait for com.hearts.healthy.spark to idle
+    t =     7.30s Waiting 8.0s for "onboardingSkipNotifications" Button to exist
+    t =     8.31s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingSkipNotifications" Button`
+    t =     8.31s         Checking existence of `"onboardingSkipNotifications" Button`
+    t =     8.43s Added attachment named '03-onboarding-notifications'
+    t =     8.44s Tap "onboardingSkipNotifications" Button
+    t =     8.44s     Wait for com.hearts.healthy.spark to idle
+    t =     8.44s     Find the "onboardingSkipNotifications" Button
+    t =     8.44s     Check for interrupting elements affecting "onboardingSkipNotifications" Button
+    t =     8.45s     Synthesize event
+    t =     8.73s     Wait for com.hearts.healthy.spark to idle
+    t =     8.89s Waiting 12.0s for "openSettings" Button to exist
+    t =     9.90s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     9.90s         Checking existence of `"openSettings" Button`
+    t =     9.97s Added attachment named '04-dashboard-first-use'
+    t =     9.97s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testOnboardingSkipPath]' passed (10.207 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testPaywallAndRetentionFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:35:42.847
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:21574
+2026-12-11 19:35:42.896 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:42.896 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:43.928 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:35:43.928 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:35:43.934 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.29s         Setting up automation session
+    t =     1.51s         Wait for com.hearts.healthy.spark to idle
+    t =     2.57s Waiting 20.0s for "premiumBanner" Button to exist
+    t =     3.59s     Checking `Expect predicate `existsNoRetry == 1` for object "premiumBanner" Button`
+    t =     3.59s         Checking existence of `"premiumBanner" Button`
+    t =     3.70s Tap "premiumBanner" Button
+    t =     3.70s     Wait for com.hearts.healthy.spark to idle
+    t =     3.70s     Find the "premiumBanner" Button
+    t =     3.72s     Check for interrupting elements affecting "premiumBanner" Button
+    t =     3.73s     Synthesize event
+    t =     4.03s     Wait for com.hearts.healthy.spark to idle
+    t =     4.40s Waiting 10.0s for "脉迹高级版" StaticText to exist
+    t =     5.42s     Checking `Expect predicate `existsNoRetry == 1` for object "脉迹高级版" StaticText`
+    t =     5.42s         Checking existence of `"脉迹高级版" StaticText`
+    t =     5.58s Added attachment named '30-paywall'
+    t =     5.58s Tap "关闭优惠" Button
+    t =     5.58s     Wait for com.hearts.healthy.spark to idle
+    t =     5.58s     Find the "关闭优惠" Button
+    t =     5.61s     Check for interrupting elements affecting "paywallScreen" Button
+    t =     5.63s     Synthesize event
+    t =     5.92s     Wait for com.hearts.healthy.spark to idle
+    t =     5.92s Waiting 10.0s for "等等，先别走" StaticText to exist
+    t =     6.95s     Checking `Expect predicate `existsNoRetry == 1` for object "等等，先别走" StaticText`
+    t =     6.95s         Checking existence of `"等等，先别走" StaticText`
+    t =     7.07s Added attachment named '31-retention-level1'
+    t =     7.07s Tap "再看看" Button
+    t =     7.07s     Wait for com.hearts.healthy.spark to idle
+    t =     7.08s     Find the "再看看" Button
+    t =     7.10s     Check for interrupting elements affecting "paywallScreen" Button
+    t =     7.12s     Synthesize event
+    t =     7.41s     Wait for com.hearts.healthy.spark to idle
+    t =     7.42s Waiting 8.0s for "我们真的不想和你告别" StaticText to exist
+    t =     8.45s     Checking `Expect predicate `existsNoRetry == 1` for object "我们真的不想和你告别" StaticText`
+    t =     8.45s         Checking existence of `"我们真的不想和你告别" StaticText`
+    t =     8.58s Added attachment named '32-retention-level2'
+    t =     8.58s Tap "再看看" Button
+    t =     8.58s     Wait for com.hearts.healthy.spark to idle
+    t =     8.58s     Find the "再看看" Button
+    t =     8.60s     Check for interrupting elements affecting "paywallScreen" Button
+    t =     8.62s     Synthesize event
+    t =     8.91s     Wait for com.hearts.healthy.spark to idle
+    t =     8.92s Waiting 8.0s for "最后的机会" StaticText to exist
+    t =     9.95s     Checking `Expect predicate `existsNoRetry == 1` for object "最后的机会" StaticText`
+    t =     9.95s         Checking existence of `"最后的机会" StaticText`
+    t =    10.07s Added attachment named '33-retention-level3'
+    t =    10.07s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testPaywallAndRetentionFlow]' passed (10.298 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testQuestionnaireResultFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:35:53.146
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:21668
+2026-12-11 19:35:53.194 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:53.195 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:35:54.216 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:35:54.216 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:35:54.223 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.28s         Setting up automation session
+    t =     1.57s         Wait for com.hearts.healthy.spark to idle
+    t =     2.63s Waiting 20.0s for "openSettings" Button to exist
+    t =     3.65s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     3.65s         Checking existence of `"openSettings" Button`
+    t =     3.75s Tap "tabTests" Button
+    t =     3.75s     Wait for com.hearts.healthy.spark to idle
+    t =     3.75s     Find the "tabTests" Button
+    t =     3.77s     Check for interrupting elements affecting "tabTests" Button
+    t =     3.79s     Synthesize event
+    t =     4.08s     Wait for com.hearts.healthy.spark to idle
+    t =     4.08s Waiting 10.0s for "心理与健康测试" StaticText to exist
+    t =     5.11s     Checking `Expect predicate `existsNoRetry == 1` for object "心理与健康测试" StaticText`
+    t =     5.11s         Checking existence of `"心理与健康测试" StaticText`
+    t =     5.14s Tap "testGroup_stress" Button
+    t =     5.14s     Wait for com.hearts.healthy.spark to idle
+    t =     5.14s     Find the "testGroup_stress" Button
+    t =     5.16s     Check for interrupting elements affecting "testGroup_stress" Button
+    t =     5.17s     Synthesize event
+    t =     5.46s     Wait for com.hearts.healthy.spark to idle
+    t =     5.82s Find the "testRow_27" Button
+    t =     5.87s Find the "testRow_27" Button
+    t =     5.89s Find the "testRow_27" Button
+    t =     5.91s Find the "testRow_27" Button
+    t =     5.92s Find the "testRow_27" Button
+    t =     5.94s Waiting 8.0s for "testRow_27" Button to exist
+    t =     6.96s     Checking `Expect predicate `existsNoRetry == 1` for object "testRow_27" Button`
+    t =     6.96s         Checking existence of `"testRow_27" Button`
+    t =     7.00s Tap "testRow_27" Button
+    t =     7.00s     Wait for com.hearts.healthy.spark to idle
+    t =     7.00s     Find the "testRow_27" Button
+    t =     7.02s     Check for interrupting elements affecting "testRow_27" Button
+    t =     7.03s     Synthesize event
+    t =     7.32s     Wait for com.hearts.healthy.spark to idle
+    t =     7.67s Waiting 10.0s for "startTestButton" Button to exist
+    t =     8.68s     Checking `Expect predicate `existsNoRetry == 1` for object "startTestButton" Button`
+    t =     8.68s         Checking existence of `"startTestButton" Button`
+    t =     8.71s Tap "startTestButton" Button
+    t =     8.71s     Wait for com.hearts.healthy.spark to idle
+    t =     8.71s     Find the "startTestButton" Button
+    t =     8.72s     Check for interrupting elements affecting "startTestButton" Button
+    t =     8.74s     Synthesize event
+    t =     9.03s     Wait for com.hearts.healthy.spark to idle
+    t =     9.37s Waiting 6.0s for "我已知晓" Button to exist
+    t =    10.38s     Checking `Expect predicate `existsNoRetry == 1` for object "我已知晓" Button`
+    t =    10.38s         Checking existence of `"我已知晓" Button`
+    t =    10.42s Tap "我已知晓" Button
+    t =    10.42s     Wait for com.hearts.healthy.spark to idle
+    t =    10.42s     Find the "我已知晓" Button
+    t =    10.44s     Check for interrupting elements affecting "testDisclaimerScreen" Button
+    t =    10.45s     Synthesize event
+    t =    10.73s     Wait for com.hearts.healthy.spark to idle
+    t =    11.09s Waiting 8.0s for "从不" Button to exist
+    t =    12.11s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    12.11s         Checking existence of `"从不" Button`
+    t =    12.13s Tap "从不" Button
+    t =    12.13s     Wait for com.hearts.healthy.spark to idle
+    t =    12.13s     Find the "从不" Button
+    t =    12.14s     Check for interrupting elements affecting "从不" Button
+    t =    12.15s     Synthesize event
+    t =    12.44s     Wait for com.hearts.healthy.spark to idle
+    t =    12.44s Waiting 8.0s for Button (First Match) to exist
+    t =    13.46s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    13.46s         Checking existence of `Button (First Match)`
+    t =    13.49s Tap Button (First Match)
+    t =    13.49s     Wait for com.hearts.healthy.spark to idle
+    t =    13.49s     Find the Button (First Match)
+    t =    13.50s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    13.52s     Synthesize event
+    t =    13.80s     Wait for com.hearts.healthy.spark to idle
+    t =    13.80s Waiting 8.0s for "从不" Button to exist
+    t =    14.81s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    14.81s         Checking existence of `"从不" Button`
+    t =    14.84s Tap "从不" Button
+    t =    14.84s     Wait for com.hearts.healthy.spark to idle
+    t =    14.85s     Find the "从不" Button
+    t =    14.86s     Check for interrupting elements affecting "从不" Button
+    t =    14.87s     Synthesize event
+    t =    15.16s     Wait for com.hearts.healthy.spark to idle
+    t =    15.17s Waiting 8.0s for Button (First Match) to exist
+    t =    16.19s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    16.19s         Checking existence of `Button (First Match)`
+    t =    16.22s Tap Button (First Match)
+    t =    16.22s     Wait for com.hearts.healthy.spark to idle
+    t =    16.22s     Find the Button (First Match)
+    t =    16.24s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    16.25s     Synthesize event
+    t =    16.54s     Wait for com.hearts.healthy.spark to idle
+    t =    16.55s Waiting 8.0s for "从不" Button to exist
+    t =    17.56s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    17.56s         Checking existence of `"从不" Button`
+    t =    17.60s Tap "从不" Button
+    t =    17.60s     Wait for com.hearts.healthy.spark to idle
+    t =    17.60s     Find the "从不" Button
+    t =    17.62s     Check for interrupting elements affecting "从不" Button
+    t =    17.63s     Synthesize event
+    t =    17.92s     Wait for com.hearts.healthy.spark to idle
+    t =    17.93s Waiting 8.0s for Button (First Match) to exist
+    t =    18.93s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    18.93s         Checking existence of `Button (First Match)`
+    t =    18.96s Tap Button (First Match)
+    t =    18.96s     Wait for com.hearts.healthy.spark to idle
+    t =    18.96s     Find the Button (First Match)
+    t =    18.98s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    18.99s     Synthesize event
+    t =    19.28s     Wait for com.hearts.healthy.spark to idle
+    t =    19.29s Waiting 8.0s for "从不" Button to exist
+    t =    20.30s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    20.30s         Checking existence of `"从不" Button`
+    t =    20.33s Tap "从不" Button
+    t =    20.33s     Wait for com.hearts.healthy.spark to idle
+    t =    20.33s     Find the "从不" Button
+    t =    20.35s     Check for interrupting elements affecting "从不" Button
+    t =    20.36s     Synthesize event
+    t =    20.65s     Wait for com.hearts.healthy.spark to idle
+    t =    20.66s Waiting 8.0s for Button (First Match) to exist
+    t =    21.67s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    21.67s         Checking existence of `Button (First Match)`
+    t =    21.70s Tap Button (First Match)
+    t =    21.70s     Wait for com.hearts.healthy.spark to idle
+    t =    21.71s     Find the Button (First Match)
+    t =    21.72s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    21.74s     Synthesize event
+    t =    22.03s     Wait for com.hearts.healthy.spark to idle
+    t =    22.04s Waiting 8.0s for "从不" Button to exist
+    t =    23.06s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    23.06s         Checking existence of `"从不" Button`
+    t =    23.09s Tap "从不" Button
+    t =    23.09s     Wait for com.hearts.healthy.spark to idle
+    t =    23.10s     Find the "从不" Button
+    t =    23.11s     Check for interrupting elements affecting "从不" Button
+    t =    23.12s     Synthesize event
+    t =    23.41s     Wait for com.hearts.healthy.spark to idle
+    t =    23.42s Waiting 8.0s for Button (First Match) to exist
+    t =    24.43s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    24.43s         Checking existence of `Button (First Match)`
+    t =    24.46s Tap Button (First Match)
+    t =    24.46s     Wait for com.hearts.healthy.spark to idle
+    t =    24.46s     Find the Button (First Match)
+    t =    24.48s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    24.49s     Synthesize event
+    t =    24.78s     Wait for com.hearts.healthy.spark to idle
+    t =    24.78s Waiting 8.0s for "从不" Button to exist
+    t =    25.79s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    25.79s         Checking existence of `"从不" Button`
+    t =    25.83s Tap "从不" Button
+    t =    25.83s     Wait for com.hearts.healthy.spark to idle
+    t =    25.83s     Find the "从不" Button
+    t =    25.84s     Check for interrupting elements affecting "从不" Button
+    t =    25.86s     Synthesize event
+    t =    26.14s     Wait for com.hearts.healthy.spark to idle
+    t =    26.15s Waiting 8.0s for Button (First Match) to exist
+    t =    27.16s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    27.16s         Checking existence of `Button (First Match)`
+    t =    27.19s Tap Button (First Match)
+    t =    27.19s     Wait for com.hearts.healthy.spark to idle
+    t =    27.20s     Find the Button (First Match)
+    t =    27.21s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    27.22s     Synthesize event
+    t =    27.51s     Wait for com.hearts.healthy.spark to idle
+    t =    27.52s Waiting 8.0s for "从不" Button to exist
+    t =    28.54s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    28.54s         Checking existence of `"从不" Button`
+    t =    28.58s Tap "从不" Button
+    t =    28.58s     Wait for com.hearts.healthy.spark to idle
+    t =    28.58s     Find the "从不" Button
+    t =    28.60s     Check for interrupting elements affecting "从不" Button
+    t =    28.61s     Synthesize event
+    t =    28.89s     Wait for com.hearts.healthy.spark to idle
+    t =    28.90s Waiting 8.0s for Button (First Match) to exist
+    t =    29.92s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    29.92s         Checking existence of `Button (First Match)`
+    t =    29.95s Tap Button (First Match)
+    t =    29.95s     Wait for com.hearts.healthy.spark to idle
+    t =    29.95s     Find the Button (First Match)
+    t =    29.97s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    29.98s     Synthesize event
+    t =    30.27s     Wait for com.hearts.healthy.spark to idle
+    t =    30.27s Waiting 8.0s for "从不" Button to exist
+    t =    31.30s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    31.30s         Checking existence of `"从不" Button`
+    t =    31.33s Tap "从不" Button
+    t =    31.33s     Wait for com.hearts.healthy.spark to idle
+    t =    31.34s     Find the "从不" Button
+    t =    31.35s     Check for interrupting elements affecting "从不" Button
+    t =    31.36s     Synthesize event
+    t =    31.65s     Wait for com.hearts.healthy.spark to idle
+    t =    31.66s Waiting 8.0s for Button (First Match) to exist
+    t =    32.69s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    32.69s         Checking existence of `Button (First Match)`
+    t =    32.72s Tap Button (First Match)
+    t =    32.72s     Wait for com.hearts.healthy.spark to idle
+    t =    32.72s     Find the Button (First Match)
+    t =    32.74s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    32.75s     Synthesize event
+    t =    33.04s     Wait for com.hearts.healthy.spark to idle
+    t =    33.05s Waiting 8.0s for "从不" Button to exist
+    t =    34.07s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    34.07s         Checking existence of `"从不" Button`
+    t =    34.11s Tap "从不" Button
+    t =    34.11s     Wait for com.hearts.healthy.spark to idle
+    t =    34.11s     Find the "从不" Button
+    t =    34.13s     Check for interrupting elements affecting "从不" Button
+    t =    34.14s     Synthesize event
+    t =    34.43s     Wait for com.hearts.healthy.spark to idle
+    t =    34.44s Waiting 8.0s for Button (First Match) to exist
+    t =    35.46s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    35.46s         Checking existence of `Button (First Match)`
+    t =    35.48s Tap Button (First Match)
+    t =    35.48s     Wait for com.hearts.healthy.spark to idle
+    t =    35.49s     Find the Button (First Match)
+    t =    35.50s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    35.52s     Synthesize event
+    t =    35.80s     Wait for com.hearts.healthy.spark to idle
+    t =    35.81s Waiting 8.0s for "从不" Button to exist
+    t =    36.82s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    36.82s         Checking existence of `"从不" Button`
+    t =    36.86s Tap "从不" Button
+    t =    36.86s     Wait for com.hearts.healthy.spark to idle
+    t =    36.86s     Find the "从不" Button
+    t =    36.88s     Check for interrupting elements affecting "从不" Button
+    t =    36.89s     Synthesize event
+    t =    37.18s     Wait for com.hearts.healthy.spark to idle
+    t =    37.18s Waiting 8.0s for Button (First Match) to exist
+    t =    38.20s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    38.20s         Checking existence of `Button (First Match)`
+    t =    38.23s Tap Button (First Match)
+    t =    38.23s     Wait for com.hearts.healthy.spark to idle
+    t =    38.23s     Find the Button (First Match)
+    t =    38.25s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    38.26s     Synthesize event
+    t =    38.55s     Wait for com.hearts.healthy.spark to idle
+    t =    38.55s Waiting 8.0s for "从不" Button to exist
+    t =    39.57s     Checking `Expect predicate `existsNoRetry == 1` for object "从不" Button`
+    t =    39.57s         Checking existence of `"从不" Button`
+    t =    39.61s Tap "从不" Button
+    t =    39.61s     Wait for com.hearts.healthy.spark to idle
+    t =    39.61s     Find the "从不" Button
+    t =    39.63s     Check for interrupting elements affecting "从不" Button
+    t =    39.64s     Synthesize event
+    t =    39.93s     Wait for com.hearts.healthy.spark to idle
+    t =    39.93s Waiting 8.0s for Button (First Match) to exist
+    t =    40.95s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    40.95s         Checking existence of `Button (First Match)`
+    t =    40.98s Tap Button (First Match)
+    t =    40.98s     Wait for com.hearts.healthy.spark to idle
+    t =    40.98s     Find the Button (First Match)
+    t =    41.00s     Check for interrupting elements affecting "testRunScreen" Button
+    t =    41.01s     Synthesize event
+    t =    41.30s     Wait for com.hearts.healthy.spark to idle
+    t =    41.30s Waiting 10.0s for "完成" Button to exist
+    t =    42.32s     Checking `Expect predicate `existsNoRetry == 1` for object "完成" Button`
+    t =    42.32s         Checking existence of `"完成" Button`
+    t =    42.39s Added attachment named '29-test-result'
+    t =    42.39s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testQuestionnaireResultFlow]' passed (42.614 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testSelfLoveFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:36:35.761
+    t =     0.02s Set Up
+    t =     0.02s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:21714
+2026-12-11 19:36:35.794 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:36:35.794 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:36:36.822 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:36:36.822 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:36:36.833 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.27s         Setting up automation session
+    t =     1.56s         Wait for com.hearts.healthy.spark to idle
+    t =     2.63s Waiting 20.0s for "openSettings" Button to exist
+    t =     3.65s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     3.65s         Checking existence of `"openSettings" Button`
+    t =     3.76s Tap "openSettings" Button
+    t =     3.76s     Wait for com.hearts.healthy.spark to idle
+    t =     3.76s     Find the "openSettings" Button
+    t =     3.78s     Check for interrupting elements affecting "openSettings" Button
+    t =     3.80s     Synthesize event
+    t =     4.09s     Wait for com.hearts.healthy.spark to idle
+    t =     4.49s Waiting 12.0s for "设置" NavigationBar to exist
+    t =     5.51s     Checking `Expect predicate `existsNoRetry == 1` for object "设置" NavigationBar`
+    t =     5.52s         Checking existence of `"设置" NavigationBar`
+    t =     5.60s Find the "自爱计划" StaticText
+    t =     5.68s Find the "自爱计划" StaticText
+    t =     5.76s Find the "自爱计划" StaticText
+    t =     5.84s Find the "自爱计划" StaticText
+    t =     5.92s Find the "自爱计划" StaticText
+    t =     6.01s Tap "自爱计划" StaticText
+    t =     6.01s     Wait for com.hearts.healthy.spark to idle
+    t =     6.01s     Find the "自爱计划" StaticText
+    t =     6.08s     Check for interrupting elements affecting "自爱计划" StaticText
+    t =     6.11s     Synthesize event
+    t =     6.39s     Wait for com.hearts.healthy.spark to idle
+    t =     6.76s Waiting 12.0s for "培养好习惯" StaticText to exist
+    t =     7.77s     Checking `Expect predicate `existsNoRetry == 1` for object "培养好习惯" StaticText`
+    t =     7.77s         Checking existence of `"培养好习惯" StaticText`
+    t =     7.86s Added attachment named '20-self-love-empty'
+    t =     7.86s Waiting 8.0s for Button (First Match) to exist
+    t =     8.86s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =     8.87s         Checking existence of `Button (First Match)`
+    t =     8.89s Tap Button (First Match)
+    t =     8.89s     Wait for com.hearts.healthy.spark to idle
+    t =     8.90s     Find the Button (First Match)
+    t =     8.91s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =     8.92s     Synthesize event
+    t =     9.21s     Wait for com.hearts.healthy.spark to idle
+    t =     9.22s Waiting 10.0s for Button (First Match) to exist
+    t =    10.23s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    10.23s         Checking existence of `Button (First Match)`
+    t =    10.31s Added attachment named '21-self-love-intro'
+    t =    10.31s Tap Button (First Match)
+    t =    10.31s     Wait for com.hearts.healthy.spark to idle
+    t =    10.31s     Find the Button (First Match)
+    t =    10.32s     Check for interrupting elements affecting "selfLoveIntroContinue" Button
+    t =    10.33s     Synthesize event
+    t =    10.61s     Wait for com.hearts.healthy.spark to idle
+    t =    10.62s Waiting 8.0s for Button (First Match) to exist
+    t =    11.63s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    11.63s         Checking existence of `Button (First Match)`
+    t =    11.66s Tap Button (First Match)
+    t =    11.66s     Wait for com.hearts.healthy.spark to idle
+    t =    11.66s     Find the Button (First Match)
+    t =    11.67s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =    11.68s     Synthesize event
+    t =    11.97s     Wait for com.hearts.healthy.spark to idle
+    t =    11.98s Waiting 8.0s for Button (First Match) to exist
+    t =    13.00s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    13.00s         Checking existence of `Button (First Match)`
+    t =    13.03s Tap Button (First Match)
+    t =    13.03s     Wait for com.hearts.healthy.spark to idle
+    t =    13.04s     Find the Button (First Match)
+    t =    13.06s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =    13.07s     Synthesize event
+    t =    13.35s     Wait for com.hearts.healthy.spark to idle
+    t =    13.36s Waiting 8.0s for Button (First Match) to exist
+    t =    14.38s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    14.38s         Checking existence of `Button (First Match)`
+    t =    14.41s Tap Button (First Match)
+    t =    14.41s     Wait for com.hearts.healthy.spark to idle
+    t =    14.41s     Find the Button (First Match)
+    t =    14.43s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =    14.44s     Synthesize event
+    t =    14.73s     Wait for com.hearts.healthy.spark to idle
+    t =    14.73s Waiting 8.0s for Button (First Match) to exist
+    t =    15.75s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    15.75s         Checking existence of `Button (First Match)`
+    t =    15.78s Tap Button (First Match)
+    t =    15.78s     Wait for com.hearts.healthy.spark to idle
+    t =    15.78s     Find the Button (First Match)
+    t =    15.80s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =    15.81s     Synthesize event
+    t =    16.09s     Wait for com.hearts.healthy.spark to idle
+    t =    16.10s Waiting 8.0s for Button (First Match) to exist
+    t =    17.12s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    17.12s         Checking existence of `Button (First Match)`
+    t =    17.15s Tap Button (First Match)
+    t =    17.15s     Wait for com.hearts.healthy.spark to idle
+    t =    17.15s     Find the Button (First Match)
+    t =    17.17s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =    17.18s     Synthesize event
+    t =    17.47s     Wait for com.hearts.healthy.spark to idle
+    t =    17.47s Waiting 8.0s for Button (First Match) to exist
+    t =    18.49s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    18.49s         Checking existence of `Button (First Match)`
+    t =    18.52s Tap Button (First Match)
+    t =    18.52s     Wait for com.hearts.healthy.spark to idle
+    t =    18.53s     Find the Button (First Match)
+    t =    18.54s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =    18.55s     Synthesize event
+    t =    18.84s     Wait for com.hearts.healthy.spark to idle
+    t =    18.85s Waiting 8.0s for Button (First Match) to exist
+    t =    19.86s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    19.87s         Checking existence of `Button (First Match)`
+    t =    19.89s Tap Button (First Match)
+    t =    19.89s     Wait for com.hearts.healthy.spark to idle
+    t =    19.90s     Find the Button (First Match)
+    t =    19.91s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =    19.92s     Synthesize event
+    t =    20.21s     Wait for com.hearts.healthy.spark to idle
+    t =    20.21s Waiting 8.0s for Button (First Match) to exist
+    t =    21.22s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    21.22s         Checking existence of `Button (First Match)`
+    t =    21.25s Tap Button (First Match)
+    t =    21.25s     Wait for com.hearts.healthy.spark to idle
+    t =    21.26s     Find the Button (First Match)
+    t =    21.28s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =    21.29s     Synthesize event
+    t =    21.58s     Wait for com.hearts.healthy.spark to idle
+    t =    21.58s Waiting 12.0s for Button (First Match) to exist
+    t =    22.60s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    22.60s         Checking existence of `Button (First Match)`
+    t =    22.62s         Capturing element debug description
+    t =    23.63s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    23.63s         Checking existence of `Button (First Match)`
+    t =    23.65s         Capturing element debug description
+    t =    24.67s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    24.67s         Checking existence of `Button (First Match)`
+    t =    24.75s Added attachment named '22-self-love-ready'
+    t =    24.75s Tap Button (First Match)
+    t =    24.75s     Wait for com.hearts.healthy.spark to idle
+    t =    24.75s     Find the Button (First Match)
+    t =    24.76s     Check for interrupting elements affecting "selfLoveScreen" Button
+    t =    24.77s     Synthesize event
+    t =    25.05s     Wait for com.hearts.healthy.spark to idle
+    t =    25.05s Waiting 10.0s for "14 天自爱计划" StaticText to exist
+    t =    26.06s     Checking `Expect predicate `existsNoRetry == 1` for object "14 天自爱计划" StaticText`
+    t =    26.07s         Checking existence of `"14 天自爱计划" StaticText`
+    t =    26.19s Added attachment named '23-self-love-calendar'
+    t =    26.19s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testSelfLoveFlow]' passed (26.407 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testSettingsAndWidgetFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:37:02.169
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:21884
+2026-12-11 19:37:02.221 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:37:02.221 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:37:03.249 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:37:03.250 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:37:03.259 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.29s         Setting up automation session
+    t =     1.56s         Wait for com.hearts.healthy.spark to idle
+    t =     2.63s Waiting 20.0s for "openSettings" Button to exist
+    t =     3.65s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     3.65s         Checking existence of `"openSettings" Button`
+    t =     3.75s Tap "openSettings" Button
+    t =     3.75s     Wait for com.hearts.healthy.spark to idle
+    t =     3.75s     Find the "openSettings" Button
+    t =     3.77s     Check for interrupting elements affecting "openSettings" Button
+    t =     3.79s     Synthesize event
+    t =     4.08s     Wait for com.hearts.healthy.spark to idle
+    t =     4.48s Waiting 12.0s for "设置" NavigationBar to exist
+    t =     5.50s     Checking `Expect predicate `existsNoRetry == 1` for object "设置" NavigationBar`
+    t =     5.50s         Checking existence of `"设置" NavigationBar`
+    t =     5.62s Added attachment named '16-settings'
+    t =     5.62s Find the "小组件" StaticText
+    t =     5.72s Find the "小组件" StaticText
+    t =     5.81s Find the "小组件" StaticText
+    t =     5.89s Find the "小组件" StaticText
+    t =     5.98s Find the "小组件" StaticText
+    t =     6.06s Tap "小组件" StaticText
+    t =     6.06s     Wait for com.hearts.healthy.spark to idle
+    t =     6.06s     Find the "小组件" StaticText
+    t =     6.13s     Check for interrupting elements affecting "小组件" StaticText
+    t =     6.15s     Synthesize event
+    t =     6.43s     Wait for com.hearts.healthy.spark to idle
+    t =     6.78s Waiting 10.0s for "如何把小组件添加到主屏幕" StaticText to exist
+    t =     7.80s     Checking `Expect predicate `existsNoRetry == 1` for object "如何把小组件添加到主屏幕" StaticText`
+    t =     7.80s         Checking existence of `"如何把小组件添加到主屏幕" StaticText`
+    t =     7.92s Added attachment named '17-widget-guide'
+    t =     7.92s Tap "关闭" Button
+    t =     7.93s     Wait for com.hearts.healthy.spark to idle
+    t =     7.93s     Find the "关闭" Button
+    t =     7.94s     Check for interrupting elements affecting "widgetGuideScreen" Button
+    t =     7.96s     Synthesize event
+    t =     8.24s     Wait for com.hearts.healthy.spark to idle
+    t =     8.58s Waiting 8.0s for "设置" NavigationBar to exist
+    t =     9.60s     Checking `Expect predicate `existsNoRetry == 1` for object "设置" NavigationBar`
+    t =     9.60s         Checking existence of `"设置" NavigationBar`
+    t =     9.67s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testSettingsAndWidgetFlow]' passed (9.915 seconds).
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testTestsTabFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:37:12.086
+    t =     0.03s Set Up
+    t =     0.03s Open com.hearts.healthy.spark
+    t =     0.03s     Launch com.hearts.healthy.spark
+    t =     0.03s         Terminate com.hearts.healthy.spark:22051
+2026-12-11 19:37:12.135 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:37:12.135 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:37:13.164 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:37:13.164 xcodebuild[21384:1209724] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:37:13.174 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.28s         Setting up automation session
+    t =     1.51s         Wait for com.hearts.healthy.spark to idle
+    t =     2.57s Waiting 20.0s for "openSettings" Button to exist
+    t =     3.59s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     3.59s         Checking existence of `"openSettings" Button`
+    t =     3.70s Tap "tabTests" Button
+    t =     3.70s     Wait for com.hearts.healthy.spark to idle
+    t =     3.70s     Find the "tabTests" Button
+    t =     3.72s     Check for interrupting elements affecting "tabTests" Button
+    t =     3.73s     Synthesize event
+    t =     4.02s     Wait for com.hearts.healthy.spark to idle
+    t =     4.02s Waiting 10.0s for "心理与健康测试" StaticText to exist
+    t =     5.03s     Checking `Expect predicate `existsNoRetry == 1` for object "心理与健康测试" StaticText`
+    t =     5.03s         Checking existence of `"心理与健康测试" StaticText`
+    t =     5.13s Added attachment named '11-tests-tab'
+    t =     5.13s Tap "testGroup_stress" Button
+    t =     5.13s     Wait for com.hearts.healthy.spark to idle
+    t =     5.13s     Find the "testGroup_stress" Button
+    t =     5.14s     Check for interrupting elements affecting "testGroup_stress" Button
+    t =     5.16s     Synthesize event
+    t =     5.44s     Wait for com.hearts.healthy.spark to idle
+    t =     5.78s Waiting 10.0s for "testRow_8" Button to exist
+    t =     6.79s     Checking `Expect predicate `existsNoRetry == 1` for object "testRow_8" Button`
+    t =     6.79s         Checking existence of `"testRow_8" Button`
+    t =     6.89s Added attachment named '12-test-group'
+    t =     6.89s Tap "testRow_8" Button
+    t =     6.89s     Wait for com.hearts.healthy.spark to idle
+    t =     6.89s     Find the "testRow_8" Button
+    t =     6.90s     Check for interrupting elements affecting "testRow_8" Button
+    t =     6.91s     Synthesize event
+    t =     7.20s     Wait for com.hearts.healthy.spark to idle
+    t =     7.53s Waiting 10.0s for "startTestButton" Button to exist
+    t =     8.55s     Checking `Expect predicate `existsNoRetry == 1` for object "startTestButton" Button`
+    t =     8.55s         Checking existence of `"startTestButton" Button`
+    t =     8.63s Added attachment named '13-test-intro'
+    t =     8.64s Tap "startTestButton" Button
+    t =     8.64s     Wait for com.hearts.healthy.spark to idle
+    t =     8.64s     Find the "startTestButton" Button
+    t =     8.64s     Check for interrupting elements affecting "startTestButton" Button
+    t =     8.65s     Synthesize event
+    t =     8.94s     Wait for com.hearts.healthy.spark to idle
+    t =     9.28s Waiting 10.0s for "我已知晓" Button to exist
+    t =    10.29s     Checking `Expect predicate `existsNoRetry == 1` for object "我已知晓" Button`
+    t =    10.29s         Checking existence of `"我已知晓" Button`
+    t =    10.38s Added attachment named '14-test-disclaimer'
+    t =    10.38s Tap "我已知晓" Button
+    t =    10.38s     Wait for com.hearts.healthy.spark to idle
+    t =    10.38s     Find the "我已知晓" Button
+    t =    10.39s     Check for interrupting elements affecting "testDisclaimerScreen" Button
+    t =    10.50s     Synthesize event
+    t =    10.79s     Wait for com.hearts.healthy.spark to idle
+    t =    11.15s Waiting 10.0s for StaticText (First Match) to exist
+    t =    12.17s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    12.17s         Checking existence of `StaticText (First Match)`
+    t =    12.25s Added attachment named '15-test-question'
+    t =    12.25s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testTestsTabFlow]' passed (12.466 seconds).
+Test Suite 'NavigationUITests' passed at 2026-12-11 19:37:24.551.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 167.823 (167.832) seconds
+Test Suite 'HealthZhangshijieDalloUITests.xctest' passed at 2026-12-11 19:37:24.553.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 167.823 (167.833) seconds
+Test Suite 'All tests' passed at 2026-12-11 19:37:24.554.
+	 Executed 10 tests, with 0 failures (0 unexpected) in 167.823 (167.835) seconds
+2026-12-11 19:37:24.587 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:37:24.587 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:37:24.597 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:37:24.597 xcodebuild[21384:1209724] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:37:24.866 xcodebuild[21384:1209724] [MT] IDETestOperationsObserverDebug: 168.859 elapsed -- Testing started completed.
+2026-12-11 19:37:24.866 xcodebuild[21384:1209724] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-11 19:37:24.866 xcodebuild[21384:1209724] [MT] IDETestOperationsObserverDebug: 168.860 sec, +168.860 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Logs/Test/Test-HealthZhangshijieDallo-2026.12.11_19-34-35-+0800.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

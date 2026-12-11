@@ -1,0 +1,116 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project HealthZhangshijieDallo.xcodeproj -scheme HealthZhangshijieDallo -destination "platform=iOS Simulator,name=iPhone 16,OS=18.0" -derivedDataPath ./DerivedData test "-only-testing:HealthZhangshijieDalloUITests/NavigationUITests/testPaywallAndRetentionFlow"
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'HealthZhangshijieDalloUITests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDalloTests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules
+
+2026-12-11 19:21:25.337 xcodebuild[15789:1169372] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:21:28.927812+0800 HealthZhangshijieDalloUITests-Runner[15894:1169816] [Default] Running tests...
+Test Suite 'Selected tests' started at 2026-12-11 19:21:29.393.
+Test Suite 'HealthZhangshijieDalloUITests.xctest' started at 2026-12-11 19:21:29.393.
+Test Suite 'NavigationUITests' started at 2026-12-11 19:21:29.393.
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testPaywallAndRetentionFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:21:29.394
+    t =     0.05s Set Up
+    t =     0.05s Open com.hearts.healthy.spark
+    t =     0.05s     Launch com.hearts.healthy.spark
+2026-12-11 19:21:29.617 xcodebuild[15789:1169372] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:21:29.617 xcodebuild[15789:1169372] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:21:29.627 xcodebuild[15789:1169372] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     0.63s         Setting up automation session
+    t =     0.83s         Wait for com.hearts.healthy.spark to idle
+    t =     2.19s Waiting 20.0s for "premiumBanner" Button to exist
+    t =     3.22s     Checking `Expect predicate `existsNoRetry == 1` for object "premiumBanner" Button`
+    t =     3.22s         Checking existence of `"premiumBanner" Button`
+    t =     3.37s Tap "premiumBanner" Button
+    t =     3.37s     Wait for com.hearts.healthy.spark to idle
+    t =     3.37s     Find the "premiumBanner" Button
+    t =     3.39s     Check for interrupting elements affecting "premiumBanner" Button
+    t =     3.41s     Synthesize event
+    t =     3.71s     Wait for com.hearts.healthy.spark to idle
+    t =     4.17s Waiting 10.0s for "脉迹高级版" StaticText to exist
+    t =     5.21s     Checking `Expect predicate `existsNoRetry == 1` for object "脉迹高级版" StaticText`
+    t =     5.21s         Checking existence of `"脉迹高级版" StaticText`
+    t =     5.35s Added attachment named '30-paywall'
+    t =     5.35s Tap "关闭优惠" Button
+    t =     5.35s     Wait for com.hearts.healthy.spark to idle
+    t =     5.36s     Find the "关闭优惠" Button
+    t =     5.38s     Check for interrupting elements affecting "paywallScreen" Button
+    t =     5.40s     Synthesize event
+    t =     5.69s     Wait for com.hearts.healthy.spark to idle
+    t =     5.69s Waiting 10.0s for "等等，先别走" StaticText to exist
+    t =     6.72s     Checking `Expect predicate `existsNoRetry == 1` for object "等等，先别走" StaticText`
+    t =     6.72s         Checking existence of `"等等，先别走" StaticText`
+    t =     6.83s Added attachment named '31-retention-level1'
+    t =     6.83s Tap "再看看" Button
+    t =     6.83s     Wait for com.hearts.healthy.spark to idle
+    t =     6.83s     Find the "再看看" Button
+    t =     6.85s     Check for interrupting elements affecting "paywallScreen" Button
+    t =     6.87s     Synthesize event
+    t =     7.16s     Wait for com.hearts.healthy.spark to idle
+    t =     7.16s Waiting 8.0s for "我们真的不想和你告别" StaticText to exist
+    t =     8.19s     Checking `Expect predicate `existsNoRetry == 1` for object "我们真的不想和你告别" StaticText`
+    t =     8.19s         Checking existence of `"我们真的不想和你告别" StaticText`
+    t =     8.32s Added attachment named '32-retention-level2'
+    t =     8.32s Tap "再看看" Button
+    t =     8.32s     Wait for com.hearts.healthy.spark to idle
+    t =     8.32s     Find the "再看看" Button
+    t =     8.34s     Check for interrupting elements affecting "paywallScreen" Button
+    t =     8.36s     Synthesize event
+    t =     8.65s     Wait for com.hearts.healthy.spark to idle
+    t =     8.65s Waiting 8.0s for "最后的机会" StaticText to exist
+    t =     9.68s     Checking `Expect predicate `existsNoRetry == 1` for object "最后的机会" StaticText`
+    t =     9.68s         Checking existence of `"最后的机会" StaticText`
+    t =     9.80s Added attachment named '33-retention-level3'
+    t =     9.80s Tear Down
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testPaywallAndRetentionFlow]' passed (10.053 seconds).
+Test Suite 'NavigationUITests' passed at 2026-12-11 19:21:39.447.
+	 Executed 1 test, with 0 failures (0 unexpected) in 10.053 (10.054) seconds
+Test Suite 'HealthZhangshijieDalloUITests.xctest' passed at 2026-12-11 19:21:39.448.
+	 Executed 1 test, with 0 failures (0 unexpected) in 10.053 (10.055) seconds
+Test Suite 'Selected tests' passed at 2026-12-11 19:21:39.448.
+	 Executed 1 test, with 0 failures (0 unexpected) in 10.053 (10.056) seconds
+2026-12-11 19:21:39.485 xcodebuild[15789:1169372] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:21:39.485 xcodebuild[15789:1169372] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:21:39.494 xcodebuild[15789:1169372] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:21:39.494 xcodebuild[15789:1169372] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:21:39.757 xcodebuild[15789:1169372] [MT] IDETestOperationsObserverDebug: 14.471 elapsed -- Testing started completed.
+2026-12-11 19:21:39.757 xcodebuild[15789:1169372] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-11 19:21:39.757 xcodebuild[15789:1169372] [MT] IDETestOperationsObserverDebug: 14.471 sec, +14.471 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Logs/Test/Test-HealthZhangshijieDallo-2026.12.11_19-21-24-+0800.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

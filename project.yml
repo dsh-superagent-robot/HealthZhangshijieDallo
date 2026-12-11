@@ -1,51 +1,94 @@
-# Xcodegen 示例配置（带注释）
-# 说明：所有 `{...}` 占位符必须替换为项目实际值
-# 路径说明：`HealthZhangshijieDallo` 为项目根目录下的源码目录名；`HealthZhangshijieDallo/Info.plist` 为相对项目根目录的文件路径（建议直接用 `HealthZhangshijieDallo/Info.plist`）
-name: HealthZhangshijieDallo # 工程名称
+name: HealthZhangshijieDallo
 
 options:
-  bundleIdPrefix: com.hearts.healthy # Bundle ID 前缀，最终与 PRODUCT_BUNDLE_IDENTIFIER 组合
+  bundleIdPrefix: com.hearts.healthy
   deploymentTarget:
-    iOS: "16.0" # 最低系统版本
-  xcodeVersion: "15.0" # 建议使用的 Xcode 版本
+    iOS: "16.0"
+  xcodeVersion: "16.0"
   generateEmptyDirectories: true
+  createIntermediateGroups: true
 
 settings:
   base:
-    PRODUCT_BUNDLE_IDENTIFIER: com.hearts.healthy.spark # 应用 Bundle ID（可用 com.hearts.healthy.spark 模板）
-    VERSIONING_SYSTEM: "apple-generic" # 版本控制系统
-    INFOPLIST_KEY_CFBundleVersion: "$(CURRENT_PROJECT_VERSION)" # 构建版本写入 Info.plist
-    CURRENT_PROJECT_VERSION: "1" # 构建号
-    MARKETING_VERSION: "1.0.0" # 版本号
-    SWIFT_VERSION: "5.9" # Swift 版本
-    ASSETCATALOG_COMPILER_APPICON_NAME: "AppIcon" # AppIcon 资产组名称
-
-# Target 定义
-# 可以按需添加多个 targets
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    CURRENT_PROJECT_VERSION: "1"
+    MARKETING_VERSION: "1.0.0"
+    VERSIONING_SYSTEM: "apple-generic"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
 
 targets:
   HealthZhangshijieDallo:
-    type: application # target 类型
-    platform: iOS # 平台
+    type: application
+    platform: iOS
     sources:
-      - path: HealthZhangshijieDallo # 源码目录
+      - path: Sources
         excludes:
-          - "**/.DS_Store" # 排除系统文件
+          - "**/.DS_Store"
     settings:
       base:
-        INFOPLIST_FILE: HealthZhangshijieDallo/Info.plist # Info.plist 路径
-        PRODUCT_NAME: "$(TARGET_NAME)" # 产品名称
-        TARGETED_DEVICE_FAMILY: "1" # 固定仅支持 iPhone；禁止改成 2 或 1,2
+        PRODUCT_BUNDLE_IDENTIFIER: com.hearts.healthy.spark
+        PRODUCT_NAME: HealthZhangshijieDallo
+        INFOPLIST_FILE: Sources/Resources/Info.plist
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: Sources/Resources/HealthZhangshijieDallo.entitlements
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE: NO
+        INFOPLIST_KEY_CFBundleDisplayName: "脉迹"
     info:
-      path: HealthZhangshijieDallo/Info.plist # Info.plist 路径（与上面保持一致）
+      path: Sources/Resources/Info.plist
       properties:
         CFBundleDisplayName: "脉迹"
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         UILaunchScreen:
-          UIColorName: LaunchScreenBackground # 启动屏背景色资产
-        UIUserInterfaceStyle: Light # 强制浅色模式
+          UIColorName: LaunchScreenBackground
         UISupportedInterfaceOrientations:
-          - UIInterfaceOrientationPortrait # iPhone 竖屏
+          - UIInterfaceOrientationPortrait
         NSAppTransportSecurity:
-          NSAllowsArbitraryLoads: true # 允许非 HTTPS（必须）
+          NSAllowsArbitraryLoads: true
+        NSCameraUsageDescription: "脉迹需要使用相机采集指尖脉搏，用于测量心率和健康指标。"
+        NSHealthShareUsageDescription: "脉迹读取你的心率、睡眠、步数、活动能量与身体数据，用于计算个性化健康指标。"
+        NSHealthUpdateUsageDescription: "脉迹将你的心率和体重写入健康 App，便于统一查看和记录。"
+        NSUserNotificationsUsageDescription: "脉迹使用通知提醒你完成习惯和健康计划。"
+        ITSAppUsesNonExemptEncryption: false
+        CFBundleURLTypes:
+          - CFBundleURLName: com.hearts.healthy.spark
+            CFBundleURLSchemes:
+              - pulsetrail
+    scheme:
+      testTargets:
+        - HealthZhangshijieDalloTests
+        - HealthZhangshijieDalloUITests
+      gatherCoverageData: false
+
+  HealthZhangshijieDalloTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: HealthZhangshijieDallo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hearts.healthy.spark.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/HealthZhangshijieDallo.app/HealthZhangshijieDallo"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+
+  HealthZhangshijieDalloUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+    dependencies:
+      - target: HealthZhangshijieDallo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hearts.healthy.spark.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: HealthZhangshijieDallo

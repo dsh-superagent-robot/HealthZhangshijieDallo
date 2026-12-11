@@ -1,0 +1,964 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1076472084607C8CB047FCE9 /* PaywallHZCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33D3D02CEC058D6923749EA6 /* PaywallHZCoordinator.swift */; };
+		1476E597E8BE02BBCF89BDC4 /* ProfileWheelFormHZ.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB7CD6A790EA9C287493DD1 /* ProfileWheelFormHZ.swift */; };
+		1DC231E9D86D9F551D495C5B /* DietCatalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 05800C47376E67898E17DDF3 /* DietCatalog.json */; };
+		1FE3DF6866A8A65978E0C27D /* RecordsHZRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B75DBB11EE375BA57ED7874 /* RecordsHZRecord.swift */; };
+		20818DEE9DED779E141E78FA /* AchievementsHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CB17980F7AB38FFDB6D5A2E /* AchievementsHZView.swift */; };
+		266248DC505C9D21E6C39040 /* ResultSummaryHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA66B4E1821EFFA50D5056DE /* ResultSummaryHZView.swift */; };
+		27B0FA640858D4A27D53411B /* TestFlowHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68228A5BFEC4B68430711EFA /* TestFlowHZView.swift */; };
+		2808D8ECDD7B582F1A36D26C /* HabitsHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36A17274B7C81963CA72B1F /* HabitsHZView.swift */; };
+		3BC3B4E89BCFB7600850EFAC /* RecordsHZFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 429E8FC14FB3DD022345054C /* RecordsHZFeature.swift */; };
+		3C6A1DD62C967DE9DEEDBDE4 /* FileHZStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 762BEA071C4570739EB776DE /* FileHZStorage.swift */; };
+		3DC0C884C733A55BD49321DD /* PaywallHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86C7390C2F026D093FA68B20 /* PaywallHZView.swift */; };
+		40415C857BF795B3D1B25546 /* AppHZError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23EB255181CC5B6139ED5A1A /* AppHZError.swift */; };
+		413A0C961B489735FE9B66A7 /* SaveHZEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66606E9CB55574825CD15D95 /* SaveHZEffect.swift */; };
+		42F26D47C848868996C9F483 /* ResultDetailHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C18756181A09775E32A37EE2 /* ResultDetailHZView.swift */; };
+		442661C1F7AA39BA2760651C /* DailyAdvice.json in Resources */ = {isa = PBXBuildFile; fileRef = 2B00CEB7BF2EAF24299513C0 /* DailyAdvice.json */; };
+		47C8B0666DBA72AF015FA116 /* HealthMetricsHZEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2579564E2A935DB8E4792F58 /* HealthMetricsHZEngine.swift */; };
+		5041E4CE825803BD4C843906 /* HealthZhangshijieDalloApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 395B2FE212D76B8D524233A0 /* HealthZhangshijieDalloApp.swift */; };
+		557FFAF3ABFA6E91CBA18FBB /* DietHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A092D20D0305996812CFD37 /* DietHZView.swift */; };
+		59699F51BAF0B6483B037055 /* GradingTables.json in Resources */ = {isa = PBXBuildFile; fileRef = E83926DFF032C75ADDD8538B /* GradingTables.json */; };
+		5A0D48616E0D7076A4DEF07F /* NotificationHZManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F82AB0594DE9078452D4CFD /* NotificationHZManager.swift */; };
+		5A9EFA8231393DFFC2C2F596 /* FunctionalHZCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACE021D05C0A9AF0FB9F5C12 /* FunctionalHZCore.swift */; };
+		5DBEF585B00567E2197C3AB8 /* LoveChallenges.json in Resources */ = {isa = PBXBuildFile; fileRef = 5FD0712C1897C0518CB09888 /* LoveChallenges.json */; };
+		676E0AA6194E9F1E9D8432AC /* SubscriptionHZManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1329DF35B0F5878F9D558AD /* SubscriptionHZManager.swift */; };
+		6C40E31C9C7C933885B272FD /* MetricDetailHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1EA7A93434703BE0AFE9683 /* MetricDetailHZView.swift */; };
+		70A75E74857B52DE156483E3 /* TierCopyHZ.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19A96B1A15DF669B60418ABB /* TierCopyHZ.swift */; };
+		722797AA6AEF0B070058422E /* EditHZRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F0A37A66B6E234079D65B73 /* EditHZRules.swift */; };
+		73A829D2DDA9B5DCA7BBCABC /* MeasureTypeHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8364255DF273F28E7987F5D2 /* MeasureTypeHZView.swift */; };
+		759152CF241801452049D6AD /* HeartFacts.json in Resources */ = {isa = PBXBuildFile; fileRef = 4B1C31C1E6748D3AE55AC6E0 /* HeartFacts.json */; };
+		76BBF206982720E310B845A0 /* TestsHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 138BE87311E1AFB1143B26BE /* TestsHZView.swift */; };
+		77F42D6C22C1953CC13276A8 /* PreviewHZWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2575A6EE644F352B2D707BAD /* PreviewHZWorkspace.swift */; };
+		7F8E8B7513F5D1BAC821D747 /* PPGCaptureHZService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC80AC066CB59945A0420A30 /* PPGCaptureHZService.swift */; };
+		80EE19F76AE3C299AB8143D0 /* NavigationUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09B231CBDA7914A8300493DC /* NavigationUITests.swift */; };
+		837750E70063B246CDFF1381 /* MeasureSessionHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D666B839CEB6594FF0F6473 /* MeasureSessionHZView.swift */; };
+		8740008C59A6DBA8AED1076D /* OnboardingHZFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D71F5A3DEA9356C16A776ED /* OnboardingHZFlowView.swift */; };
+		92D0DD018C1CFC92EA409DC9 /* SelfLoveHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43342EC723463F57001C7DF6 /* SelfLoveHZView.swift */; };
+		943E3E013C9060AC831E1041 /* Articles.json in Resources */ = {isa = PBXBuildFile; fileRef = 4CDF77C0258556E75FB73214 /* Articles.json */; };
+		9F02BBE1F92775DD75BAA617 /* FeatureHZAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CD9EFEC27B5009E2FDC7823 /* FeatureHZAPI.swift */; };
+		A0A5A26A8CAC0F0DDED87DA6 /* RecordsHZChange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005E8094B6412316C8B5366F /* RecordsHZChange.swift */; };
+		A2FA4D694D2662A557E143A4 /* HZTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE65BA33DC5430157C5A05D2 /* HZTheme.swift */; };
+		AC0C5271F846DA11F513E254 /* RecordsHZRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = C47DAD8770A320E008BAD33F /* RecordsHZRepository.swift */; };
+		ACD1F7FA2E61F08F601C9B1D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 520C2E4A81F5D971F686BF43 /* Assets.xcassets */; };
+		AE1BEDD1638EBF999C15FD76 /* TestCatalog.json in Resources */ = {isa = PBXBuildFile; fileRef = 65AB167A625E2CBC0655DF90 /* TestCatalog.json */; };
+		AE894EA7E664C45A43DA15EE /* RecordsHZAssembly.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C502CCA8FD2745373B0978 /* RecordsHZAssembly.swift */; };
+		B46BD366D86C857526AA7382 /* DashboardHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FD6F3FE62B11BD3C144DCF1 /* DashboardHZView.swift */; };
+		B8AD3FC1B3DBAC51A7E950B3 /* AppHZStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D46852F745179980877D534 /* AppHZStore.swift */; };
+		B8F75A29AD39AEAAD12F947A /* DietMealHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81E6C6A8BB948EE3B11861B3 /* DietMealHZView.swift */; };
+		C47AB69E8E3325E5D8AE7B48 /* SubscriptionHZCipher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42E2C93FBF877022DE0EA881 /* SubscriptionHZCipher.swift */; };
+		C595B8E5086422824932DAEF /* CoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5831E135A2735BC488B18CE4 /* CoreTests.swift */; };
+		CF8601F9E7AAC062CCA627D5 /* SettingsHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0970E06426F5AB3D2D0CBB6C /* SettingsHZView.swift */; };
+		DB1EA8AD49477212D1E3139C /* ArticleReaderHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A438016E03A725FF3850CDE4 /* ArticleReaderHZView.swift */; };
+		E01F3E02C96E3D3A5AF27BB8 /* HeartRiskHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27EBF8F88A3B69D5D381BB73 /* HeartRiskHZView.swift */; };
+		E360A00121AF3C1EBA372AB5 /* AddDataHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6841CE603BB5B0973F6902F /* AddDataHZView.swift */; };
+		E5192DA94D0F99D692102CE0 /* HZComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7867131C3217D3DFD2242E58 /* HZComponents.swift */; };
+		E65A91591F281EE8C40C7544 /* ContentHZRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5177C3C948449336FB9D3A9C /* ContentHZRepository.swift */; };
+		E85DEC869B72E99DDD9A18B9 /* HealthKitHZManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36E8DE4FBAA00DF21EBDB33E /* HealthKitHZManager.swift */; };
+		E95514C4EF5C9161CA2845E4 /* GradeHZEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2132794A9C59CF500D71445 /* GradeHZEngine.swift */; };
+		EB68DEFCC574D0F114914A9F /* HelpAndWidgetHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A27C63CCCCC35F405DEAE8D /* HelpAndWidgetHZView.swift */; };
+		EEB906D27DEC73ACB93ABF32 /* InAppMessagesHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C622412A38EA300EC6FD2C0 /* InAppMessagesHZView.swift */; };
+		EFB41BBF626889E33FB5FA06 /* BootstrapHZScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F892DD5BB8D8FA5E85A6F7E6 /* BootstrapHZScreen.swift */; };
+		FF37EFDD689BC855C0779EB2 /* HeartHealthHZView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C6D884A6BF842B3D33685F1 /* HeartHealthHZView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1219E9802FD6D44326D0BD17 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10B6EA2F06D80F648F8A831C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22B428B44E1B5A84FAAFFC22;
+			remoteInfo = HealthZhangshijieDallo;
+		};
+		7EE6D4A0E81EB106CF757631 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10B6EA2F06D80F648F8A831C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22B428B44E1B5A84FAAFFC22;
+			remoteInfo = HealthZhangshijieDallo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		005E8094B6412316C8B5366F /* RecordsHZChange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsHZChange.swift; sourceTree = "<group>"; };
+		05800C47376E67898E17DDF3 /* DietCatalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = DietCatalog.json; sourceTree = "<group>"; };
+		0970E06426F5AB3D2D0CBB6C /* SettingsHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsHZView.swift; sourceTree = "<group>"; };
+		09B231CBDA7914A8300493DC /* NavigationUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationUITests.swift; sourceTree = "<group>"; };
+		0FB7CD6A790EA9C287493DD1 /* ProfileWheelFormHZ.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileWheelFormHZ.swift; sourceTree = "<group>"; };
+		138BE87311E1AFB1143B26BE /* TestsHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestsHZView.swift; sourceTree = "<group>"; };
+		19A96B1A15DF669B60418ABB /* TierCopyHZ.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TierCopyHZ.swift; sourceTree = "<group>"; };
+		1A092D20D0305996812CFD37 /* DietHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietHZView.swift; sourceTree = "<group>"; };
+		1CB17980F7AB38FFDB6D5A2E /* AchievementsHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsHZView.swift; sourceTree = "<group>"; };
+		23EB255181CC5B6139ED5A1A /* AppHZError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppHZError.swift; sourceTree = "<group>"; };
+		2575A6EE644F352B2D707BAD /* PreviewHZWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewHZWorkspace.swift; sourceTree = "<group>"; };
+		2579564E2A935DB8E4792F58 /* HealthMetricsHZEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthMetricsHZEngine.swift; sourceTree = "<group>"; };
+		27EBF8F88A3B69D5D381BB73 /* HeartRiskHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRiskHZView.swift; sourceTree = "<group>"; };
+		2B00CEB7BF2EAF24299513C0 /* DailyAdvice.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = DailyAdvice.json; sourceTree = "<group>"; };
+		33D3D02CEC058D6923749EA6 /* PaywallHZCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallHZCoordinator.swift; sourceTree = "<group>"; };
+		36E8DE4FBAA00DF21EBDB33E /* HealthKitHZManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitHZManager.swift; sourceTree = "<group>"; };
+		395B2FE212D76B8D524233A0 /* HealthZhangshijieDalloApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthZhangshijieDalloApp.swift; sourceTree = "<group>"; };
+		429E8FC14FB3DD022345054C /* RecordsHZFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsHZFeature.swift; sourceTree = "<group>"; };
+		42E2C93FBF877022DE0EA881 /* SubscriptionHZCipher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionHZCipher.swift; sourceTree = "<group>"; };
+		43342EC723463F57001C7DF6 /* SelfLoveHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfLoveHZView.swift; sourceTree = "<group>"; };
+		49D92E8CB248F1BC7F837752 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4A27C63CCCCC35F405DEAE8D /* HelpAndWidgetHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpAndWidgetHZView.swift; sourceTree = "<group>"; };
+		4B1C31C1E6748D3AE55AC6E0 /* HeartFacts.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = HeartFacts.json; sourceTree = "<group>"; };
+		4CDF77C0258556E75FB73214 /* Articles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Articles.json; sourceTree = "<group>"; };
+		4D666B839CEB6594FF0F6473 /* MeasureSessionHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeasureSessionHZView.swift; sourceTree = "<group>"; };
+		4FD6F3FE62B11BD3C144DCF1 /* DashboardHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardHZView.swift; sourceTree = "<group>"; };
+		5177C3C948449336FB9D3A9C /* ContentHZRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentHZRepository.swift; sourceTree = "<group>"; };
+		520C2E4A81F5D971F686BF43 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5831E135A2735BC488B18CE4 /* CoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreTests.swift; sourceTree = "<group>"; };
+		5FD0712C1897C0518CB09888 /* LoveChallenges.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = LoveChallenges.json; sourceTree = "<group>"; };
+		65AB167A625E2CBC0655DF90 /* TestCatalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = TestCatalog.json; sourceTree = "<group>"; };
+		66606E9CB55574825CD15D95 /* SaveHZEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveHZEffect.swift; sourceTree = "<group>"; };
+		68228A5BFEC4B68430711EFA /* TestFlowHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestFlowHZView.swift; sourceTree = "<group>"; };
+		6B75DBB11EE375BA57ED7874 /* RecordsHZRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsHZRecord.swift; sourceTree = "<group>"; };
+		6C622412A38EA300EC6FD2C0 /* InAppMessagesHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InAppMessagesHZView.swift; sourceTree = "<group>"; };
+		762BEA071C4570739EB776DE /* FileHZStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileHZStorage.swift; sourceTree = "<group>"; };
+		7867131C3217D3DFD2242E58 /* HZComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HZComponents.swift; sourceTree = "<group>"; };
+		7AEEB24CAD50D374B2308111 /* HealthZhangshijieDalloTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HealthZhangshijieDalloTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7F0A37A66B6E234079D65B73 /* EditHZRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditHZRules.swift; sourceTree = "<group>"; };
+		7F82AB0594DE9078452D4CFD /* NotificationHZManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationHZManager.swift; sourceTree = "<group>"; };
+		81E6C6A8BB948EE3B11861B3 /* DietMealHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietMealHZView.swift; sourceTree = "<group>"; };
+		8364255DF273F28E7987F5D2 /* MeasureTypeHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeasureTypeHZView.swift; sourceTree = "<group>"; };
+		86C7390C2F026D093FA68B20 /* PaywallHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallHZView.swift; sourceTree = "<group>"; };
+		8D46852F745179980877D534 /* AppHZStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppHZStore.swift; sourceTree = "<group>"; };
+		90D6550EACD9ABFCCCDFF43F /* HealthZhangshijieDallo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HealthZhangshijieDallo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C6D884A6BF842B3D33685F1 /* HeartHealthHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartHealthHZView.swift; sourceTree = "<group>"; };
+		9CD9EFEC27B5009E2FDC7823 /* FeatureHZAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureHZAPI.swift; sourceTree = "<group>"; };
+		9D71F5A3DEA9356C16A776ED /* OnboardingHZFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingHZFlowView.swift; sourceTree = "<group>"; };
+		A438016E03A725FF3850CDE4 /* ArticleReaderHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleReaderHZView.swift; sourceTree = "<group>"; };
+		ACE021D05C0A9AF0FB9F5C12 /* FunctionalHZCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FunctionalHZCore.swift; sourceTree = "<group>"; };
+		BA66B4E1821EFFA50D5056DE /* ResultSummaryHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultSummaryHZView.swift; sourceTree = "<group>"; };
+		BE65BA33DC5430157C5A05D2 /* HZTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HZTheme.swift; sourceTree = "<group>"; };
+		C18756181A09775E32A37EE2 /* ResultDetailHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultDetailHZView.swift; sourceTree = "<group>"; };
+		C1C502CCA8FD2745373B0978 /* RecordsHZAssembly.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsHZAssembly.swift; sourceTree = "<group>"; };
+		C47DAD8770A320E008BAD33F /* RecordsHZRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsHZRepository.swift; sourceTree = "<group>"; };
+		C5F5AB65F348FD8C15B5AF92 /* HealthZhangshijieDallo.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HealthZhangshijieDallo.entitlements; sourceTree = "<group>"; };
+		E2CEF35775364B3221C0A55E /* HealthZhangshijieDalloUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HealthZhangshijieDalloUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E36A17274B7C81963CA72B1F /* HabitsHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitsHZView.swift; sourceTree = "<group>"; };
+		E83926DFF032C75ADDD8538B /* GradingTables.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = GradingTables.json; sourceTree = "<group>"; };
+		EC80AC066CB59945A0420A30 /* PPGCaptureHZService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PPGCaptureHZService.swift; sourceTree = "<group>"; };
+		F1329DF35B0F5878F9D558AD /* SubscriptionHZManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionHZManager.swift; sourceTree = "<group>"; };
+		F1EA7A93434703BE0AFE9683 /* MetricDetailHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricDetailHZView.swift; sourceTree = "<group>"; };
+		F2132794A9C59CF500D71445 /* GradeHZEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradeHZEngine.swift; sourceTree = "<group>"; };
+		F6841CE603BB5B0973F6902F /* AddDataHZView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddDataHZView.swift; sourceTree = "<group>"; };
+		F892DD5BB8D8FA5E85A6F7E6 /* BootstrapHZScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BootstrapHZScreen.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0410AC7184A312CA94CE555D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				520C2E4A81F5D971F686BF43 /* Assets.xcassets */,
+				C5F5AB65F348FD8C15B5AF92 /* HealthZhangshijieDallo.entitlements */,
+				49D92E8CB248F1BC7F837752 /* Info.plist */,
+				494FBC3C4856641F46E86B78 /* Content */,
+				E504F75EF175E36159714BAB /* Legal */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		2A926BF988F7CDCD87EF9581 /* EffectPlans */ = {
+			isa = PBXGroup;
+			children = (
+				ACE021D05C0A9AF0FB9F5C12 /* FunctionalHZCore.swift */,
+			);
+			path = EffectPlans;
+			sourceTree = "<group>";
+		};
+		2E9DBC0D1782BFC0E32A3891 = {
+			isa = PBXGroup;
+			children = (
+				C7C76C8A7C6A4E17C7E884FA /* Sources */,
+				542CF7468A053D864540CD3D /* Tests */,
+				6D906CF9E219DA8D60AD5CB9 /* UITests */,
+				C28F10F87DF839B636310805 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		372697C6DD3EDE1523B640A9 /* Measure */ = {
+			isa = PBXGroup;
+			children = (
+				4D666B839CEB6594FF0F6473 /* MeasureSessionHZView.swift */,
+				8364255DF273F28E7987F5D2 /* MeasureTypeHZView.swift */,
+				EC80AC066CB59945A0420A30 /* PPGCaptureHZService.swift */,
+			);
+			path = Measure;
+			sourceTree = "<group>";
+		};
+		412784CD7D8742AABA5BE027 /* BusinessModels */ = {
+			isa = PBXGroup;
+			children = (
+				23EB255181CC5B6139ED5A1A /* AppHZError.swift */,
+				5177C3C948449336FB9D3A9C /* ContentHZRepository.swift */,
+				7F0A37A66B6E234079D65B73 /* EditHZRules.swift */,
+				9CD9EFEC27B5009E2FDC7823 /* FeatureHZAPI.swift */,
+				F2132794A9C59CF500D71445 /* GradeHZEngine.swift */,
+				005E8094B6412316C8B5366F /* RecordsHZChange.swift */,
+				6B75DBB11EE375BA57ED7874 /* RecordsHZRecord.swift */,
+				C47DAD8770A320E008BAD33F /* RecordsHZRepository.swift */,
+				19A96B1A15DF669B60418ABB /* TierCopyHZ.swift */,
+			);
+			path = BusinessModels;
+			sourceTree = "<group>";
+		};
+		44002A08E0557024B8B7E64A /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		494FBC3C4856641F46E86B78 /* Content */ = {
+			isa = PBXGroup;
+			children = (
+				4CDF77C0258556E75FB73214 /* Articles.json */,
+				2B00CEB7BF2EAF24299513C0 /* DailyAdvice.json */,
+				05800C47376E67898E17DDF3 /* DietCatalog.json */,
+				E83926DFF032C75ADDD8538B /* GradingTables.json */,
+				4B1C31C1E6748D3AE55AC6E0 /* HeartFacts.json */,
+				5FD0712C1897C0518CB09888 /* LoveChallenges.json */,
+				65AB167A625E2CBC0655DF90 /* TestCatalog.json */,
+			);
+			path = Content;
+			sourceTree = "<group>";
+		};
+		542CF7468A053D864540CD3D /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				5831E135A2735BC488B18CE4 /* CoreTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		54F0B8661A741F0E5B844E96 /* Habits */ = {
+			isa = PBXGroup;
+			children = (
+				E36A17274B7C81963CA72B1F /* HabitsHZView.swift */,
+			);
+			path = Habits;
+			sourceTree = "<group>";
+		};
+		5702EE486AD7D008748B6593 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				4A27C63CCCCC35F405DEAE8D /* HelpAndWidgetHZView.swift */,
+				0970E06426F5AB3D2D0CBB6C /* SettingsHZView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		6D906CF9E219DA8D60AD5CB9 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				09B231CBDA7914A8300493DC /* NavigationUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		7C73953A764C5058A5FE8A5C /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				9D71F5A3DEA9356C16A776ED /* OnboardingHZFlowView.swift */,
+				0FB7CD6A790EA9C287493DD1 /* ProfileWheelFormHZ.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		7D9E6A64D4763986ECE9F8D8 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				9C6D884A6BF842B3D33685F1 /* HeartHealthHZView.swift */,
+				27EBF8F88A3B69D5D381BB73 /* HeartRiskHZView.swift */,
+				68228A5BFEC4B68430711EFA /* TestFlowHZView.swift */,
+				138BE87311E1AFB1143B26BE /* TestsHZView.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		863FD6279D23DFFB8EE0C0D4 /* SelfLove */ = {
+			isa = PBXGroup;
+			children = (
+				43342EC723463F57001C7DF6 /* SelfLoveHZView.swift */,
+			);
+			path = SelfLove;
+			sourceTree = "<group>";
+		};
+		8922057E83B8DB334427DB0E /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		98711B7E996331954EFE8975 /* HealthKit */ = {
+			isa = PBXGroup;
+			children = (
+				36E8DE4FBAA00DF21EBDB33E /* HealthKitHZManager.swift */,
+			);
+			path = HealthKit;
+			sourceTree = "<group>";
+		};
+		A89314E772626448DC8D15EF /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				762BEA071C4570739EB776DE /* FileHZStorage.swift */,
+				42E2C93FBF877022DE0EA881 /* SubscriptionHZCipher.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		B7B9EF079301AB9E9A07754A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				7867131C3217D3DFD2242E58 /* HZComponents.swift */,
+				BE65BA33DC5430157C5A05D2 /* HZTheme.swift */,
+				6C622412A38EA300EC6FD2C0 /* InAppMessagesHZView.swift */,
+				7F82AB0594DE9078452D4CFD /* NotificationHZManager.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		BB9EF3088A7BFDE6ED310C58 /* Results */ = {
+			isa = PBXGroup;
+			children = (
+				F6841CE603BB5B0973F6902F /* AddDataHZView.swift */,
+				C18756181A09775E32A37EE2 /* ResultDetailHZView.swift */,
+				BA66B4E1821EFFA50D5056DE /* ResultSummaryHZView.swift */,
+			);
+			path = Results;
+			sourceTree = "<group>";
+		};
+		BBAE12F557E81D0098BED410 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				4FD6F3FE62B11BD3C144DCF1 /* DashboardHZView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		C28F10F87DF839B636310805 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				90D6550EACD9ABFCCCDFF43F /* HealthZhangshijieDallo.app */,
+				7AEEB24CAD50D374B2308111 /* HealthZhangshijieDalloTests.xctest */,
+				E2CEF35775364B3221C0A55E /* HealthZhangshijieDalloUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C7C76C8A7C6A4E17C7E884FA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D95EBBA7A618ED4C7C121967 /* ApplicationRoot */,
+				412784CD7D8742AABA5BE027 /* BusinessModels */,
+				2A926BF988F7CDCD87EF9581 /* EffectPlans */,
+				DB31CCB8C519056D5FD934B0 /* ImperativeShell */,
+				44002A08E0557024B8B7E64A /* Networking */,
+				A89314E772626448DC8D15EF /* Persistence */,
+				DD8E7DAA69CE6E13F3EAE03F /* Presentation */,
+				CCF68E1FB35B56159A1D365B /* PureBusiness */,
+				0410AC7184A312CA94CE555D /* Resources */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		CCF68E1FB35B56159A1D365B /* PureBusiness */ = {
+			isa = PBXGroup;
+			children = (
+				2579564E2A935DB8E4792F58 /* HealthMetricsHZEngine.swift */,
+				66606E9CB55574825CD15D95 /* SaveHZEffect.swift */,
+			);
+			path = PureBusiness;
+			sourceTree = "<group>";
+		};
+		D2389819F4C19AF54B1A7A5F /* Achievements */ = {
+			isa = PBXGroup;
+			children = (
+				1CB17980F7AB38FFDB6D5A2E /* AchievementsHZView.swift */,
+			);
+			path = Achievements;
+			sourceTree = "<group>";
+		};
+		D95EBBA7A618ED4C7C121967 /* ApplicationRoot */ = {
+			isa = PBXGroup;
+			children = (
+				8D46852F745179980877D534 /* AppHZStore.swift */,
+				395B2FE212D76B8D524233A0 /* HealthZhangshijieDalloApp.swift */,
+				C1C502CCA8FD2745373B0978 /* RecordsHZAssembly.swift */,
+			);
+			path = ApplicationRoot;
+			sourceTree = "<group>";
+		};
+		DB31CCB8C519056D5FD934B0 /* ImperativeShell */ = {
+			isa = PBXGroup;
+			children = (
+				429E8FC14FB3DD022345054C /* RecordsHZFeature.swift */,
+			);
+			path = ImperativeShell;
+			sourceTree = "<group>";
+		};
+		DD8E7DAA69CE6E13F3EAE03F /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				F892DD5BB8D8FA5E85A6F7E6 /* BootstrapHZScreen.swift */,
+				2575A6EE644F352B2D707BAD /* PreviewHZWorkspace.swift */,
+				D2389819F4C19AF54B1A7A5F /* Achievements */,
+				DFD5AC54EE80046EA8F22E60 /* Articles */,
+				B7B9EF079301AB9E9A07754A /* Components */,
+				BBAE12F557E81D0098BED410 /* Dashboard */,
+				F23C29EADC768ABBD6E791CF /* Diet */,
+				54F0B8661A741F0E5B844E96 /* Habits */,
+				98711B7E996331954EFE8975 /* HealthKit */,
+				372697C6DD3EDE1523B640A9 /* Measure */,
+				F6C9FCDFCD0D927D68C4E74F /* Metrics */,
+				7C73953A764C5058A5FE8A5C /* Onboarding */,
+				BB9EF3088A7BFDE6ED310C58 /* Results */,
+				863FD6279D23DFFB8EE0C0D4 /* SelfLove */,
+				5702EE486AD7D008748B6593 /* Settings */,
+				E9E1714CF01EA91D6AE61B7F /* Subscription */,
+				7D9E6A64D4763986ECE9F8D8 /* Tests */,
+				8922057E83B8DB334427DB0E /* Widget */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		DFD5AC54EE80046EA8F22E60 /* Articles */ = {
+			isa = PBXGroup;
+			children = (
+				A438016E03A725FF3850CDE4 /* ArticleReaderHZView.swift */,
+			);
+			path = Articles;
+			sourceTree = "<group>";
+		};
+		E504F75EF175E36159714BAB /* Legal */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Legal;
+			sourceTree = "<group>";
+		};
+		E9E1714CF01EA91D6AE61B7F /* Subscription */ = {
+			isa = PBXGroup;
+			children = (
+				33D3D02CEC058D6923749EA6 /* PaywallHZCoordinator.swift */,
+				86C7390C2F026D093FA68B20 /* PaywallHZView.swift */,
+				F1329DF35B0F5878F9D558AD /* SubscriptionHZManager.swift */,
+			);
+			path = Subscription;
+			sourceTree = "<group>";
+		};
+		F23C29EADC768ABBD6E791CF /* Diet */ = {
+			isa = PBXGroup;
+			children = (
+				1A092D20D0305996812CFD37 /* DietHZView.swift */,
+				81E6C6A8BB948EE3B11861B3 /* DietMealHZView.swift */,
+			);
+			path = Diet;
+			sourceTree = "<group>";
+		};
+		F6C9FCDFCD0D927D68C4E74F /* Metrics */ = {
+			isa = PBXGroup;
+			children = (
+				F1EA7A93434703BE0AFE9683 /* MetricDetailHZView.swift */,
+			);
+			path = Metrics;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		22B428B44E1B5A84FAAFFC22 /* HealthZhangshijieDallo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2E7D885C003EED970D0F05E /* Build configuration list for PBXNativeTarget "HealthZhangshijieDallo" */;
+			buildPhases = (
+				A61F3A521947C6CA138DCE05 /* Sources */,
+				A654D7EBAD38902432650804 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HealthZhangshijieDallo;
+			packageProductDependencies = (
+			);
+			productName = HealthZhangshijieDallo;
+			productReference = 90D6550EACD9ABFCCCDFF43F /* HealthZhangshijieDallo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EBBE6CB7EF29FE63CD1B4D50 /* HealthZhangshijieDalloTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA2085295C5AB9B14FF386BF /* Build configuration list for PBXNativeTarget "HealthZhangshijieDalloTests" */;
+			buildPhases = (
+				41E52D17FAA41ED7ADFC3C2D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				98A8132BB7E5EB7A20222401 /* PBXTargetDependency */,
+			);
+			name = HealthZhangshijieDalloTests;
+			packageProductDependencies = (
+			);
+			productName = HealthZhangshijieDalloTests;
+			productReference = 7AEEB24CAD50D374B2308111 /* HealthZhangshijieDalloTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F8533F7EEB4210B8BBD6C9D7 /* HealthZhangshijieDalloUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 974E5E9303D956F215096B58 /* Build configuration list for PBXNativeTarget "HealthZhangshijieDalloUITests" */;
+			buildPhases = (
+				E356578BD674677FC38A2EAB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D9C88C2DCF380913FDA7134C /* PBXTargetDependency */,
+			);
+			name = HealthZhangshijieDalloUITests;
+			packageProductDependencies = (
+			);
+			productName = HealthZhangshijieDalloUITests;
+			productReference = E2CEF35775364B3221C0A55E /* HealthZhangshijieDalloUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		10B6EA2F06D80F648F8A831C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F8533F7EEB4210B8BBD6C9D7 = {
+						TestTargetID = 22B428B44E1B5A84FAAFFC22;
+					};
+				};
+			};
+			buildConfigurationList = 57CE39A9431750CE49E6C3F6 /* Build configuration list for PBXProject "HealthZhangshijieDallo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2E9DBC0D1782BFC0E32A3891;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C28F10F87DF839B636310805 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				22B428B44E1B5A84FAAFFC22 /* HealthZhangshijieDallo */,
+				EBBE6CB7EF29FE63CD1B4D50 /* HealthZhangshijieDalloTests */,
+				F8533F7EEB4210B8BBD6C9D7 /* HealthZhangshijieDalloUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A654D7EBAD38902432650804 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				943E3E013C9060AC831E1041 /* Articles.json in Resources */,
+				ACD1F7FA2E61F08F601C9B1D /* Assets.xcassets in Resources */,
+				442661C1F7AA39BA2760651C /* DailyAdvice.json in Resources */,
+				1DC231E9D86D9F551D495C5B /* DietCatalog.json in Resources */,
+				59699F51BAF0B6483B037055 /* GradingTables.json in Resources */,
+				759152CF241801452049D6AD /* HeartFacts.json in Resources */,
+				5DBEF585B00567E2197C3AB8 /* LoveChallenges.json in Resources */,
+				AE1BEDD1638EBF999C15FD76 /* TestCatalog.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		41E52D17FAA41ED7ADFC3C2D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C595B8E5086422824932DAEF /* CoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A61F3A521947C6CA138DCE05 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20818DEE9DED779E141E78FA /* AchievementsHZView.swift in Sources */,
+				E360A00121AF3C1EBA372AB5 /* AddDataHZView.swift in Sources */,
+				40415C857BF795B3D1B25546 /* AppHZError.swift in Sources */,
+				B8AD3FC1B3DBAC51A7E950B3 /* AppHZStore.swift in Sources */,
+				DB1EA8AD49477212D1E3139C /* ArticleReaderHZView.swift in Sources */,
+				EFB41BBF626889E33FB5FA06 /* BootstrapHZScreen.swift in Sources */,
+				E65A91591F281EE8C40C7544 /* ContentHZRepository.swift in Sources */,
+				B46BD366D86C857526AA7382 /* DashboardHZView.swift in Sources */,
+				557FFAF3ABFA6E91CBA18FBB /* DietHZView.swift in Sources */,
+				B8F75A29AD39AEAAD12F947A /* DietMealHZView.swift in Sources */,
+				722797AA6AEF0B070058422E /* EditHZRules.swift in Sources */,
+				9F02BBE1F92775DD75BAA617 /* FeatureHZAPI.swift in Sources */,
+				3C6A1DD62C967DE9DEEDBDE4 /* FileHZStorage.swift in Sources */,
+				5A9EFA8231393DFFC2C2F596 /* FunctionalHZCore.swift in Sources */,
+				E95514C4EF5C9161CA2845E4 /* GradeHZEngine.swift in Sources */,
+				E5192DA94D0F99D692102CE0 /* HZComponents.swift in Sources */,
+				A2FA4D694D2662A557E143A4 /* HZTheme.swift in Sources */,
+				2808D8ECDD7B582F1A36D26C /* HabitsHZView.swift in Sources */,
+				E85DEC869B72E99DDD9A18B9 /* HealthKitHZManager.swift in Sources */,
+				47C8B0666DBA72AF015FA116 /* HealthMetricsHZEngine.swift in Sources */,
+				5041E4CE825803BD4C843906 /* HealthZhangshijieDalloApp.swift in Sources */,
+				FF37EFDD689BC855C0779EB2 /* HeartHealthHZView.swift in Sources */,
+				E01F3E02C96E3D3A5AF27BB8 /* HeartRiskHZView.swift in Sources */,
+				EB68DEFCC574D0F114914A9F /* HelpAndWidgetHZView.swift in Sources */,
+				EEB906D27DEC73ACB93ABF32 /* InAppMessagesHZView.swift in Sources */,
+				837750E70063B246CDFF1381 /* MeasureSessionHZView.swift in Sources */,
+				73A829D2DDA9B5DCA7BBCABC /* MeasureTypeHZView.swift in Sources */,
+				6C40E31C9C7C933885B272FD /* MetricDetailHZView.swift in Sources */,
+				5A0D48616E0D7076A4DEF07F /* NotificationHZManager.swift in Sources */,
+				8740008C59A6DBA8AED1076D /* OnboardingHZFlowView.swift in Sources */,
+				7F8E8B7513F5D1BAC821D747 /* PPGCaptureHZService.swift in Sources */,
+				1076472084607C8CB047FCE9 /* PaywallHZCoordinator.swift in Sources */,
+				3DC0C884C733A55BD49321DD /* PaywallHZView.swift in Sources */,
+				77F42D6C22C1953CC13276A8 /* PreviewHZWorkspace.swift in Sources */,
+				1476E597E8BE02BBCF89BDC4 /* ProfileWheelFormHZ.swift in Sources */,
+				AE894EA7E664C45A43DA15EE /* RecordsHZAssembly.swift in Sources */,
+				A0A5A26A8CAC0F0DDED87DA6 /* RecordsHZChange.swift in Sources */,
+				3BC3B4E89BCFB7600850EFAC /* RecordsHZFeature.swift in Sources */,
+				1FE3DF6866A8A65978E0C27D /* RecordsHZRecord.swift in Sources */,
+				AC0C5271F846DA11F513E254 /* RecordsHZRepository.swift in Sources */,
+				42F26D47C848868996C9F483 /* ResultDetailHZView.swift in Sources */,
+				266248DC505C9D21E6C39040 /* ResultSummaryHZView.swift in Sources */,
+				413A0C961B489735FE9B66A7 /* SaveHZEffect.swift in Sources */,
+				92D0DD018C1CFC92EA409DC9 /* SelfLoveHZView.swift in Sources */,
+				CF8601F9E7AAC062CCA627D5 /* SettingsHZView.swift in Sources */,
+				C47AB69E8E3325E5D8AE7B48 /* SubscriptionHZCipher.swift in Sources */,
+				676E0AA6194E9F1E9D8432AC /* SubscriptionHZManager.swift in Sources */,
+				27B0FA640858D4A27D53411B /* TestFlowHZView.swift in Sources */,
+				76BBF206982720E310B845A0 /* TestsHZView.swift in Sources */,
+				70A75E74857B52DE156483E3 /* TierCopyHZ.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E356578BD674677FC38A2EAB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80EE19F76AE3C299AB8143D0 /* NavigationUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		98A8132BB7E5EB7A20222401 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 22B428B44E1B5A84FAAFFC22 /* HealthZhangshijieDallo */;
+			targetProxy = 1219E9802FD6D44326D0BD17 /* PBXContainerItemProxy */;
+		};
+		D9C88C2DCF380913FDA7134C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 22B428B44E1B5A84FAAFFC22 /* HealthZhangshijieDallo */;
+			targetProxy = 7EE6D4A0E81EB106CF757631 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3C5B492450E1B01540A1194D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		5BC4EA73F15E021C8BDA8CB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sources/Resources/HealthZhangshijieDallo.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "脉迹";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearts.healthy.spark;
+				PRODUCT_NAME = HealthZhangshijieDallo;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5C9E94F2C6ED14A09D31A656 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sources/Resources/HealthZhangshijieDallo.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "脉迹";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearts.healthy.spark;
+				PRODUCT_NAME = HealthZhangshijieDallo;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6C930059FC4A5EC9140D7810 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearts.healthy.spark.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HealthZhangshijieDallo;
+			};
+			name = Release;
+		};
+		7E31FA5301DC1FDB60AA0B8D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearts.healthy.spark.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HealthZhangshijieDallo;
+			};
+			name = Debug;
+		};
+		94A74DDA101BA8DAE4DA41FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		D21B751C41E9E479D1B5E9C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearts.healthy.spark.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HealthZhangshijieDallo.app/HealthZhangshijieDallo";
+			};
+			name = Release;
+		};
+		F2B9E9605AE27259356E8DEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hearts.healthy.spark.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HealthZhangshijieDallo.app/HealthZhangshijieDallo";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		57CE39A9431750CE49E6C3F6 /* Build configuration list for PBXProject "HealthZhangshijieDallo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94A74DDA101BA8DAE4DA41FD /* Debug */,
+				3C5B492450E1B01540A1194D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		974E5E9303D956F215096B58 /* Build configuration list for PBXNativeTarget "HealthZhangshijieDalloUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7E31FA5301DC1FDB60AA0B8D /* Debug */,
+				6C930059FC4A5EC9140D7810 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A2E7D885C003EED970D0F05E /* Build configuration list for PBXNativeTarget "HealthZhangshijieDallo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BC4EA73F15E021C8BDA8CB2 /* Debug */,
+				5C9E94F2C6ED14A09D31A656 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AA2085295C5AB9B14FF386BF /* Build configuration list for PBXNativeTarget "HealthZhangshijieDalloTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2B9E9605AE27259356E8DEC /* Debug */,
+				D21B751C41E9E479D1B5E9C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 10B6EA2F06D80F648F8A831C /* Project object */;
+}

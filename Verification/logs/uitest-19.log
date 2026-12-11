@@ -1,0 +1,97 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project HealthZhangshijieDallo.xcodeproj -scheme HealthZhangshijieDallo -destination "platform=iOS Simulator,name=iPhone 16,OS=18.0" -derivedDataPath ./DerivedData test "-only-testing:HealthZhangshijieDalloUITests/NavigationUITests/testDietFlow"
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (3 targets)
+    Target 'HealthZhangshijieDalloUITests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDalloTests' in project 'HealthZhangshijieDallo'
+        ➜ Explicit dependency on target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo'
+    Target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules
+
+2026-12-11 19:17:01.838 xcodebuild[13014:1152497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:17:02.212941+0800 HealthZhangshijieDalloUITests-Runner[13020:1152703] [Default] Running tests...
+Test Suite 'Selected tests' started at 2026-12-11 19:17:02.545.
+Test Suite 'HealthZhangshijieDalloUITests.xctest' started at 2026-12-11 19:17:02.545.
+Test Suite 'NavigationUITests' started at 2026-12-11 19:17:02.545.
+Test Case '-[HealthZhangshijieDalloUITests.NavigationUITests testDietFlow]' started.
+    t =     0.00s Start Test at 2026-12-11 19:17:02.545
+    t =     0.02s Set Up
+    t =     0.02s Open com.hearts.healthy.spark
+    t =     0.02s     Launch com.hearts.healthy.spark
+2026-12-11 19:17:02.630 xcodebuild[13014:1152497] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-11 19:17:02.630 xcodebuild[13014:1152497] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-11 19:17:02.635 xcodebuild[13014:1152497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     0.29s         Setting up automation session
+    t =     0.58s         Wait for com.hearts.healthy.spark to idle
+    t =     1.64s Waiting 20.0s for "openSettings" Button to exist
+    t =     2.66s     Checking `Expect predicate `existsNoRetry == 1` for object "openSettings" Button`
+    t =     2.66s         Checking existence of `"openSettings" Button`
+    t =     2.76s Tap "tabTests" Button
+    t =     2.76s     Wait for com.hearts.healthy.spark to idle
+    t =     2.76s     Find the "tabTests" Button
+    t =     2.78s     Check for interrupting elements affecting "tabTests" Button
+    t =     2.80s     Synthesize event
+    t =     3.09s     Wait for com.hearts.healthy.spark to idle
+    t =     3.09s Find the "nutritionCard" Button
+    t =     3.11s Find the "nutritionCard" Button
+    t =     3.13s Find the "nutritionCard" Button
+    t =     3.14s Find the "nutritionCard" Button
+    t =     3.16s Find the "nutritionCard" Button
+    t =     3.18s Waiting 10.0s for "nutritionCard" Button to exist
+2026-12-11 19:17:06.250 xcodebuild[13014:1152497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:17:06.251 xcodebuild[13014:1152497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:17:26.613 xcodebuild[13014:1152497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:17:26.613 xcodebuild[13014:1152497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:17:26.627 xcodebuild[13014:1152497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:17:26.806259+0800 HealthZhangshijieDalloUITests-Runner[13226:1154078] [Default] Running tests...
+
+Restarting after unexpected exit, crash, or test timeout; summary will include totals from previous launches.
+
+Test Suite 'Selected tests' started at 2026-12-11 19:17:27.139.
+Test Suite 'HealthZhangshijieDalloUITests.xctest' started at 2026-12-11 19:17:27.140.
+Test Suite 'HealthZhangshijieDalloUITests.xctest' passed at 2026-12-11 19:17:27.140.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-12-11 19:17:27.140.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+2026-12-11 19:17:27.149 xcodebuild[13014:1152497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:17:27.149 xcodebuild[13014:1152497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-11 19:27:27.417 xcodebuild[13014:1152532]  IDETestOperationsObserverDebug: Failure collecting diagnostics from simulator: Timed out after 600.0 seconds while waiting for a response from the invoked process
+2026-12-11 19:27:27.421 xcodebuild[13014:1152497] [MT] IDETestOperationsObserverDebug: 625.601 elapsed -- Testing started completed.
+2026-12-11 19:27:27.421 xcodebuild[13014:1152497] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-11 19:27:27.421 xcodebuild[13014:1152497] [MT] IDETestOperationsObserverDebug: 625.601 sec, +625.601 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Logs/Test/Test-HealthZhangshijieDallo-2026.12.11_19-17-01-+0800.xcresult
+
+Failing tests:
+	NavigationUITests.testDietFlow()
+
+** TEST FAILED **
+
+Testing started

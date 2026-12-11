@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "status": "passed",
+  "app": "DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app",
+  "mainBundleId": "com.hearts.healthy.spark",
+  "expectedMainBundleId": "com.hearts.healthy.spark",
+  "mainDeviceFamily": [
+    1
+  ],
+  "extensions": [],
+  "errors": []
+}

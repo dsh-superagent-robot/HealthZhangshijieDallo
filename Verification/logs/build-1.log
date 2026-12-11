@@ -1,0 +1,1638 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project HealthZhangshijieDallo.xcodeproj -scheme HealthZhangshijieDallo -destination "platform=iOS Simulator,name=iPhone 16,OS=18.0" -derivedDataPath ./DerivedData build
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'HealthZhangshijieDallo' in project 'HealthZhangshijieDallo' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 646fb24102d465bcb4c16f561733482f
+Build description path: /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/XCBuildData/646fb24102d465bcb4c16f561733482f.xcbuilddata
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/CompilationCache.noindex
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/CompilationCache.noindex
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    builtin-create-build-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo-9ed2bf7ebd2d8e630d967085d07949b7-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/HealthZhangshijieDallo.xcodeproj
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo-9ed2bf7ebd2d8e630d967085d07949b7-VFS-iphonesimulator/all-product-headers.yaml
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-project-headers.hmap (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-project-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.hmap (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-own-target-headers.hmap (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.DependencyStaticMetadataFileList (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo.LinkFileList (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo.LinkFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo_const_extract_protocols.json (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/7187679823f38a2a940e0043cdf9d637-common-args.resp
+'-std=gnu11' -fmodules -gmodules '-fmodules-cache-path=/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex' -fpascal-strings -O0 -fno-common '-DDEBUG=1' -g -iquote /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-generated-files.hmap -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-own-target-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-all-target-headers.hmap -iquote /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-project-headers.hmap -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/include -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources-normal/arm64 -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/arm64 -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources -F/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.DependencyMetadataFileList (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo.SwiftConstValuesFileList (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo.SwiftFileList (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo.SwiftFileList
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo-OutputFileMap.json (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-generated-files.hmap (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-generated-files.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-all-target-headers.hmap (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-all-non-framework-target-headers.hmap (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-DebugDylibPath-normal-arm64.txt (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-DebugDylibInstallName-normal-arm64.txt (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-DebugDylibInstallName-normal-arm64.txt
+
+MkDir /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /bin/mkdir -p /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/Entitlements-Simulated.plist (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/Entitlements-Simulated.plist
+
+WriteAuxiliaryFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/HealthZhangshijieDallo_vers.c (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    write-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/HealthZhangshijieDallo_vers.c
+
+ProcessProductPackaging /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/HealthZhangshijieDallo.entitlements /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app.xcent (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    
+    Entitlements:
+    
+    {
+}
+    
+    builtin-productPackagingUtility /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/HealthZhangshijieDallo.entitlements -entitlements -format xml -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app.xcent
+
+ProcessProductPackaging /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/HealthZhangshijieDallo.entitlements /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app-Simulated.xcent (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "87LBBKNAGS.com.hearts.healthy.spark";
+    "com.apple.developer.healthkit" = 1;
+}
+    
+    builtin-productPackagingUtility /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/HealthZhangshijieDallo.entitlements -entitlements -format xml -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app-Simulated.xcent
+
+ProcessProductPackagingDER /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app.xcent /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app.xcent.der (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /usr/bin/derq query -f xml -i /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app.xcent -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app.xcent.der --raw
+
+ProcessProductPackagingDER /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app-Simulated.xcent /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app-Simulated.xcent.der (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /usr/bin/derq query -f xml -i /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app-Simulated.xcent -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app-Simulated.xcent.der --raw
+
+Ld /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/__preview.dylib normal (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/HealthZhangshijieDallo.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/__preview.dylib
+
+CpResource /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/LoveChallenges.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/LoveChallenges.json (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/LoveChallenges.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app
+
+CpResource /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/TestCatalog.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/TestCatalog.json (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/TestCatalog.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app
+
+MkDir /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/thinned (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /bin/mkdir -p /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/thinned
+
+CpResource /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/HeartFacts.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/HeartFacts.json (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/HeartFacts.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app
+
+MkDir /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/unthinned (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /bin/mkdir -p /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/unthinned
+
+GenerateAssetSymbols /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Assets.xcassets (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Assets.xcassets --compile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_dependencies --output-partial-info-plist /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator --bundle-identifier com.hearts.healthy.spark --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/GradingTables.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/GradingTables.json (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/GradingTables.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app
+
+CpResource /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/DietCatalog.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/DietCatalog.json (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/DietCatalog.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app
+
+CpResource /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/DailyAdvice.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/DailyAdvice.json (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/DailyAdvice.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app
+
+CpResource /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/Articles.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/Articles.json (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Content/Articles.json /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app
+
+CompileAssetCatalogVariant thinned /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Assets.xcassets (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Assets.xcassets --compile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone17,3 --filter-for-device-os-version 18.0 --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_generated_info.plist_thinned
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver HealthZhangshijieDallo normal arm64 com.apple.xcode.tools.swift.compiler (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name HealthZhangshijieDallo -Onone @/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-7DJSXDCF1NSE2CDC0GRS08VWJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-E9SIWEXZZ1DFW5K9QR3XXPMFM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-E94M4GTW0URKKPB4MTWQ30D4Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/ptrauth-DEX6B5M11SSH3PKXTVTLUK29C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-54JZQD0OK6EWRS8XMBMQ7RGJ7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-A075V0RTDSEQMHXXH7A3XRJDK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-9AD3VL2A94XSSWFO1ZX0RQWSP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-B3DI9COFMYKY5F3W417GD3HRP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-EP91IYCMFLPX9MVEFV6PSXVZZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_StoreKit_SwiftUI-A2ZCRSY2QIFRC56FTWC76V9BF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-1A8PW06K9VGLJ1VI066N7S80M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-22A4LPSZTAJW2AFH99XLJ690U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/ExtensionFoundation-C4VZWB2RI2YRBHW9DA74WZV5K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-BNDIZ97BECXRSQHC92NV1EBKM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-9Q92LS7BNFJH8DQL0MYZLE9ML.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/string_h-22NYYDM3W9U2ZF3RJMW7FX1ZB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/sys_types-2I4X920DRHTM0VM1TZWJS4LWY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-CBZL2RHFG2Q80IY0PO7IMPJ7R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-DZ2UINOP67YAVX7V2YZ3566RF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-EHCY2LWI1YLDL5PK5DZHMTL8N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-4CNR0MADHU5ZOFKTZE9MTUSB6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-9OKP0WMYWHZOOVD0UGD2O1RMD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CommonCrypto-T7DD4XPPUHK3ICTZVBWB4RXV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-1XKE11CXLVC77MTD8VLFV152T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/Darwin-ANF0H7AO71943LOB8RM766AI1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/simd-80KKEZPMDQQ4IKRKPSHM4PKGK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/MachO-11ZN13GG5ISR5G7WW7EISILUM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-90ASXZ1ZR5U348873EVL7HD5Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/os_object-5HGNTNEZFO9QWGFO4CW8HKYJ4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/Spatial-E13G1O21G94ECWHWS8CKAUQXG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-4HRZZ7MB3IW4BST0OEZVJ02V3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/Dispatch-2REM6L3WVTIMTV6AU46ZETIV7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-4IOBTGF6PCW9PGRI2HCP5CD7P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/XPC-8HVFH6O15WPN06TGAGCZ1WDK1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/dnssd-1GNJWUD09JK8C67P8BEJITDOV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/os-6K323E19G88LWEM033HNNVW3O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreGraphics-7OIC37TEIMAWC2QVJ3FKL3J80.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/Security-3S21FKIWXP88YIZYIWR82JKXK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-CXT9CE2R95W08UZE6ZZ5PSJT2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-5P4DFDSHMATFNTULPH2BCH8YV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreAudio-ASSTEOBLUIMKF700XETUID60Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/Foundation-EVSGFORAC37VWEK4Z27VBU7IS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/ImageIO-BVBEX42R7JHXFH08IZ5N2AY6U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreText-66906RGRPK616C7DO0FKYW7JL.pcm
+
+LinkAssetCatalog /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Assets.xcassets (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-linkAssetCatalog --thinned /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/thinned --thinned-dependencies /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_generated_info.plist_unthinned --output /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app --plist-output /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/AppIcon60x60@2x.png (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+note: Emplaced /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/Assets.car (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+note: Emplaced /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/AppIcon76x76@2x~ipad.png (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/Info.plist /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Info.plist (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/assetcatalog_generated_info.plist -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/HealthZhangshijieDallo.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/UserNotifications-3PMSJQ67TND3WA9RIDEE5B89T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreMIDI-8ENNF2BCI261I3Y0U91POGAO1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/BackgroundAssets-EE8DIHCKQ4IYV9ROF7LCPOWNR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/LocalAuthentication-1U0YCR968H157OLLENSMLCGTD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreTransferable-FBO2YYS1D9F2FTVTUAYSWB9R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-3T3Y4IKM937LFW5LWER8GJWRY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/OSLog-3ER1DKFFMPE2GIGTQ35XLVMRR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/DataDetection-AMAIG2TRD1EVTSKAIPW5A3EEN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/Network-4Z6THWCJDAU48X40CS88RB0R2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/UIUtilities-ADWBKEB0ZXEN3VSOFKBAZAMFV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/Symbols-68PRRG655TRYWP3UOCWGQ698F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/Accessibility-C4NB3T061QAD9XZTNA6AC8KEL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreData-73FBQLLQ0KUV2FZ8T5P2T88O2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/FileProvider-F37XBWU12BRRZQDZ9V407GIWM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/OpenGLES-398HH4ZN9TKOK9OI4VMYSUOU3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/_LocationEssentials-DBBCJCPGIUO09W3B73YG30ZFS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/IOSurface-3KYZEWO0F1JBBDWX2U2WD5U5B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/HealthKit-ARPO1LNDNUK1W93MCVJI9UFFN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/AudioToolbox-3NDN4LSTUKUFY9YDAG5TO6LFP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/AVRouting-6SX7FK8B04Y6MO1UFMR3EXP8Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreLocation-2D8O28B2FLW9HSAGMARIX5A3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/Metal-AZKB62KZL4U8RHE2QDRCMUQV7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreMotion-8NP1S1CJ8F3M6WAV9ZVWPW230.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreVideo-BJV3HXP52PV2N9DM4F9YL5P34.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/QuartzCore-CJ8V7GKB96ZQCFQ2G9GCKQQAW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreImage-6AQD1TMGTSFL15SBY4QWDIRQ2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/CoreMedia-9ZL95XT00VVZK2WN0Z4OJENYK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/SwiftUICore-9MSVAGGH7HOV30C4XX1Z8C9ZS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/MediaToolbox-81SJMBIP8U2I5TM5PQVJ5X3LG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/AVFAudio-8K1PM4H9J78WVXISVX08WEVAP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/VideoToolbox-AK58JPJ4V9TD52DZQN615PPZE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/UIKit-E9LTLDAP43I2T8FTSI58BMLV4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/AVFoundation-CBKF1ZTQEQFE19ZFI9HV5TVN4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/AuthenticationServices-899EWFDPLMJG5MJFYVGZW8RY1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/SwiftUI-EFC085G5ILLUUHIS3DJ6021F3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/StoreKit-7RENFLQIUHO0JYK7Z0CX6Y9ER.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules/SafariServices-4PU2F9OHTTFLA3OR9IXT9REGG.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ HealthZhangshijieDallo (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+
+SwiftCompile normal arm64 (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Articles/ArticleReaderHZView.swift:16:17: warning: cannot use generic class 'Autoconnect' in a property declaration member of a type not marked '@_implementationOnly'; 'Combine' was not imported by this file
+ 14 |     @State private var didAppearHZValue = false
+ 15 | 
+ 16 |     private let timerHZ = Timer.publish(every: 0.05, on: .main, in: .common).autoconnect()
+    |                 `- warning: cannot use generic class 'Autoconnect' in a property declaration member of a type not marked '@_implementationOnly'; 'Combine' was not imported by this file
+ 17 | 
+ 18 |     private var articleHZValue: ArticleHZContent? {
+
+Combine.Publishers.Autoconnect:2:14: note: generic class declared here
+ 1 | enum Publishers {
+ 2 | public class Autoconnect<Upstream> : Publisher where Upstream : ConnectablePublisher {
+   |              `- note: generic class declared here
+ 3 |     public typealias Output = Upstream.Output
+ 4 |     public typealias Failure = Upstream.Failure
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Articles/ArticleReaderHZView.swift:16:17: warning: cannot use enum 'Publishers' in a property declaration member of a type not marked '@_implementationOnly'; 'Combine' was not imported by this file
+ 14 |     @State private var didAppearHZValue = false
+ 15 | 
+ 16 |     private let timerHZ = Timer.publish(every: 0.05, on: .main, in: .common).autoconnect()
+    |                 `- warning: cannot use enum 'Publishers' in a property declaration member of a type not marked '@_implementationOnly'; 'Combine' was not imported by this file
+ 17 | 
+ 18 |     private var articleHZValue: ArticleHZContent? {
+
+Combine.Publishers:2:13: note: enum declared here
+1 | @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
+2 | public enum Publishers {
+  |             `- note: enum declared here
+3 | }
+
+macro expansion @State:2:46: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    | 1 | private var __chartGranularityHZValue = SwiftUICore.State._makeStorage(({
+    | 2 |             let value: ChartGranularityHZ = .week
+    |   |                                              `- error: type 'ChartGranularityHZ' has no member 'week'
+    | 3 |             return value
+    | 4 |         }))
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+macro expansion @State:8:62: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    | 6 | @SwiftUICore._StatePropertyWrapperStorage(initialValue: "JHMyMkhlYWx0aFpoYW5nc2hpamllRGFsbG8xNURhc2hib2FyZEhaVmlld1YyM2NoYXJ0R3JhbnVsYXJpdHlIWlZhbHVlMzNfODE0RTkwMzM3NEExOTlGMzkwOTUxRTVBMUEwRjdBMzFMTDVTdGF0ZWZNcF8yMF9pbml0aWFsU3RvcmVkVmFsdWVfZk11Xw==")
+    | 7 | private var _chartGranularityHZValue: SwiftUICore.State<_>! = SwiftUICore._stateNil(of: {
+    | 8 |         SwiftUICore.State<ChartGranularityHZ>(initialValue: .week)
+    |   |                                                              `- error: type 'ChartGranularityHZ' has no member 'week'
+    | 9 |     })
+    |10 | 
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:71: error: type 'ChartGranularityHZ' has no member 'week'
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |                                                                       `- error: type 'ChartGranularityHZ' has no member 'week'
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+macro expansion @State:12:93: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    |10 | 
+    |11 | @SwiftUICore._StateProjectedValue
+    |12 | private var $chartGranularityHZValue = SwiftUICore.State<ChartGranularityHZ>(initialValue: .week).projectedValue
+    |   |                                                                                             `- error: type 'ChartGranularityHZ' has no member 'week'
+    |13 | 
+    |14 | @SwiftUICore._StateInitialStoredValue("U3dpZnRVSUNvcmUuU3RhdGUuX21ha2VTdG9yYWdlKCh7IGxldCB2YWx1ZTogQ2hhcnRHcmFudWxhcml0eUhaID0gLndlZWsKcmV0dXJuIHZhbHVlIH0pKQ==")
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+macro expansion @State:16:42: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    |14 | @SwiftUICore._StateInitialStoredValue("U3dpZnRVSUNvcmUuU3RhdGUuX21ha2VTdG9yYWdlKCh7IGxldCB2YWx1ZTogQ2hhcnRHcmFudWxhcml0eUhaID0gLndlZWsKcmV0dXJuIHZhbHVlIH0pKQ==")
+    |15 | private static var $s22HealthZhangshijieDallo15DashboardHZViewV23chartGranularityHZValue33_814E903374A199F390951E5A1A0F7A31LL5StatefMp_20_initialStoredValue_fMu_ = (SwiftUICore.State._makeStorage(initialValue: {
+    |16 |             let x: ChartGranularityHZ = .week
+    |   |                                          `- error: type 'ChartGranularityHZ' has no member 'week'
+    |17 |             return x
+    |18 |         }()))
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Diet/DietHZView.swift:81:8: error: type 'ShoppingItemHZ' does not conform to protocol 'Identifiable'
+ 79 | }
+ 80 | 
+ 81 | struct ShoppingItemHZ: Identifiable {
+    |        |- error: type 'ShoppingItemHZ' does not conform to protocol 'Identifiable'
+    |        `- note: add stubs for conformance
+ 82 |     let idHZValue: String
+ 83 |     let titleHZValue: String
+
+Swift.Identifiable.id:2:12: note: candidate would match if 'ShoppingItemHZ' conformed to 'AnyObject'
+1 | protocol Identifiable {
+2 | public var id: ObjectIdentifier { get }}
+  |            `- note: candidate would match if 'ShoppingItemHZ' conformed to 'AnyObject'
+3 | 
+
+Swift.Identifiable.id:2:5: note: protocol requires property 'id' with type 'ObjectIdentifier'
+1 | protocol Identifiable {
+2 | var id: Self.ID { get }}
+  |     `- note: protocol requires property 'id' with type 'ObjectIdentifier'
+3 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/HZComponents.swift:300:8: error: type 'HZShareSheetHZ' does not conform to protocol 'UIViewControllerRepresentable'
+298 | }
+299 | 
+300 | struct HZShareSheetHZ: UIViewControllerRepresentable {
+    |        |- error: type 'HZShareSheetHZ' does not conform to protocol 'UIViewControllerRepresentable'
+    |        `- note: add stubs for conformance
+301 |     let itemsHZValue: [Any]
+302 | 
+
+SwiftUI.UIViewControllerRepresentable.UIViewControllerType:2:16: note: protocol requires nested type 'UIViewControllerType'
+1 | protocol UIViewControllerRepresentable {
+2 | associatedtype UIViewControllerType : UIViewController}
+  |                `- note: protocol requires nested type 'UIViewControllerType'
+3 | 
+
+SwiftUI.UIViewControllerRepresentable.Coordinator:2:16: note: protocol requires nested type 'Coordinator'
+1 | protocol UIViewControllerRepresentable {
+2 | associatedtype Coordinator = Void}
+  |                `- note: protocol requires nested type 'Coordinator'
+3 | 
+
+SwiftCompile normal arm64 Compiling\ RecordsHZRepository.swift,\ ResultDetailHZView.swift,\ ResultSummaryHZView.swift,\ SaveHZEffect.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRepository.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultDetailHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultSummaryHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/PureBusiness/SaveHZEffect.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRepository.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile RecordsHZRepository.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultDetailHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile ResultDetailHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultSummaryHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile ResultSummaryHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/PureBusiness/SaveHZEffect.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile SaveHZEffect.swift
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultDetailHZView.swift:134:34: error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+132 |                     } else if availableHZValue {
+133 |                         HStack(alignment: .firstTextBaseline, spacing: 3) {
+134 |                             Text(HZFormatHZ(valueHZValue: HealthMetricsHZEngine.valueHZ(metricHZValue: metricHZValue, measurementHZValue: measurementHZValue), metricHZValue: metricHZValue))
+    |                                  `- error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+135 |                                 .font(.system(size: 24, weight: .bold, design: .rounded).monospacedDigit())
+136 |                                 .foregroundStyle(HZTheme.primaryHZText)
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultDetailHZView.swift:163:53: error: type 'MetricHZ' has no member 'systemHZMetric'
+161 |                 .foregroundStyle(HZTheme.primaryHZText)
+162 |                 .padding(.top, 4)
+163 |             ForEach([MetricHZ.respiratoryHZMetric, .systemHZMetric, .heartScoreHZMetric, .bloodPressureHZMetric, .oxygenHZMetric], id: \.self) { metricHZValue in
+    |                                                     `- error: type 'MetricHZ' has no member 'systemHZMetric'
+164 |                 detailedCardHZ(metricHZValue)
+165 |             }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultDetailHZView.swift:230:34: error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+228 |                     } else if metricHZValue == .oxygenHZMetric {
+229 |                         HStack(alignment: .firstTextBaseline, spacing: 4) {
+230 |                             Text(HZFormatHZ(valueHZValue: measurementHZValue.measurementHOxygen, metricHZValue: metricHZValue))
+    |                                  `- error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+231 |                                 .font(.system(size: 30, weight: .bold, design: .rounded).monospacedDigit())
+232 |                                 .foregroundStyle(HZTheme.primaryHZText)
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultDetailHZView.swift:306:55: error: type 'MetricHZ' has no member 'systemHZMetric'
+304 |         case .pnn50HZMetric:
+305 |             "PNN50 表示相邻 RR 间期相差超过 50 毫秒的百分比，由 HRV 推导得到。"
+306 |         case .lfHZMetric, .hfHZMetric, .vlfHZMetric, .systemHZMetric:
+    |                                                       `- error: type 'MetricHZ' has no member 'systemHZMetric'
+307 |             "频谱分析通过非参数方法计算 NN 间期波动的功率，量化心率的频率成分，并展示与特定调节活动相关的不同频率成分比例。"
+308 |         case .stressHZMetric:
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultDetailHZView.swift:351:55: error: type 'MetricHZ' has no member 'systemHZMetric'
+349 |         case .oxygenHZMetric:
+350 |             "血氧饱和度是血液中氧气含量的估计值，常用脉搏血氧法测量。"
+351 |         case .lfHZMetric, .hfHZMetric, .vlfHZMetric, .systemHZMetric:
+    |                                                       `- error: type 'MetricHZ' has no member 'systemHZMetric'
+352 |             "系统互动展示身体各系统如何相互影响心脏活动，包括高频、低频与极低频三个频段。"
+353 |         case .stressIndexHZMetric:
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultSummaryHZView.swift:67:41: error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+ 65 |                     metricBlockHZ(
+ 66 |                         titleHZValue: "心率",
+ 67 |                         displayHZValue: HZFormatHZ(valueHZValue: measurementHZValue.measurementHZPulse, metricHZValue: .pulseHZMetric),
+    |                                         `- error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+ 68 |                         unitHZValue: "bpm",
+ 69 |                         colorHZValue: HZTheme.heartHZRed
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultSummaryHZView.swift:246:30: error: type 'MetricHZ' has no member 'systemHZMetric'
+244 |     private var summarySystemInteractionCardHZ: some View {
+245 |         Button {
+246 |             onMetricHZValue(.systemHZMetric)
+    |                              `- error: type 'MetricHZ' has no member 'systemHZMetric'
+247 |         } label: {
+248 |             HZCardHZ(paddingHZValue: 13) {
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultSummaryHZView.swift:309:57: warning: immutable value 'systolicHZValue' was never used; consider replacing with '_' or removing it [#NoUsage]
+307 |         let gradeHZValue = GradeHZEngine.gradeHZ(metricHZValue: metricHZValue, measurementHZValue: measurementHZValue, profileHZValue: profileHZValue)
+308 |         let textHZValue: String
+309 |         if metricHZValue == .bloodPressureHZMetric, let systolicHZValue = measurementHZValue.measurementHSystolic {
+    |                                                         `- warning: immutable value 'systolicHZValue' was never used; consider replacing with '_' or removing it [#NoUsage]
+310 |             textHZValue = gradeHZValue.map { TierCopyHZ.copyHZ(tierHZValue: $0.gradeHZTier, metricHZValue: .bloodPressureHZMetric) } ?? "需要资料"
+311 |         } else if metricHZValue == .oxygenHZMetric {
+
+SwiftCompile normal arm64 Compiling\ TestFlowHZView.swift,\ TestsHZView.swift,\ TierCopyHZ.swift,\ GeneratedAssetSymbols.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/TestFlowHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/TestsHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/TierCopyHZ.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/TestFlowHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile TestFlowHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/TestsHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile TestsHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/TierCopyHZ.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile TierCopyHZ.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftCompile normal arm64 Compiling\ RecordsHZAssembly.swift,\ RecordsHZChange.swift,\ RecordsHZFeature.swift,\ RecordsHZRecord.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/RecordsHZAssembly.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZChange.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ImperativeShell/RecordsHZFeature.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift:116:8: error: type 'ActivityTagHZRecord' does not conform to protocol 'Identifiable'
+114 | }
+115 | 
+116 | struct ActivityTagHZRecord: Codable, Equatable, Identifiable, Sendable {
+    |        |- error: type 'ActivityTagHZRecord' does not conform to protocol 'Identifiable'
+    |        `- note: add stubs for conformance
+117 |     let activityHZID: String
+118 |     var activityHZName: String
+
+Swift.Identifiable.id:2:12: note: candidate would match if 'ActivityTagHZRecord' conformed to 'AnyObject'
+1 | protocol Identifiable {
+2 | public var id: ObjectIdentifier { get }}
+  |            `- note: candidate would match if 'ActivityTagHZRecord' conformed to 'AnyObject'
+3 | 
+
+Swift.Identifiable.id:2:5: note: protocol requires property 'id' with type 'ObjectIdentifier'
+1 | protocol Identifiable {
+2 | var id: Self.ID { get }}
+  |     `- note: protocol requires property 'id' with type 'ObjectIdentifier'
+3 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift:123:8: error: type 'AchievementHZRecord' does not conform to protocol 'Identifiable'
+121 | }
+122 | 
+123 | struct AchievementHZRecord: Codable, Equatable, Identifiable, Sendable {
+    |        |- error: type 'AchievementHZRecord' does not conform to protocol 'Identifiable'
+    |        `- note: add stubs for conformance
+124 |     let achievementHZID: String
+125 |     var achievementHZEarnedDate: Date
+
+Swift.Identifiable.id:2:12: note: candidate would match if 'AchievementHZRecord' conformed to 'AnyObject'
+1 | protocol Identifiable {
+2 | public var id: ObjectIdentifier { get }}
+  |            `- note: candidate would match if 'AchievementHZRecord' conformed to 'AnyObject'
+3 | 
+
+Swift.Identifiable.id:2:5: note: protocol requires property 'id' with type 'ObjectIdentifier'
+1 | protocol Identifiable {
+2 | var id: Self.ID { get }}
+  |     `- note: protocol requires property 'id' with type 'ObjectIdentifier'
+3 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift:128:8: error: type 'HabitReminderHZValue' does not conform to protocol 'Identifiable'
+126 | }
+127 | 
+128 | struct HabitReminderHZValue: Codable, Equatable, Identifiable, Sendable {
+    |        |- error: type 'HabitReminderHZValue' does not conform to protocol 'Identifiable'
+    |        `- note: add stubs for conformance
+129 |     let reminderHZID: UUID
+130 |     var reminderHZHour: Int
+
+Swift.Identifiable.id:2:12: note: candidate would match if 'HabitReminderHZValue' conformed to 'AnyObject'
+1 | protocol Identifiable {
+2 | public var id: ObjectIdentifier { get }}
+  |            `- note: candidate would match if 'HabitReminderHZValue' conformed to 'AnyObject'
+3 | 
+
+Swift.Identifiable.id:2:5: note: protocol requires property 'id' with type 'ObjectIdentifier'
+1 | protocol Identifiable {
+2 | var id: Self.ID { get }}
+  |     `- note: protocol requires property 'id' with type 'ObjectIdentifier'
+3 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift:181:8: error: type 'LoveChallengeHZRecord' does not conform to protocol 'Identifiable'
+179 | }
+180 | 
+181 | struct LoveChallengeHZRecord: Codable, Equatable, Identifiable, Sendable {
+    |        |- error: type 'LoveChallengeHZRecord' does not conform to protocol 'Identifiable'
+    |        `- note: add stubs for conformance
+182 |     let loveChallengeHZID: UUID
+183 |     var loveChallengeHZTitle: String
+
+Swift.Identifiable.id:2:12: note: candidate would match if 'LoveChallengeHZRecord' conformed to 'AnyObject'
+1 | protocol Identifiable {
+2 | public var id: ObjectIdentifier { get }}
+  |            `- note: candidate would match if 'LoveChallengeHZRecord' conformed to 'AnyObject'
+3 | 
+
+Swift.Identifiable.id:2:5: note: protocol requires property 'id' with type 'ObjectIdentifier'
+1 | protocol Identifiable {
+2 | var id: Self.ID { get }}
+  |     `- note: protocol requires property 'id' with type 'ObjectIdentifier'
+3 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift:348:8: error: type 'InAppMessageHZRecord' does not conform to protocol 'Identifiable'
+346 | }
+347 | 
+348 | struct InAppMessageHZRecord: Codable, Equatable, Identifiable, Sendable {
+    |        |- error: type 'InAppMessageHZRecord' does not conform to protocol 'Identifiable'
+    |        `- note: add stubs for conformance
+349 |     let messageHZID: UUID
+350 |     var messageHZTitle: String
+
+Swift.Identifiable.id:2:12: note: candidate would match if 'InAppMessageHZRecord' conformed to 'AnyObject'
+1 | protocol Identifiable {
+2 | public var id: ObjectIdentifier { get }}
+  |            `- note: candidate would match if 'InAppMessageHZRecord' conformed to 'AnyObject'
+3 | 
+
+Swift.Identifiable.id:2:5: note: protocol requires property 'id' with type 'ObjectIdentifier'
+1 | protocol Identifiable {
+2 | var id: Self.ID { get }}
+  |     `- note: protocol requires property 'id' with type 'ObjectIdentifier'
+3 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift:112:67: error: cannot find 'measurementHZSoftDeleted' in scope
+110 | 
+111 |     var measurementHIsValid: Bool {
+112 |         measurementHZPulse >= 40 && measurementHZPulse <= 240 && !measurementHZSoftDeleted
+    |                                                                   `- error: cannot find 'measurementHZSoftDeleted' in scope
+113 |     }
+114 | }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift:112:66: error: cannot convert value of type '_' to expected argument type 'Bool'
+110 | 
+111 |     var measurementHIsValid: Bool {
+112 |         measurementHZPulse >= 40 && measurementHZPulse <= 240 && !measurementHZSoftDeleted
+    |                                                                  `- error: cannot convert value of type '_' to expected argument type 'Bool'
+113 |     }
+114 | }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift:409:43: error: value of type 'MeasurementHZRecord' has no member 'measurementHZSoftDeleted'
+407 | 
+408 |     var measurementHZActiveRecords: [MeasurementHZRecord] {
+409 |         measurementHZRecords.filter { !$0.measurementHZSoftDeleted }.sorted { $0.measurementHZDate > $1.measurementHZDate }
+    |                                           `- error: value of type 'MeasurementHZRecord' has no member 'measurementHZSoftDeleted'
+410 |     }
+411 | 
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Achievements/AchievementsHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/AddDataHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/AppHZError.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/AppHZStore.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Articles/ArticleReaderHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/BootstrapHZScreen.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/ContentHZRepository.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Diet/DietHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Diet/DietMealHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/EditHZRules.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/FeatureHZAPI.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Persistence/FileHZStorage.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/EffectPlans/FunctionalHZCore.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/GradeHZEngine.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/HZComponents.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/HZTheme.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Habits/HabitsHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/HealthKit/HealthKitHZManager.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/PureBusiness/HealthMetricsHZEngine.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/HealthZhangshijieDalloApp.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/HeartHealthHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/HeartRiskHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Settings/HelpAndWidgetHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/InAppMessagesHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/MeasureSessionHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/MeasureTypeHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Metrics/MetricDetailHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/NotificationHZManager.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Onboarding/OnboardingHZFlowView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Subscription/PaywallHZCoordinator.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Subscription/PaywallHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/PreviewHZWorkspace.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Onboarding/ProfileWheelFormHZ.swift -primary-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/RecordsHZAssembly.swift -primary-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZChange.swift -primary-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ImperativeShell/RecordsHZFeature.swift -primary-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRepository.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultDetailHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/ResultSummaryHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/PureBusiness/SaveHZEffect.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/SelfLove/SelfLoveHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Settings/SettingsHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Persistence/SubscriptionHZCipher.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Subscription/SubscriptionHZManager.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/TestFlowHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/TestsHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/TierCopyHZ.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/GeneratedAssetSymbols.swift -supplementary-output-file-map /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/supplementaryOutputs-9 -emit-localized-strings -emit-localized-strings-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64 -target arm64-apple-ios16.0-simulator -module-can-import-version DeveloperToolsSupport 24.0.24 24.0.24 -module-can-import-version SwiftUI 8.0.85.29 8.0.85 -module-can-import-version UIKit 9127.0.85.32 9127.0.85 -disable-cross-import-overlay-search -swift-module-cross-import StoreKit /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/StoreKit.framework/Modules/StoreKit.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import StoreKit /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/StoreKit.framework/Modules/StoreKit.swiftcrossimport/SwiftUI.swiftoverlay -swift-module-cross-import UserNotifications /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/UserNotifications.framework/Modules/UserNotifications.swiftcrossimport/AppIntents.swiftoverlay -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -I /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator -module-cache-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -no-color-diagnostics -Xcc -fno-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=4 -swift-version 6 -Onone -D DEBUG -serialize-debugging-options -enable-experimental-feature DebugDescriptionMacro -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo -enable-anonymous-context-mangled-names -file-compilation-dir /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-35d3147121984ba087c28d913653d626.sdkstatcache -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/HealthZhangshijieDallo-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/DerivedSources -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name HealthZhangshijieDallo -const-gather-protocols-file /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo_const_extract_protocols.json -disable-clang-spi -clang-target arm64-apple-ios27.1-simulator -target-sdk-version 27.1 -target-sdk-name iphonesimulator27.1 -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/RecordsHZAssembly.o -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/RecordsHZChange.o -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/RecordsHZFeature.o -o /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/RecordsHZRecord.o -debug-module-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/HealthZhangshijieDallo.swiftmodule -index-unit-output-path /HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/RecordsHZAssembly.o -index-unit-output-path /HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/RecordsHZChange.o -index-unit-output-path /HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/RecordsHZFeature.o -index-unit-output-path /HealthZhangshijieDallo.build/Debug-iphonesimulator/HealthZhangshijieDallo.build/Objects-normal/arm64/RecordsHZRecord.o -index-store-path /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Index.noindex/DataStore -index-system-modules
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/RecordsHZAssembly.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile RecordsHZAssembly.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZChange.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile RecordsHZChange.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ImperativeShell/RecordsHZFeature.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile RecordsHZFeature.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile RecordsHZRecord.swift
+
+SwiftCompile normal arm64 Compiling\ HealthMetricsHZEngine.swift,\ HealthZhangshijieDalloApp.swift,\ HeartHealthHZView.swift,\ HeartRiskHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/PureBusiness/HealthMetricsHZEngine.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/HealthZhangshijieDalloApp.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/HeartHealthHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/HeartRiskHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/PureBusiness/HealthMetricsHZEngine.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile HealthMetricsHZEngine.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/HealthZhangshijieDalloApp.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile HealthZhangshijieDalloApp.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/HeartHealthHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile HeartHealthHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Tests/HeartRiskHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile HeartRiskHZView.swift
+
+SwiftCompile normal arm64 Compiling\ MetricDetailHZView.swift,\ NotificationHZManager.swift,\ OnboardingHZFlowView.swift,\ PPGCaptureHZService.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Metrics/MetricDetailHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/NotificationHZManager.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Onboarding/OnboardingHZFlowView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Metrics/MetricDetailHZView.swift:301:16: error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+299 |             return "\(Int(systolicHZValue))/\(Int(diastolicHZValue))"
+300 |         }
+301 |         return HZFormatHZ(valueHZValue: measurementHZValue.flatMap { HealthMetricsHZEngine.valueHZ(metricHZValue: metricHZValue, measurementHZValue: $0) }, metricHZValue: metricHZValue)
+    |                `- error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+302 |     }
+303 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Onboarding/OnboardingHZFlowView.swift:7:8: error: type 'SafariViewHZ' does not conform to protocol 'UIViewControllerRepresentable'
+  5 | import SafariServices
+  6 | 
+  7 | struct SafariViewHZ: UIViewControllerRepresentable {
+    |        |- error: type 'SafariViewHZ' does not conform to protocol 'UIViewControllerRepresentable'
+    |        `- note: add stubs for conformance
+  8 |     let urlHZValue: URL
+  9 | 
+
+SwiftUI.UIViewControllerRepresentable.UIViewControllerType:2:16: note: protocol requires nested type 'UIViewControllerType'
+1 | protocol UIViewControllerRepresentable {
+2 | associatedtype UIViewControllerType : UIViewController}
+  |                `- note: protocol requires nested type 'UIViewControllerType'
+3 | 
+
+SwiftUI.UIViewControllerRepresentable.Coordinator:2:16: note: protocol requires nested type 'Coordinator'
+1 | protocol UIViewControllerRepresentable {
+2 | associatedtype Coordinator = Void}
+  |                `- note: protocol requires nested type 'Coordinator'
+3 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:185:27: warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService?' in a '@Sendable' closure [#SendableClosureCaptures]
+ 47 | }
+ 48 | 
+ 49 | final class PPGCaptureHZService: NSObject, ObservableObject {
+    |             `- note: class 'PPGCaptureHZService' does not conform to the 'Sendable' protocol
+ 50 |     @Published private(set) var phaseHZ: PPGCapturePhaseHZ = .idleHZPhase
+ 51 |     @Published private(set) var brightnessHZ: Double = 0
+    :
+183 |         syntheticTimerHZ = Timer.scheduledTimer(withTimeInterval: 1.0 / 30.0, repeats: true) { [weak self] _ in
+184 |             Task { @MainActor in
+185 |                 guard let self else { return }
+    |                           `- warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService?' in a '@Sendable' closure [#SendableClosureCaptures]
+186 |                 self.syntheticTickHZ()
+187 |             }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:235:13: error: call to main actor-isolated instance method 'failHZ' in a synchronous nonisolated context [#ActorIsolatedCall]
+162 | 
+163 |     @MainActor
+164 |     private func failHZ(_ errorHZValue: PPGCaptureErrorHZ) {
+    |                  `- note: calls to instance method 'failHZ' from outside of its actor context are implicitly asynchronous
+165 |         guard !didFinishHZ else { return }
+166 |         didFinishHZ = true
+    :
+231 |     // MARK: camera path
+232 | 
+233 |     private func configureAndStartHZ() {
+    |                  `- note: add '@MainActor' to make instance method 'configureAndStartHZ()' part of global actor 'MainActor'
+234 |         guard AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .back) != nil else {
+235 |             failHZ(.cameraUnavailableHZ)
+    |             `- error: call to main actor-isolated instance method 'failHZ' in a synchronous nonisolated context [#ActorIsolatedCall]
+236 |             return
+237 |         }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:239:23: warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService?' in a '@Sendable' closure [#SendableClosureCaptures]
+ 47 | }
+ 48 | 
+ 49 | final class PPGCaptureHZService: NSObject, ObservableObject {
+    |             `- note: class 'PPGCaptureHZService' does not conform to the 'Sendable' protocol
+ 50 |     @Published private(set) var phaseHZ: PPGCapturePhaseHZ = .idleHZPhase
+ 51 |     @Published private(set) var brightnessHZ: Double = 0
+    :
+237 |         }
+238 |         sessionQueueHZ.async { [weak self] in
+239 |             guard let self else { return }
+    |                       `- warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService?' in a '@Sendable' closure [#SendableClosureCaptures]
+240 |             if !self.isConfiguredHZ {
+241 |                 do {
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:301:21: warning: capture of 'deviceHZValue' with non-Sendable type 'AVCaptureDevice' in a '@Sendable' closure [#SendableClosureCaptures]
+299 |         sessionQueueHZ.async {
+300 |             do {
+301 |                 try deviceHZValue.lockForConfiguration()
+    |                     `- warning: capture of 'deviceHZValue' with non-Sendable type 'AVCaptureDevice' in a '@Sendable' closure [#SendableClosureCaptures]
+302 |                 if deviceHZValue.isFocusModeSupported(.locked) { deviceHZValue.focusMode = .locked }
+303 |                 if deviceHZValue.isExposureModeSupported(.locked) { deviceHZValue.exposureMode = .locked }
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h:134:12: note: class 'AVCaptureDevice' does not conform to the 'Sendable' protocol
+ 132 |  */
+ 133 | API_AVAILABLE(macos(10.7), ios(4.0), macCatalyst(14.0), tvos(17.0), visionos(1.0)) API_UNAVAILABLE(watchos)
+ 134 | @interface AVCaptureDevice : NSObject
+     |            `- note: class 'AVCaptureDevice' does not conform to the 'Sendable' protocol
+ 135 | {
+ 136 | @private
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:5:1: warning: add '@preconcurrency' to treat 'Sendable'-related errors from module 'AVFoundation' as warnings [#AddPreconcurrencyImport]
+  3 | 
+  4 | import Foundation
+  5 | import AVFoundation
+    | `- warning: add '@preconcurrency' to treat 'Sendable'-related errors from module 'AVFoundation' as warnings [#AddPreconcurrencyImport]
+  6 | import CoreVideo
+  7 | import Combine
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:308:38: warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService' in a '@Sendable' closure [#SendableClosureCaptures]
+ 47 | }
+ 48 | 
+ 49 | final class PPGCaptureHZService: NSObject, ObservableObject {
+    |             `- note: class 'PPGCaptureHZService' does not conform to the 'Sendable' protocol
+ 50 |     @Published private(set) var phaseHZ: PPGCapturePhaseHZ = .idleHZPhase
+ 51 |     @Published private(set) var brightnessHZ: Double = 0
+    :
+306 |                 deviceHZValue.unlockForConfiguration()
+307 |             } catch {
+308 |                 Task { @MainActor in self.diagnosticHZ = "相机对焦或曝光锁定失败：\(error.localizedDescription)" }
+    |                                      `- warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService' in a '@Sendable' closure [#SendableClosureCaptures]
+309 |             }
+310 |         }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:305:17: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+303 |                 if deviceHZValue.isExposureModeSupported(.locked) { deviceHZValue.exposureMode = .locked }
+304 |                 if deviceHZValue.isWhiteBalanceModeSupported(.locked) { deviceHZValue.whiteBalanceMode = .locked }
+305 |                 try deviceHZValue.setExposureTargetBias(0, completionHandler: nil)
+    |                 `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+306 |                 deviceHZValue.unlockForConfiguration()
+307 |             } catch {
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:316:19: warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService' in a '@Sendable' closure [#SendableClosureCaptures]
+ 47 | }
+ 48 | 
+ 49 | final class PPGCaptureHZService: NSObject, ObservableObject {
+    |             `- note: class 'PPGCaptureHZService' does not conform to the 'Sendable' protocol
+ 50 |     @Published private(set) var phaseHZ: PPGCapturePhaseHZ = .idleHZPhase
+ 51 |     @Published private(set) var brightnessHZ: Double = 0
+    :
+314 |         guard let deviceHZValue = captureDeviceHZ, deviceHZValue.hasTorch else { return }
+315 |         sessionQueueHZ.asyncAfter(deadline: .now() + (attemptHZValue == 0 ? 0.12 : 0.18)) {
+316 |             guard self.captureSessionHZ.isRunning else { return }
+    |                   `- warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService' in a '@Sendable' closure [#SendableClosureCaptures]
+317 |             do {
+318 |                 try deviceHZValue.lockForConfiguration()
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:318:21: warning: capture of 'deviceHZValue' with non-Sendable type 'AVCaptureDevice' in a '@Sendable' closure [#SendableClosureCaptures]
+316 |             guard self.captureSessionHZ.isRunning else { return }
+317 |             do {
+318 |                 try deviceHZValue.lockForConfiguration()
+    |                     `- warning: capture of 'deviceHZValue' with non-Sendable type 'AVCaptureDevice' in a '@Sendable' closure [#SendableClosureCaptures]
+319 |                 if deviceHZValue.isTorchModeSupported(.on) {
+320 |                     do {
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h:134:12: note: class 'AVCaptureDevice' does not conform to the 'Sendable' protocol
+ 132 |  */
+ 133 | API_AVAILABLE(macos(10.7), ios(4.0), macCatalyst(14.0), tvos(17.0), visionos(1.0)) API_UNAVAILABLE(watchos)
+ 134 | @interface AVCaptureDevice : NSObject
+     |            `- note: class 'AVCaptureDevice' does not conform to the 'Sendable' protocol
+ 135 | {
+ 136 | @private
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:341:20: warning: capture of 'deviceHZValue' with non-Sendable type 'AVCaptureDevice?' in a '@Sendable' closure [#SendableClosureCaptures]
+339 |         let deviceHZValue = captureDeviceHZ
+340 |         sessionQueueHZ.async {
+341 |             if let deviceHZValue, deviceHZValue.hasTorch {
+    |                    `- warning: capture of 'deviceHZValue' with non-Sendable type 'AVCaptureDevice?' in a '@Sendable' closure [#SendableClosureCaptures]
+342 |                 do {
+343 |                     try deviceHZValue.lockForConfiguration()
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h:134:12: note: class 'AVCaptureDevice' does not conform to the 'Sendable' protocol
+ 132 |  */
+ 133 | API_AVAILABLE(macos(10.7), ios(4.0), macCatalyst(14.0), tvos(17.0), visionos(1.0)) API_UNAVAILABLE(watchos)
+ 134 | @interface AVCaptureDevice : NSObject
+     |            `- note: class 'AVCaptureDevice' does not conform to the 'Sendable' protocol
+ 135 | {
+ 136 | @private
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:350:16: warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService' in a '@Sendable' closure [#SendableClosureCaptures]
+ 47 | }
+ 48 | 
+ 49 | final class PPGCaptureHZService: NSObject, ObservableObject {
+    |             `- note: class 'PPGCaptureHZService' does not conform to the 'Sendable' protocol
+ 50 |     @Published private(set) var phaseHZ: PPGCapturePhaseHZ = .idleHZPhase
+ 51 |     @Published private(set) var brightnessHZ: Double = 0
+    :
+348 |                 }
+349 |             }
+350 |             if self.captureSessionHZ.isRunning {
+    |                `- warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService' in a '@Sendable' closure [#SendableClosureCaptures]
+351 |                 self.captureSessionHZ.stopRunning()
+352 |             }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:363:19: warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService' in a '@Sendable' closure [#SendableClosureCaptures]
+ 47 | }
+ 48 | 
+ 49 | final class PPGCaptureHZService: NSObject, ObservableObject {
+    |             `- note: class 'PPGCaptureHZService' does not conform to the 'Sendable' protocol
+ 50 |     @Published private(set) var phaseHZ: PPGCapturePhaseHZ = .idleHZPhase
+ 51 |     @Published private(set) var brightnessHZ: Double = 0
+    :
+361 |         let biasHZValue = Float((exposureAdjustHZ - 150) / 20)
+362 |         sessionQueueHZ.async {
+363 |             guard self.captureSessionHZ.isRunning else { return }
+    |                   `- warning: capture of 'self' with non-Sendable type 'PPGCaptureHZService' in a '@Sendable' closure [#SendableClosureCaptures]
+364 |             do {
+365 |                 try deviceHZValue.lockForConfiguration()
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:365:21: warning: capture of 'deviceHZValue' with non-Sendable type 'AVCaptureDevice' in a '@Sendable' closure [#SendableClosureCaptures]
+363 |             guard self.captureSessionHZ.isRunning else { return }
+364 |             do {
+365 |                 try deviceHZValue.lockForConfiguration()
+    |                     `- warning: capture of 'deviceHZValue' with non-Sendable type 'AVCaptureDevice' in a '@Sendable' closure [#SendableClosureCaptures]
+366 |                 try deviceHZValue.setExposureTargetBias(biasHZValue, completionHandler: nil)
+367 |                 deviceHZValue.unlockForConfiguration()
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h:134:12: note: class 'AVCaptureDevice' does not conform to the 'Sendable' protocol
+ 132 |  */
+ 133 | API_AVAILABLE(macos(10.7), ios(4.0), macCatalyst(14.0), tvos(17.0), visionos(1.0)) API_UNAVAILABLE(watchos)
+ 134 | @interface AVCaptureDevice : NSObject
+     |            `- note: class 'AVCaptureDevice' does not conform to the 'Sendable' protocol
+ 135 | {
+ 136 | @private
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift:366:17: warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+364 |             do {
+365 |                 try deviceHZValue.lockForConfiguration()
+366 |                 try deviceHZValue.setExposureTargetBias(biasHZValue, completionHandler: nil)
+    |                 `- warning: no calls to throwing functions occur within 'try' expression [#UnnecessaryEffectMarker]
+367 |                 deviceHZValue.unlockForConfiguration()
+368 |             } catch {
+
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Metrics/MetricDetailHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile MetricDetailHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/NotificationHZManager.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile NotificationHZManager.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Onboarding/OnboardingHZFlowView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile OnboardingHZFlowView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/PPGCaptureHZService.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile PPGCaptureHZService.swift
+
+SwiftCompile normal arm64 Compiling\ PaywallHZCoordinator.swift,\ PaywallHZView.swift,\ PreviewHZWorkspace.swift,\ ProfileWheelFormHZ.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Subscription/PaywallHZCoordinator.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Subscription/PaywallHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/PreviewHZWorkspace.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Onboarding/ProfileWheelFormHZ.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+macro expansion @State:2:46: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    | 1 | private var __chartGranularityHZValue = SwiftUICore.State._makeStorage(({
+    | 2 |             let value: ChartGranularityHZ = .week
+    |   |                                              `- error: type 'ChartGranularityHZ' has no member 'week'
+    | 3 |             return value
+    | 4 |         }))
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+macro expansion @State:8:62: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    | 6 | @SwiftUICore._StatePropertyWrapperStorage(initialValue: "JHMyMkhlYWx0aFpoYW5nc2hpamllRGFsbG8xNURhc2hib2FyZEhaVmlld1YyM2NoYXJ0R3JhbnVsYXJpdHlIWlZhbHVlMzNfODE0RTkwMzM3NEExOTlGMzkwOTUxRTVBMUEwRjdBMzFMTDVTdGF0ZWZNcF8yMF9pbml0aWFsU3RvcmVkVmFsdWVfZk11Xw==")
+    | 7 | private var _chartGranularityHZValue: SwiftUICore.State<_>! = SwiftUICore._stateNil(of: {
+    | 8 |         SwiftUICore.State<ChartGranularityHZ>(initialValue: .week)
+    |   |                                                              `- error: type 'ChartGranularityHZ' has no member 'week'
+    | 9 |     })
+    |10 | 
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Onboarding/ProfileWheelFormHZ.swift:22:39: error: value of type 'ProfileHZValue' has no member 'profileHUsesMetric'
+ 20 |         heightHZCm = profileHZValue.profileHZHeightCm
+ 21 |         weightHZKg = profileHZValue.profileHZWeightKg
+ 22 |         usesHZMetric = profileHZValue.profileHUsesMetric
+    |                                       `- error: value of type 'ProfileHZValue' has no member 'profileHUsesMetric'
+ 23 |         heightHZTouched = profileHZValue.profileHZHeightCm != nil
+ 24 |         weightHZTouched = profileHZValue.profileHZWeightKg != nil
+
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Subscription/PaywallHZCoordinator.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile PaywallHZCoordinator.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Subscription/PaywallHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile PaywallHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/PreviewHZWorkspace.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile PreviewHZWorkspace.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Onboarding/ProfileWheelFormHZ.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile ProfileWheelFormHZ.swift
+
+SwiftCompile normal arm64 Compiling\ SelfLoveHZView.swift,\ SettingsHZView.swift,\ SubscriptionHZCipher.swift,\ SubscriptionHZManager.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/SelfLove/SelfLoveHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Settings/SettingsHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Persistence/SubscriptionHZCipher.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Subscription/SubscriptionHZManager.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Settings/SettingsHZView.swift:37:17: error: cannot find 'legalGroupHZ' in scope
+ 35 |                 featuresGroupHZ
+ 36 |                 commerceGroupHZ
+ 37 |                 legalGroupHZ
+    |                 `- error: cannot find 'legalGroupHZ' in scope
+ 38 |                 dataGroupHZ
+ 39 |                 Text("脉迹 \(appVersionHZ) (\(appBuildHZ))")
+
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/SelfLove/SelfLoveHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile SelfLoveHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Settings/SettingsHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile SettingsHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Persistence/SubscriptionHZCipher.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile SubscriptionHZCipher.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Subscription/SubscriptionHZManager.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile SubscriptionHZManager.swift
+
+SwiftCompile normal arm64 Compiling\ AchievementsHZView.swift,\ AddDataHZView.swift,\ AppHZError.swift,\ AppHZStore.swift,\ ArticleReaderHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Achievements/AchievementsHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/AddDataHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/AppHZError.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/AppHZStore.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Articles/ArticleReaderHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/AppHZStore.swift:154:24: error: value of type 'ProfileHZValue' has no member 'profileHUsesMetric'
+152 |         profileHZValue.profileHZHeightCm = 166
+153 |         profileHZValue.profileHZWeightKg = 56
+154 |         profileHZValue.profileHUsesMetric = true
+    |                        `- error: value of type 'ProfileHZValue' has no member 'profileHUsesMetric'
+155 |         profileHZValue.profileHZHealthKitRequested = true
+156 |         var onboardingHZValue = snapshotHZValue.onboardingHZValue
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/AppHZStore.swift:159:9: warning: result of 'try?' is unused [#NoUsage]
+157 |         onboardingHZValue.onboardingHZCompleted = true
+158 |         onboardingHZValue.onboardingHZStage = .finishedHZStage
+159 |         try? await applyHZ(.completeOnboardingHZValue(profileHZValue, onboardingHZValue))
+    |         `- warning: result of 'try?' is unused [#NoUsage]
+160 |         let nowHZValue = Date()
+161 |         for indexHZValue in 0..<9 {
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/AppHZStore.swift:176:13: warning: result of 'try?' is unused [#NoUsage]
+174 |                 measurementHOxygen: 98, measurementHSoftDeleted: false, measurementHHealthKitSynced: false
+175 |             )
+176 |             try? await applyHZ(.addMeasurementHZRecord(measurementHZValue))
+    |             `- warning: result of 'try?' is unused [#NoUsage]
+177 |         }
+178 |         let calendarHZValue = Calendar.current
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/AppHZStore.swift:189:9: warning: result of 'try?' is unused [#NoUsage]
+187 |             habitHZNotificationRequestID: "demo-habit"
+188 |         )
+189 |         try? await applyHZ(.saveHabitHZRecord(habitHZValue))
+    |         `- warning: result of 'try?' is unused [#NoUsage]
+190 |         for offsetHZValue in 0..<6 {
+191 |             let logDateHZValue = calendarHZValue.date(byAdding: .day, value: -offsetHZValue, to: nowHZValue) ?? nowHZValue
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/AppHZStore.swift:196:13: warning: result of 'try?' is unused [#NoUsage]
+194 |                 habitLogHZDate: logDateHZValue, habitLogHZCompleted: true
+195 |             )
+196 |             try? await applyHZ(.setHabitLogHZRecord(logHZValue))
+    |             `- warning: result of 'try?' is unused [#NoUsage]
+197 |         }
+198 |         remindersHZValue.removeAll()
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/AppHZStore.swift:210:13: warning: result of 'try?' is unused [#NoUsage]
+208 |             subscriptionHZValue.subscriptionHZPriceCents = 3999
+209 |             subscriptionHZValue.subscriptionHZCurrencyCode = "CNY"
+210 |             try? await applyHZ(.updateSubscriptionHZState(subscriptionHZValue))
+    |             `- warning: result of 'try?' is unused [#NoUsage]
+211 |         }
+212 |         #endif
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Articles/ArticleReaderHZView.swift:16:17: warning: cannot use generic class 'Autoconnect' in a property declaration member of a type not marked '@_implementationOnly'; 'Combine' was not imported by this file
+ 14 |     @State private var didAppearHZValue = false
+ 15 | 
+ 16 |     private let timerHZ = Timer.publish(every: 0.05, on: .main, in: .common).autoconnect()
+    |                 `- warning: cannot use generic class 'Autoconnect' in a property declaration member of a type not marked '@_implementationOnly'; 'Combine' was not imported by this file
+ 17 | 
+ 18 |     private var articleHZValue: ArticleHZContent? {
+
+Combine.Publishers.Autoconnect:2:14: note: generic class declared here
+ 1 | enum Publishers {
+ 2 | public class Autoconnect<Upstream> : Publisher where Upstream : ConnectablePublisher {
+   |              `- note: generic class declared here
+ 3 |     public typealias Output = Upstream.Output
+ 4 |     public typealias Failure = Upstream.Failure
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Articles/ArticleReaderHZView.swift:16:17: warning: cannot use enum 'Publishers' in a property declaration member of a type not marked '@_implementationOnly'; 'Combine' was not imported by this file
+ 14 |     @State private var didAppearHZValue = false
+ 15 | 
+ 16 |     private let timerHZ = Timer.publish(every: 0.05, on: .main, in: .common).autoconnect()
+    |                 `- warning: cannot use enum 'Publishers' in a property declaration member of a type not marked '@_implementationOnly'; 'Combine' was not imported by this file
+ 17 | 
+ 18 |     private var articleHZValue: ArticleHZContent? {
+
+Combine.Publishers:2:13: note: enum declared here
+1 | @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
+2 | public enum Publishers {
+  |             `- note: enum declared here
+3 | }
+
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Achievements/AchievementsHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile AchievementsHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Results/AddDataHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile AddDataHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/AppHZError.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile AppHZError.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/AppHZStore.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile AppHZStore.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Articles/ArticleReaderHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile ArticleReaderHZView.swift
+
+SwiftCompile normal arm64 Compiling\ EditHZRules.swift,\ FeatureHZAPI.swift,\ FileHZStorage.swift,\ FunctionalHZCore.swift,\ GradeHZEngine.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/EditHZRules.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/FeatureHZAPI.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Persistence/FileHZStorage.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/EffectPlans/FunctionalHZCore.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/GradeHZEngine.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/EditHZRules.swift:59:33: error: value of type 'MeasurementHZRecord' has no member 'measurementHZSoftDeleted'
+ 57 |                 throw AppHZError.duplicateHZID
+ 58 |             }
+ 59 |             measurementHZRecord.measurementHZSoftDeleted = false
+    |                                 `- error: value of type 'MeasurementHZRecord' has no member 'measurementHZSoftDeleted'
+ 60 |             nextHZValue.measurementHZRecords.append(measurementHZRecord)
+ 61 |             let newlyEarnedHZValue = AchievementHZEngine.newlyEarnedHZ(
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/EditHZRules.swift:78:60: error: value of type 'MeasurementHZRecord' has no member 'measurementHZSoftDeleted'
+ 76 |                 throw AppHZError.notHZFound
+ 77 |             }
+ 78 |             nextHZValue.measurementHZRecords[indexHZValue].measurementHZSoftDeleted = true
+    |                                                            `- error: value of type 'MeasurementHZRecord' has no member 'measurementHZSoftDeleted'
+ 79 | 
+ 80 |         case .unlockAchievementHZRecord(let achievementHZRecord):
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/GradeHZEngine.swift:99:15: error: type 'MetricHZ' has no member 'systolicHZMetric'
+ 97 |         case .covHZMetric: keyHZValue = "cov"
+ 98 |         case .energyHZMetric: keyHZValue = "energy"
+ 99 |         case .systolicHZMetric: keyHZValue = "systolic"
+    |               `- error: type 'MetricHZ' has no member 'systolicHZMetric'
+100 |         case .diastolicHZMetric: keyHZValue = "diastolic"
+101 |         case .oxygenHZMetric: keyHZValue = "oxygen"
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/GradeHZEngine.swift:100:15: error: type 'MetricHZ' has no member 'diastolicHZMetric'
+ 98 |         case .energyHZMetric: keyHZValue = "energy"
+ 99 |         case .systolicHZMetric: keyHZValue = "systolic"
+100 |         case .diastolicHZMetric: keyHZValue = "diastolic"
+    |               `- error: type 'MetricHZ' has no member 'diastolicHZMetric'
+101 |         case .oxygenHZMetric: keyHZValue = "oxygen"
+102 |         case .respiratoryHZMetric: keyHZValue = "respiratoryRate"
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/GradeHZEngine.swift:103:15: error: type 'MetricHZ' has no member 'systemHZMetric'
+101 |         case .oxygenHZMetric: keyHZValue = "oxygen"
+102 |         case .respiratoryHZMetric: keyHZValue = "respiratoryRate"
+103 |         case .systemHZMetric: keyHZValue = "systemInteraction"
+    |               `- error: type 'MetricHZ' has no member 'systemHZMetric'
+104 |         case .stressHZMetric: keyHZValue = "stressLevel"
+105 |         case .heartScoreHZMetric: keyHZValue = "heartScore"
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/GradeHZEngine.swift:138:101: error: cannot convert value of type 'Double' to expected argument type 'Int'
+136 |             return GradeHZResult(gradeHZTier: .lowHZTier, gradeHZRange: lowHZRange, gradeHZIsBelowTable: true)
+137 |         }
+138 |         return GradeHZResult(gradeHZTier: .undefinedHZTier, gradeHZRange: nil, gradeHZIsBelowTable: valueHZValue < (rangesHZValue.first?.gradeHZLower ?? 0))
+    |                                                                                                     `- error: cannot convert value of type 'Double' to expected argument type 'Int'
+139 |     }
+140 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/GradeHZEngine.swift:162:33: error: type 'MetricHZ' has no member 'systolicHZMetric'
+160 | 
+161 |     static func bloodPressureGradeHZ(systolicHZValue: Double, profileHZValue: ProfileHZValue) -> GradeHZResult? {
+162 |         gradeHZ(metricHZValue: .systolicHZMetric, valueHZValue: systolicHZValue, profileHZValue: profileHZValue)
+    |                                 `- error: type 'MetricHZ' has no member 'systolicHZMetric'
+163 |     }
+164 | 
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/EditHZRules.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile EditHZRules.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/FeatureHZAPI.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile FeatureHZAPI.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Persistence/FileHZStorage.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile FileHZStorage.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/EffectPlans/FunctionalHZCore.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile FunctionalHZCore.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/GradeHZEngine.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile GradeHZEngine.swift
+
+SwiftCompile normal arm64 Compiling\ BootstrapHZScreen.swift,\ ContentHZRepository.swift,\ DashboardHZView.swift,\ DietHZView.swift,\ DietMealHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/BootstrapHZScreen.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/ContentHZRepository.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Diet/DietHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Diet/DietMealHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+macro expansion @State:2:46: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    | 1 | private var __chartGranularityHZValue = SwiftUICore.State._makeStorage(({
+    | 2 |             let value: ChartGranularityHZ = .week
+    |   |                                              `- error: type 'ChartGranularityHZ' has no member 'week'
+    | 3 |             return value
+    | 4 |         }))
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+macro expansion @State:8:62: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    | 6 | @SwiftUICore._StatePropertyWrapperStorage(initialValue: "JHMyMkhlYWx0aFpoYW5nc2hpamllRGFsbG8xNURhc2hib2FyZEhaVmlld1YyM2NoYXJ0R3JhbnVsYXJpdHlIWlZhbHVlMzNfODE0RTkwMzM3NEExOTlGMzkwOTUxRTVBMUEwRjdBMzFMTDVTdGF0ZWZNcF8yMF9pbml0aWFsU3RvcmVkVmFsdWVfZk11Xw==")
+    | 7 | private var _chartGranularityHZValue: SwiftUICore.State<_>! = SwiftUICore._stateNil(of: {
+    | 8 |         SwiftUICore.State<ChartGranularityHZ>(initialValue: .week)
+    |   |                                                              `- error: type 'ChartGranularityHZ' has no member 'week'
+    | 9 |     })
+    |10 | 
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:71: error: type 'ChartGranularityHZ' has no member 'week'
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |                                                                       `- error: type 'ChartGranularityHZ' has no member 'week'
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+macro expansion @State:12:93: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    |10 | 
+    |11 | @SwiftUICore._StateProjectedValue
+    |12 | private var $chartGranularityHZValue = SwiftUICore.State<ChartGranularityHZ>(initialValue: .week).projectedValue
+    |   |                                                                                             `- error: type 'ChartGranularityHZ' has no member 'week'
+    |13 | 
+    |14 | @SwiftUICore._StateInitialStoredValue("U3dpZnRVSUNvcmUuU3RhdGUuX21ha2VTdG9yYWdlKCh7IGxldCB2YWx1ZTogQ2hhcnRHcmFudWxhcml0eUhaID0gLndlZWsKcmV0dXJuIHZhbHVlIH0pKQ==")
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+macro expansion @State:16:42: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    |14 | @SwiftUICore._StateInitialStoredValue("U3dpZnRVSUNvcmUuU3RhdGUuX21ha2VTdG9yYWdlKCh7IGxldCB2YWx1ZTogQ2hhcnRHcmFudWxhcml0eUhaID0gLndlZWsKcmV0dXJuIHZhbHVlIH0pKQ==")
+    |15 | private static var $s22HealthZhangshijieDallo15DashboardHZViewV23chartGranularityHZValue33_814E903374A199F390951E5A1A0F7A31LL5StatefMp_20_initialStoredValue_fMu_ = (SwiftUICore.State._makeStorage(initialValue: {
+    |16 |             let x: ChartGranularityHZ = .week
+    |   |                                          `- error: type 'ChartGranularityHZ' has no member 'week'
+    |17 |             return x
+    |18 |         }()))
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+macro expansion @_StateInitialStoredValue:4:54: error: type 'ChartGranularityHZ' has no member 'week'
+`- /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:16:75: note: expanded code originates here
+ 14 |     let onNavigateHZValue: (HZRoute) -> Void
+ 15 | 
+ 16 |     @State private var chartGranularityHZValue: ChartGranularityHZ = .week
+    |     `- note: in expansion of macro 'State' on property 'chartGranularityHZValue' here
+    +--- macro expansion @State ----------------------------------------
+    |12 | private var $chartGranularityHZValue = SwiftUICore.State<ChartGranularityHZ>(initialValue: .week).projectedValue
+    |13 | 
+    |14 | @SwiftUICore._StateInitialStoredValue("U3dpZnRVSUNvcmUuU3RhdGUuX21ha2VTdG9yYWdlKCh7IGxldCB2YWx1ZTogQ2hhcnRHcmFudWxhcml0eUhaID0gLndlZWsKcmV0dXJuIHZhbHVlIH0pKQ==")
+    |   | `- note: in expansion of macro '_StateInitialStoredValue' on static property '$s22HealthZhangshijieDallo15DashboardHZViewV23chartGranularityHZValue33_814E903374A199F390951E5A1A0F7A31LL5StatefMp_20_initialStoredValue_fMu_' here
+    |15 | private static var $s22HealthZhangshijieDallo15DashboardHZViewV23chartGranularityHZValue33_814E903374A199F390951E5A1A0F7A31LL5StatefMp_20_initialStoredValue_fMu_ = (SwiftUICore.State._makeStorage(initialValue: {
+    |16 |             let x: ChartGranularityHZ = .week
+    |17 |             return x
+    |18 |         }()))
+    |   +--- macro expansion @_StateInitialStoredValue -----------------
+    |   |2 |     get {
+    |   |3 |         SwiftUICore.State._makeStorage(({
+    |   |4 |                     let value: ChartGranularityHZ = .week
+    |   |  |                                                      `- error: type 'ChartGranularityHZ' has no member 'week'
+    |   |5 |                     return value
+    |   |6 |                 }))
+    |   +---------------------------------------------------------------
+    +-------------------------------------------------------------------
+ 17 | 
+ 18 |     private var latestHZValue: MeasurementHZRecord? { storeHZValue.latestMeasurementHZValue }
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:109:42: error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+107 |                                     .foregroundStyle(HZTheme.secondaryHZText)
+108 |                                 HStack(alignment: .firstTextBaseline, spacing: 6) {
+109 |                                     Text(HZFormatHZ(valueHZValue: latestHZValue.measurementHZPulse, metricHZValue: .pulseHZMetric))
+    |                                          `- error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+110 |                                         .font(.system(size: 52, weight: .bold, design: .rounded).monospacedDigit())
+111 |                                         .foregroundStyle(HZTheme.primaryHZText)
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:235:21: error: generic parameter 'SelectionValue' could not be inferred
+233 |                         .foregroundStyle(HZTheme.primaryHZText)
+234 |                     Spacer()
+235 |                     Picker("粒度", selection: $chartGranularityHZValue) {
+    |                     |- error: generic parameter 'SelectionValue' could not be inferred
+    |                     `- note: explicitly specify the generic arguments to fix this issue
+236 |                         ForEach(ChartGranularityHZ.allCases, id: \.self) { granularityHZValue in
+237 |                             Text(granularityHZValue.displayHZName).tag(granularityHZValue)
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:446:43: error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+444 |                             valueHZValue: measurementHZValue.measurementHStressLevel,
+445 |                             tintHZValue: HZTheme.accentHZOrange,
+446 |                             gradeHZValue: HZFormatHZ(valueHZValue: measurementHZValue.measurementHStressLevel, metricHZValue: .stressHZMetric)
+    |                                           `- error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+447 |                         )
+448 |                         miniRingHZ(
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:508:26: error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+506 |                         legendHZ(titleHZValue: "VLF \(Int(measurementHZValue.measurementHVLF))%", colorHZValue: HZTheme.accentHZGreen)
+507 |                     }
+508 |                     Text(HZFormatHZ(valueHZValue: measurementHZValue.measurementHSDNN, metricHZValue: .sdnnHZMetric) + " ms SDNN")
+    |                          `- error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+509 |                         .font(.hzCaption2)
+510 |                         .foregroundStyle(HZTheme.secondaryHZText)
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:487:27: error: type 'MetricHZ' has no member 'systemHZMetric'
+485 |     private func systemInteractionCardHZ(measurementHZValue: MeasurementHZRecord) -> some View {
+486 |         Button {
+487 |             openMetricHZ(.systemHZMetric)
+    |                           `- error: type 'MetricHZ' has no member 'systemHZMetric'
+488 |         } label: {
+489 |             HZCardHZ {
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:541:30: error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+539 |                         .foregroundStyle(HZTheme.primaryHZText)
+540 |                     HStack(alignment: .firstTextBaseline, spacing: 4) {
+541 |                         Text(HZFormatHZ(valueHZValue: measurementHZValue.measurementHRespiratoryRate, metricHZValue: .respiratoryHZMetric))
+    |                              `- error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+542 |                             .font(.system(size: 30, weight: .bold, design: .rounded).monospacedDigit())
+543 |                             .foregroundStyle(HZTheme.primaryHZText)
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift:612:30: error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+610 |                     }
+611 |                     HStack(alignment: .firstTextBaseline, spacing: 3) {
+612 |                         Text(HZFormatHZ(valueHZValue: HealthMetricsHZEngine.valueHZ(metricHZValue: metricHZValue, measurementHZValue: measurementHZValue), metricHZValue: metricHZValue))
+    |                              `- error: 'HZFormatHZ' cannot be constructed because it has no accessible initializers
+613 |                             .font(.system(size: 22, weight: .bold, design: .rounded).monospacedDigit())
+614 |                             .foregroundStyle(HZTheme.primaryHZText)
+
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/BootstrapHZScreen.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile BootstrapHZScreen.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/ContentHZRepository.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile ContentHZRepository.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Dashboard/DashboardHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile DashboardHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Diet/DietHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile DietHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Diet/DietMealHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile DietMealHZView.swift
+
+SwiftCompile normal arm64 Compiling\ HZComponents.swift,\ HZTheme.swift,\ HabitsHZView.swift,\ HealthKitHZManager.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/HZComponents.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/HZTheme.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Habits/HabitsHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/HealthKit/HealthKitHZManager.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/HZComponents.swift:300:8: error: type 'HZShareSheetHZ' does not conform to protocol 'UIViewControllerRepresentable'
+298 | }
+299 | 
+300 | struct HZShareSheetHZ: UIViewControllerRepresentable {
+    |        |- error: type 'HZShareSheetHZ' does not conform to protocol 'UIViewControllerRepresentable'
+    |        `- note: add stubs for conformance
+301 |     let itemsHZValue: [Any]
+302 | 
+
+SwiftUI.UIViewControllerRepresentable.UIViewControllerType:2:16: note: protocol requires nested type 'UIViewControllerType'
+1 | protocol UIViewControllerRepresentable {
+2 | associatedtype UIViewControllerType : UIViewController}
+  |                `- note: protocol requires nested type 'UIViewControllerType'
+3 | 
+
+SwiftUI.UIViewControllerRepresentable.Coordinator:2:16: note: protocol requires nested type 'Coordinator'
+1 | protocol UIViewControllerRepresentable {
+2 | associatedtype Coordinator = Void}
+  |                `- note: protocol requires nested type 'Coordinator'
+3 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Habits/HabitsHZView.swift:267:8: error: type 'HabitPresetHZ' does not conform to protocol 'Identifiable'
+265 | }
+266 | 
+267 | struct HabitPresetHZ: Identifiable {
+    |        |- error: type 'HabitPresetHZ' does not conform to protocol 'Identifiable'
+    |        `- note: add stubs for conformance
+268 |     let idHZValue: String
+269 |     let nameHZValue: String
+
+Swift.Identifiable.id:2:12: note: candidate would match if 'HabitPresetHZ' conformed to 'AnyObject'
+1 | protocol Identifiable {
+2 | public var id: ObjectIdentifier { get }}
+  |            `- note: candidate would match if 'HabitPresetHZ' conformed to 'AnyObject'
+3 | 
+
+Swift.Identifiable.id:2:5: note: protocol requires property 'id' with type 'ObjectIdentifier'
+1 | protocol Identifiable {
+2 | var id: Self.ID { get }}
+  |     `- note: protocol requires property 'id' with type 'ObjectIdentifier'
+3 | 
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/HealthKit/HealthKitHZManager.swift:101:94: error: type 'HKUnit' has no member 'centimeter'
+ 99 |         async let sleepHZValue = sleepHoursHZ(startHZValue: startHZValue, endHZValue: endHZValue)
+100 |         async let weightHZValue = latestQuantityHZ(identifierHZValue: .bodyMass, unitHZValue: .gramUnit(with: .kilo))
+101 |         async let heightHZValue = latestQuantityHZ(identifierHZValue: .height, unitHZValue: .centimeter())
+    |                                                                                              `- error: type 'HKUnit' has no member 'centimeter'
+102 | 
+103 |         let stepsResultHZValue = await stepsHZValue
+
+/Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/HealthKit/HealthKitHZManager.swift:151:28: error: value of type 'MeasurementHZRecord' has no member 'measurementHZHealthKitSynced'
+149 |             try await healthStoreHZ.save(sampleHZValue)
+150 |             var updatedHZValue = measurementHZValue
+151 |             updatedHZValue.measurementHZHealthKitSynced = true
+    |                            `- error: value of type 'MeasurementHZRecord' has no member 'measurementHZHealthKitSynced'
+152 |             await storeHZ.applyQuietlyHZ(.updateMeasurementHZRecord(updatedHZValue))
+153 |         } catch {
+
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/HZComponents.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile HZComponents.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/HZTheme.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile HZTheme.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Habits/HabitsHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile HabitsHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/HealthKit/HealthKitHZManager.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile HealthKitHZManager.swift
+
+SwiftCompile normal arm64 Compiling\ HelpAndWidgetHZView.swift,\ InAppMessagesHZView.swift,\ MeasureSessionHZView.swift,\ MeasureTypeHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Settings/HelpAndWidgetHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/InAppMessagesHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/MeasureSessionHZView.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/MeasureTypeHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Settings/HelpAndWidgetHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile HelpAndWidgetHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Components/InAppMessagesHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile InAppMessagesHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/MeasureSessionHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile MeasureSessionHZView.swift
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/Presentation/Measure/MeasureTypeHZView.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+    cd /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo
+    builtin-SwiftPerFileCompile MeasureTypeHZView.swift
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/DerivedData/SDKExplicitPrecompiledModules
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftCompile normal arm64 Compiling\ RecordsHZAssembly.swift,\ RecordsHZChange.swift,\ RecordsHZFeature.swift,\ RecordsHZRecord.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ApplicationRoot/RecordsHZAssembly.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZChange.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/ImperativeShell/RecordsHZFeature.swift /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+	SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/HealthZhangshijieDallo/Sources/BusinessModels/RecordsHZRecord.swift (in target 'HealthZhangshijieDallo' from project 'HealthZhangshijieDallo')
+	Building project HealthZhangshijieDallo with scheme HealthZhangshijieDallo
+(3 failures)
